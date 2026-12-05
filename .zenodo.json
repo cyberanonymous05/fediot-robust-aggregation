@@ -1,0 +1,14 @@
+{
+  "title": "Robust aggregation for federated IoT malware detection: pre-registration (Addendum 19) and code",
+  "upload_type": "software",
+  "description": "Pre-registration of the confirmatory tests 8-13 for the revision of a manuscript on robust aggregation for federated IoT malware detection with mixed-precision clients and adaptive attackers. Contains the pre-registered hypotheses and decision rules, the SHA-256 freeze manifest of all code, analysis scripts and data selections, the federated learning simulator and the frozen analysis script. Released before any result of the confirmatory tests was read.",
+  "creators": [
+    {"name": "Prakash, Adesh Kanna", "affiliation": "Vellore Institute of Technology, Chennai"},
+    {"name": "M., Sambath", "affiliation": "Vellore Institute of Technology, Chennai"},
+    {"name": "Sethupathy, Dhanisha", "affiliation": "Vellore Institute of Technology, Chennai"},
+    {"name": "Singh, Veer Pratap", "affiliation": "Vellore Institute of Technology, Chennai"}
+  ],
+  "keywords": ["federated learning", "Internet of Things", "malware detection", "Byzantine robustness", "poisoning attacks", "quantization", "pre-registration"],
+  "license": "MIT",
+  "access_right": "open"
+}

@@ -1,0 +1,10 @@
+[project]
+name = "fedq"
+version = "0.1.0"
+description = "Noise-aware trust for federated learning with mixed-precision clients (IoT malware detection)"
+requires-python = ">=3.11"
+dependencies = ["torch", "numpy", "pandas", "scikit-learn", "scipy", "pyyaml"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

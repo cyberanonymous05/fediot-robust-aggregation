@@ -1,0 +1,264 @@
+{
+  "classes": [
+    "normal",
+    "scanning",
+    "flood",
+    "web",
+    "malware"
+  ],
+  "features": [
+    "duration",
+    "src_bytes",
+    "dst_bytes",
+    "missed_bytes",
+    "src_pkts",
+    "src_ip_bytes",
+    "dst_pkts",
+    "dst_ip_bytes",
+    "proto_tcp",
+    "proto_udp",
+    "proto_icmp",
+    "state_S0",
+    "state_S1",
+    "state_SF",
+    "state_REJ",
+    "state_S2",
+    "state_S3",
+    "state_RSTO",
+    "state_RSTR",
+    "state_RSTOS0",
+    "state_RSTRH",
+    "state_SH",
+    "state_SHR",
+    "state_OTH",
+    "svc_none",
+    "svc_other",
+    "svc_dns",
+    "svc_http",
+    "svc_ssh",
+    "svc_ssl",
+    "svc_ftp",
+    "dport_wellknown",
+    "dport_registered",
+    "dport_ephemeral",
+    "dport_80",
+    "dport_443",
+    "dport_53",
+    "dport_22",
+    "dport_21",
+    "dport_445",
+    "dport_139",
+    "dport_1883",
+    "dport_502"
+  ],
+  "devices": [
+    "176.28.50.165",
+    "18.184.104.180",
+    "18.194.169.124",
+    "192.168.1.1",
+    "192.168.1.133",
+    "192.168.1.152",
+    "192.168.1.184",
+    "192.168.1.190",
+    "192.168.1.193",
+    "192.168.1.194",
+    "192.168.1.195",
+    "192.168.1.250",
+    "192.168.1.33",
+    "192.168.1.37",
+    "192.168.1.49",
+    "224.0.0.251",
+    "52.28.231.150",
+    "52.59.177.21",
+    "misc"
+  ],
+  "n_clients": 50,
+  "raw_label_counts": {
+    "176.28.50.165": {
+      "flood": 1305,
+      "web": 8010
+    },
+    "18.184.104.180": {
+      "flood": 16,
+      "web": 2883
+    },
+    "18.194.169.124": {
+      "web": 3443
+    },
+    "192.168.1.1": {
+      "normal": 453,
+      "scanning": 576,
+      "flood": 6748,
+      "web": 2846
+    },
+    "192.168.1.133": {
+      "scanning": 3642
+    },
+    "192.168.1.152": {
+      "normal": 8585,
+      "scanning": 670,
+      "flood": 3987,
+      "web": 9459
+    },
+    "192.168.1.184": {
+      "normal": 1641,
+      "flood": 9454,
+      "web": 1433
+    },
+    "192.168.1.190": {
+      "normal": 22645,
+      "scanning": 359,
+      "flood": 10135,
+      "web": 14656
+    },
+    "192.168.1.193": {
+      "normal": 1653,
+      "flood": 3510,
+      "web": 1733,
+      "malware": 16894
+    },
+    "192.168.1.194": {
+      "normal": 1641,
+      "flood": 3613,
+      "web": 219
+    },
+    "192.168.1.195": {
+      "normal": 1995,
+      "scanning": 816,
+      "flood": 897,
+      "web": 9816
+    },
+    "192.168.1.250": {
+      "scanning": 2304
+    },
+    "192.168.1.33": {
+      "malware": 12041
+    },
+    "192.168.1.37": {
+      "malware": 11020
+    },
+    "192.168.1.49": {
+      "scanning": 5595
+    },
+    "224.0.0.251": {
+      "normal": 2706
+    },
+    "52.28.231.150": {
+      "web": 3644
+    },
+    "52.59.177.21": {
+      "flood": 21,
+      "web": 2329
+    },
+    "misc": {
+      "normal": 8681,
+      "scanning": 3130,
+      "flood": 314,
+      "web": 571,
+      "malware": 45
+    }
+  },
+  "kept_counts": {
+    "176.28.50.165": {
+      "flood": 1135,
+      "web": 2957
+    },
+    "18.184.104.180": {
+      "flood": 16,
+      "web": 2882
+    },
+    "18.194.169.124": {
+      "web": 611
+    },
+    "192.168.1.1": {
+      "normal": 445,
+      "scanning": 493,
+      "flood": 3000,
+      "web": 2344
+    },
+    "192.168.1.133": {
+      "scanning": 630
+    },
+    "192.168.1.152": {
+      "normal": 1814,
+      "scanning": 644,
+      "flood": 2062,
+      "web": 3000
+    },
+    "192.168.1.184": {
+      "normal": 1632,
+      "flood": 3000,
+      "web": 304
+    },
+    "192.168.1.190": {
+      "normal": 3000,
+      "scanning": 351,
+      "flood": 3000,
+      "web": 3000
+    },
+    "192.168.1.193": {
+      "normal": 1637,
+      "flood": 1321,
+      "web": 431,
+      "malware": 293
+    },
+    "192.168.1.194": {
+      "normal": 1632,
+      "flood": 1585,
+      "web": 219
+    },
+    "192.168.1.195": {
+      "normal": 1962,
+      "scanning": 793,
+      "flood": 894,
+      "web": 3000
+    },
+    "192.168.1.250": {
+      "scanning": 1116
+    },
+    "192.168.1.33": {
+      "malware": 1407
+    },
+    "192.168.1.37": {
+      "malware": 1310
+    },
+    "192.168.1.49": {
+      "scanning": 114
+    },
+    "224.0.0.251": {
+      "normal": 1747
+    },
+    "52.28.231.150": {
+      "web": 609
+    },
+    "52.59.177.21": {
+      "flood": 21,
+      "web": 2328
+    },
+    "misc": {
+      "normal": 3000,
+      "scanning": 395,
+      "flood": 313,
+      "web": 567,
+      "malware": 21
+    }
+  },
+  "dropped_seen_in_train": {
+    "val": 560,
+    "test": 577
+  },
+  "args": {
+    "per_class": 3000,
+    "shards": 3,
+    "alpha": 1.0,
+    "min_rows": 2000,
+    "seed": 1,
+    "phase": 0.0,
+    "name": "toniot_r2"
+  },
+  "split": "stratified random 60/20/20 (no timestamp)",
+  "sha256": "456b91c620c120d688923b229549fde1915466d6bb8eff115c9f89adab89e326",
+  "train_rows": 37646,
+  "val_rows": 11361,
+  "test_rows": 11362
+}
