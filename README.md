@@ -1,7 +1,9 @@
 # Robust aggregation for federated IoT malware detection: code, pre-registration, logs and results
 
-Code and records for the manuscript *Robust Aggregation for Federated IoT Malware Detection: Mixed-Precision Clients,
-Adaptive Attackers, and Class-Conditional Validation* (IEEE Internet of Things Journal, under review).
+Code and records for the manuscript *Robust Aggregation for Federated IoT Malware Detection: A Pre-Registered Benchmark
+with Mixed-Precision Clients, a Limit at Malicious Majorities, and Class-Conditional Validation* (IEEE Internet of Things
+Journal, under review; submitted as *Robust Aggregation for Federated IoT Malware Detection: Mixed-Precision Clients,
+Adaptive Attackers, and Class-Conditional Validation*).
 
 - **v1.0.0** (2026-12-05) fixed, with a public timestamp, the pre-registration (Addendum 19) of the confirmatory tests 8-13,
   before any of their results was read.
