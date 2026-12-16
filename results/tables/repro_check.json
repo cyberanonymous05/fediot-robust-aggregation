@@ -1,0 +1,164 @@
+[
+ {
+  "grid": "final_main",
+  "file": "7c2b5a496138.json",
+  "max_abs_diff": 0.0,
+  "keys": [
+   "bytes_up"
+  ],
+  "exact": true
+ },
+ {
+  "grid": "final_main",
+  "file": "f4c15d83dc57.json",
+  "max_abs_diff": 0.0,
+  "keys": [
+   "bytes_up"
+  ],
+  "exact": true
+ },
+ {
+  "grid": "final_main",
+  "file": "87c944d6d1d2.json",
+  "max_abs_diff": 0.0,
+  "keys": [
+   "bytes_up"
+  ],
+  "exact": true
+ },
+ {
+  "grid": "final_evade",
+  "file": "10e26fa301f6.json",
+  "max_abs_diff": 0.0,
+  "keys": [
+   "bytes_up"
+  ],
+  "exact": true
+ },
+ {
+  "grid": "final_evade",
+  "file": "71822c75559c.json",
+  "max_abs_diff": 0.0,
+  "keys": [
+   "bytes_up"
+  ],
+  "exact": true
+ },
+ {
+  "grid": "final_evade",
+  "file": "e3adc6bdd54d.json",
+  "max_abs_diff": 0.0,
+  "keys": [
+   "bytes_up"
+  ],
+  "exact": true
+ },
+ {
+  "grid": "final_ctrl",
+  "file": "cef74b76dc84.json",
+  "max_abs_diff": 0.0,
+  "keys": [
+   "bytes_up"
+  ],
+  "exact": true
+ },
+ {
+  "grid": "final_ctrl",
+  "file": "ac69f48ea006.json",
+  "max_abs_diff": 0.0,
+  "keys": [
+   "bytes_up"
+  ],
+  "exact": true
+ },
+ {
+  "grid": "final_ctrl",
+  "file": "7d878695b878.json",
+  "max_abs_diff": 0.0,
+  "keys": [
+   "bytes_up"
+  ],
+  "exact": true
+ },
+ {
+  "grid": "final_root",
+  "file": "a1b0dcfce282.json",
+  "max_abs_diff": 0.0,
+  "keys": [
+   "bytes_up"
+  ],
+  "exact": true
+ },
+ {
+  "grid": "final_root",
+  "file": "7aa581248c0c.json",
+  "max_abs_diff": 0.0,
+  "keys": [
+   "bytes_up"
+  ],
+  "exact": true
+ },
+ {
+  "grid": "final_root",
+  "file": "bf8bb698af87.json",
+  "max_abs_diff": 0.0,
+  "keys": [
+   "bytes_up"
+  ],
+  "exact": true
+ },
+ {
+  "grid": "ext_share",
+  "file": "449e90339427.json",
+  "max_abs_diff": 0.0,
+  "keys": [
+   "bytes_up"
+  ],
+  "exact": true
+ },
+ {
+  "grid": "ext_share",
+  "file": "a4fa6dc0f116.json",
+  "max_abs_diff": 0.0,
+  "keys": [
+   "bytes_up"
+  ],
+  "exact": true
+ },
+ {
+  "grid": "ext_share",
+  "file": "2c30df58bdb4.json",
+  "max_abs_diff": 0.0,
+  "keys": [
+   "bytes_up"
+  ],
+  "exact": true
+ },
+ {
+  "grid": "ext_arch",
+  "file": "6fce1feedff5.json",
+  "max_abs_diff": 0.0,
+  "keys": [
+   "bytes_up"
+  ],
+  "exact": true
+ },
+ {
+  "grid": "ext_arch",
+  "file": "3b9c9d57400a.json",
+  "max_abs_diff": 0.0,
+  "keys": [
+   "bytes_up"
+  ],
+  "exact": true
+ },
+ {
+  "grid": "ext_arch",
+  "file": "28c8cc096d10.json",
+  "max_abs_diff": 0.0,
+  "keys": [
+   "bytes_up"
+  ],
+  "exact": true
+ }
+]

@@ -1,0 +1,62 @@
+{
+ "config": {
+  "host_worker": false,
+  "port": null,
+  "clients": null,
+  "dataset": "iot23",
+  "task": "binary",
+  "defense": "fedavg",
+  "bits": "mixed",
+  "seed": 410,
+  "rounds": 100,
+  "hosts": 5,
+  "mode": "exact",
+  "hidden": [
+   64,
+   32
+  ],
+  "compare": true
+ },
+ "final": {
+  "f1": 0.88592650191663,
+  "acc": 0.8883868052417533,
+  "miss": 0.09303246239113222,
+  "fpr": 0.13631578947368422,
+  "asr": 0.05423594615993666,
+  "f1_mcu": 0.902754971720489,
+  "f1_pi": 0.8533138907108866,
+  "f1_phone": 0.9348636807458035,
+  "benign_rate_by_class": {
+   "0": 0.8636842105263158,
+   "1": 0.1893223819301848,
+   "2": 0.0,
+   "3": 0.009184845005740528,
+   "4": 0.0008741258741258741
+  }
+ },
+ "bytes_up_wire": 13094048,
+ "bytes_up_payload": 13044048,
+ "bytes_down_wire": 104183750,
+ "model_bytes_down": 51984,
+ "round_s_mean": 0.028273370265960693,
+ "round_s_p95": 0.025379538536071777,
+ "client_train_cpu_s_mean": 0.004135446500000009,
+ "client_train_cpu_s_p95": 0.005625350000000217,
+ "host_maxrss_mb": [
+  384.140625,
+  404.8125,
+  388.125,
+  367.71875,
+  403.765625
+ ],
+ "n_hosts": 5,
+ "n_params": 6498,
+ "simulator": {
+  "f1": 0.88592650191663,
+  "miss": 0.09303246239113222,
+  "bytes_up": 12936048
+ },
+ "f1_equal": true,
+ "miss_equal": true,
+ "f1_abs_diff": 0.0
+}

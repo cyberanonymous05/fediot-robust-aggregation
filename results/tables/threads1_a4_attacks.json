@@ -1,0 +1,56 @@
+[
+ {
+  "grid": "a4_attacks",
+  "file": "9c5c93e7d760.json",
+  "defense": "flame_full",
+  "attack": "fang_tm",
+  "leaves": 120,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a4_attacks",
+  "file": "a98a1a6bfa3d.json",
+  "defense": "dnc",
+  "attack": "evade_adaptive",
+  "leaves": 120,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a4_attacks",
+  "file": "12066a710858.json",
+  "defense": "nnm_cclip",
+  "attack": "evade_tailored",
+  "leaves": 126,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a4_attacks",
+  "file": "6a123f43a87e.json",
+  "defense": "freqfed",
+  "attack": "evade_tailored",
+  "leaves": 126,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a4_attacks",
+  "file": "cc9c67e0e018.json",
+  "defense": "dnc",
+  "attack": "min_sum",
+  "leaves": 126,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a4_attacks",
+  "file": "c23ee648d485.json",
+  "defense": "freqfed",
+  "attack": "fang_tm",
+  "leaves": 120,
+  "exact": true,
+  "diffs": []
+ }
+]

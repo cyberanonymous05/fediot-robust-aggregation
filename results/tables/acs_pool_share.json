@@ -1,0 +1,38 @@
+{
+ "nbaiot": {
+  "pool_rows": [
+   200
+  ],
+  "own_rows_median": 2509.5,
+  "share_median": 0.07381437951515435,
+  "share_min": 0.04174493842621582,
+  "share_max": 0.4106776180698152
+ },
+ "iot23": {
+  "pool_rows": [
+   80
+  ],
+  "own_rows_median": 349.5,
+  "share_median": 0.18628354567633504,
+  "share_min": 0.04329004329004329,
+  "share_max": 0.6106870229007634
+ },
+ "ciciot": {
+  "pool_rows": [
+   140
+  ],
+  "own_rows_median": 1694.0,
+  "share_median": 0.07633608211807358,
+  "share_min": 0.033428844317096466,
+  "share_max": 0.1402805611222445
+ },
+ "medbiot": {
+  "pool_rows": [
+   60
+  ],
+  "own_rows_median": 1465.5,
+  "share_median": 0.03933231747406851,
+  "share_min": 0.0184218606079214,
+  "share_max": 0.37267080745341613
+ }
+}

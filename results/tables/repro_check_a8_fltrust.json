@@ -1,0 +1,38 @@
+[
+ {
+  "grid": "final_evade",
+  "file": "8bb204c6612f.json",
+  "defense": "fltrust",
+  "attack": "evade_adaptive",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_evade",
+  "file": "967ec179768c.json",
+  "defense": "fltrust",
+  "attack": "evade_adaptive",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a4_attacks",
+  "file": "12421d761cb2.json",
+  "defense": "fltrust",
+  "attack": "evade_tailored",
+  "leaves": 120,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a4_attacks",
+  "file": "7b3974c5c555.json",
+  "defense": "fltrust",
+  "attack": "fang_tm",
+  "leaves": 123,
+  "exact": true,
+  "diffs": []
+ }
+]

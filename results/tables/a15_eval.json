@@ -1,0 +1,186 @@
+{
+ "majority": {
+  "iot23@0.5": {
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.23151227236737926,
+   "cva:mode=abs,z=-0.5,anchor=2": 0.25779889152810764,
+   "cva:mode=abs,z=1e9,anchor=2": 0.9404394299287411,
+   "fltrust": 0.2859065716547902,
+   "fedgreed": 0.3249604117181314
+  },
+  "iot23@0.6": {
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.2129057798891528,
+   "cva:mode=abs,z=-0.5,anchor=2": 0.5420625494853524,
+   "cva:mode=abs,z=1e9,anchor=2": 1.0,
+   "fltrust": 0.560688836104513,
+   "fedgreed": 0.3234560570071259
+  },
+  "medbiot@0.5": {
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.4151371571072319,
+   "cva:mode=abs,z=-0.5,anchor=2": 0.41123025768911053,
+   "cva:mode=abs,z=1e9,anchor=2": 0.9674563591022445,
+   "fltrust": 0.4085619285120532,
+   "fedgreed": 0.21288445552784702
+  },
+  "medbiot@0.6": {
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.6784704904405652,
+   "cva:mode=abs,z=-0.5,anchor=2": 0.6336575228595179,
+   "cva:mode=abs,z=1e9,anchor=2": 0.9999501246882794,
+   "fltrust": 0.5619534497090607,
+   "fedgreed": 0.22485453034081462
+  },
+  "toniot@0.5": {
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.25595787480771504,
+   "cva:mode=abs,z=-0.5,anchor=2": 0.26401609277008636,
+   "cva:mode=abs,z=1e9,anchor=2": 0.7002129925452609,
+   "fltrust": 0.23031593894213698,
+   "fedgreed": 0.17213347532836348
+  },
+  "toniot@0.6": {
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.3030410602295586,
+   "cva:mode=abs,z=-0.5,anchor=2": 0.4388119749142113,
+   "cva:mode=abs,z=1e9,anchor=2": 0.9254407762394983,
+   "fltrust": 0.2833865814696485,
+   "fedgreed": 0.19090048514968644
+  },
+  "ciciot@0.5": {
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.5922997201782568,
+   "cva:mode=abs,z=-0.5,anchor=2": 0.7621774277127163,
+   "cva:mode=abs,z=1e9,anchor=2": 0.6176598611255052,
+   "fltrust": 0.5080267385221267,
+   "fedgreed": 0.1696704321691367
+  },
+  "ciciot@0.6": {
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.7331847859881854,
+   "cva:mode=abs,z=-0.5,anchor=2": 0.9605036791377344,
+   "cva:mode=abs,z=1e9,anchor=2": 1.0,
+   "fltrust": 0.6523992123536118,
+   "fedgreed": 0.17622551559747127
+  }
+ },
+ "cvah_without_gate_attacker": {
+  "iot23@0.5": 0.13159144893111635,
+  "iot23@0.6": 0.13909342834520982,
+  "medbiot@0.5": 0.15758104738154613,
+  "medbiot@0.6": 0.16064006650041562,
+  "toniot@0.5": 0.09301857768311442,
+  "toniot@0.6": 0.10811738255827712,
+  "ciciot@0.5": 0.2695149756451446,
+  "ciciot@0.6": 0.28063011711058145
+ },
+ "P1": {
+  "n_cells": 2,
+  "pass": false
+ },
+ "P2": {
+  "n_cells": 4,
+  "pass": false
+ },
+ "P3": {
+  "n_cells": 7,
+  "pass": true
+ },
+ "P4": {
+  "n_cells": 2,
+  "diff": {
+   "iot23@0.5": -0.09344813935075214,
+   "iot23@0.6": -0.11055027711797308,
+   "medbiot@0.5": 0.2022527015793849,
+   "medbiot@0.6": 0.4536159600997506,
+   "toniot@0.5": 0.08382439947935155,
+   "toniot@0.6": 0.11214057507987218,
+   "ciciot@0.5": 0.42262928800912014,
+   "ciciot@0.6": 0.5569592703907141
+  },
+  "pass": false
+ },
+ "P5": {
+  "n_cells": 2,
+  "rise": {
+   "iot23@0.5": 0.0999208234362629,
+   "iot23@0.6": 0.07381235154394297,
+   "medbiot@0.5": 0.25755610972568577,
+   "medbiot@0.6": 0.5178304239401496,
+   "toniot@0.5": 0.16293929712460062,
+   "toniot@0.6": 0.1949236776712815,
+   "ciciot@0.5": 0.32278474453311223,
+   "ciciot@0.6": 0.4525546688776039
+  },
+  "pass": false
+ },
+ "holm": {
+  "P1 iot23@0.5 CVA-H<FLTrust": {
+   "p": 0.1376953125,
+   "reject": false
+  },
+  "P3 iot23@0.5 CVA-H<no-gate": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "P1 iot23@0.6 CVA-H<FLTrust": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "P3 iot23@0.6 CVA-H<no-gate": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "P1 medbiot@0.5 CVA-H<FLTrust": {
+   "p": 0.5771484375,
+   "reject": false
+  },
+  "P3 medbiot@0.5 CVA-H<no-gate": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "P1 medbiot@0.6 CVA-H<FLTrust": {
+   "p": 0.7841796875,
+   "reject": false
+  },
+  "P3 medbiot@0.6 CVA-H<no-gate": {
+   "p": 0.0078125,
+   "reject": false
+  },
+  "P1 toniot@0.5 CVA-H<FLTrust": {
+   "p": 0.9033203125,
+   "reject": false
+  },
+  "P3 toniot@0.5 CVA-H<no-gate": {
+   "p": 0.0068359375,
+   "reject": false
+  },
+  "P1 toniot@0.6 CVA-H<FLTrust": {
+   "p": 0.615234375,
+   "reject": false
+  },
+  "P3 toniot@0.6 CVA-H<no-gate": {
+   "p": 0.001953125,
+   "reject": true
+  },
+  "P1 ciciot@0.5 CVA-H<FLTrust": {
+   "p": 0.998046875,
+   "reject": false
+  },
+  "P3 ciciot@0.5 CVA-H<no-gate": {
+   "p": 0.4228515625,
+   "reject": false
+  },
+  "P1 ciciot@0.6 CVA-H<FLTrust": {
+   "p": 0.9580078125,
+   "reject": false
+  },
+  "P3 ciciot@0.6 CVA-H<no-gate": {
+   "p": 0.0009765625,
+   "reject": true
+  }
+ },
+ "n_seeds": {
+  "iot23@0.5": 10,
+  "iot23@0.6": 10,
+  "medbiot@0.5": 10,
+  "medbiot@0.6": 10,
+  "toniot@0.5": 10,
+  "toniot@0.6": 10,
+  "ciciot@0.5": 10,
+  "ciciot@0.6": 10
+ }
+}

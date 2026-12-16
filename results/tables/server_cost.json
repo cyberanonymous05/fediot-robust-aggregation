@@ -1,0 +1,244 @@
+{
+ "host": {
+  "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.35",
+  "cpu": "Intel(R) Xeon(R) CPU E5-2650 v3 @ 2.30GHz",
+  "numpy": "2.2.6"
+ },
+ "unit": "milliseconds per aggregation call",
+ "rows": [
+  {
+   "dataset": "IoT-23",
+   "attack": "none",
+   "FedAvg": {
+    "median_ms": 0.4702740116044879,
+    "max_ms": 1.3583349937107414,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 20.0
+   },
+   "FLTrust": {
+    "median_ms": 1.058526017004624,
+    "max_ms": 1.1390220024622977,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 17.666666666666668
+   },
+   "FedGreed": {
+    "median_ms": 9.074230008991435,
+    "max_ms": 16.442810010630637,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 1.4666666666666666
+   },
+   "CVA-S": {
+    "median_ms": 2.341126004466787,
+    "max_ms": 42.71647200221196,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 19.066666666666666
+   },
+   "CVA-H": {
+    "median_ms": 2.8311589849181473,
+    "max_ms": 42.97086599399336,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 19.066666666666666
+   }
+  },
+  {
+   "dataset": "IoT-23",
+   "attack": "label_flip",
+   "FedAvg": {
+    "median_ms": 0.45094199595041573,
+    "max_ms": 0.4994469927623868,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 20.0
+   },
+   "FLTrust": {
+    "median_ms": 0.9713940089568496,
+    "max_ms": 1.066712022293359,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 15.6
+   },
+   "FedGreed": {
+    "median_ms": 9.484277019510046,
+    "max_ms": 11.926587001653388,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 1.6666666666666667
+   },
+   "CVA-S": {
+    "median_ms": 11.706062010489404,
+    "max_ms": 80.15909598907456,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 18.0
+   },
+   "CVA-H": {
+    "median_ms": 11.462966998806223,
+    "max_ms": 107.07294102758169,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 17.6
+   }
+  },
+  {
+   "dataset": "MedBIoT",
+   "attack": "none",
+   "FedAvg": {
+    "median_ms": 0.41369599057361484,
+    "max_ms": 1.1360739881638438,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 20.0
+   },
+   "FLTrust": {
+    "median_ms": 1.1010080052074045,
+    "max_ms": 1.3120649964548647,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 15.866666666666667
+   },
+   "FedGreed": {
+    "median_ms": 10.980071005178615,
+    "max_ms": 12.984896020498127,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 1.7333333333333334
+   },
+   "CVA-S": {
+    "median_ms": 3.1317269895225763,
+    "max_ms": 92.93199199601077,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 16.266666666666666
+   },
+   "CVA-H": {
+    "median_ms": 3.258045995607972,
+    "max_ms": 120.58628900558688,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 14.8
+   }
+  },
+  {
+   "dataset": "MedBIoT",
+   "attack": "label_flip",
+   "FedAvg": {
+    "median_ms": 0.3913340042345226,
+    "max_ms": 0.41449902346357703,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 20.0
+   },
+   "FLTrust": {
+    "median_ms": 1.0913969890680164,
+    "max_ms": 1.2285650009289384,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 14.866666666666667
+   },
+   "FedGreed": {
+    "median_ms": 11.204214009921998,
+    "max_ms": 13.582538987975568,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 2.2666666666666666
+   },
+   "CVA-S": {
+    "median_ms": 12.033859005896375,
+    "max_ms": 113.46131400205195,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 17.0
+   },
+   "CVA-H": {
+    "median_ms": 12.042696995195001,
+    "max_ms": 114.87088099238463,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 16.8
+   }
+  },
+  {
+   "dataset": "CICIoT2023",
+   "attack": "none",
+   "FedAvg": {
+    "median_ms": 0.3443530004005879,
+    "max_ms": 0.3974130086135119,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 20.0
+   },
+   "FLTrust": {
+    "median_ms": 0.8242479816544801,
+    "max_ms": 0.9576849988661706,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 12.8
+   },
+   "FedGreed": {
+    "median_ms": 7.70810799440369,
+    "max_ms": 9.271000977605581,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 2.066666666666667
+   },
+   "CVA-S": {
+    "median_ms": 58.57026798184961,
+    "max_ms": 65.68319100188091,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 10.4
+   },
+   "CVA-H": {
+    "median_ms": 70.4346009879373,
+    "max_ms": 82.0041420229245,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 6.933333333333334
+   }
+  },
+  {
+   "dataset": "CICIoT2023",
+   "attack": "label_flip",
+   "FedAvg": {
+    "median_ms": 0.34286800655536354,
+    "max_ms": 0.40498701855540276,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 20.0
+   },
+   "FLTrust": {
+    "median_ms": 0.8059790125116706,
+    "max_ms": 1.2823959987144917,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 13.6
+   },
+   "FedGreed": {
+    "median_ms": 7.885236002039164,
+    "max_ms": 9.300645993789658,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 2.066666666666667
+   },
+   "CVA-S": {
+    "median_ms": 58.12771400087513,
+    "max_ms": 65.69473899435252,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 10.8
+   },
+   "CVA-H": {
+    "median_ms": 62.37407901789993,
+    "max_ms": 77.33348800684325,
+    "calls": 15,
+    "mean_clients": 20.0,
+    "mean_kept": 9.533333333333333
+   }
+  }
+ ]
+}

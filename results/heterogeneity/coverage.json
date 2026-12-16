@@ -1,0 +1,385 @@
+[
+ {
+  "dataset": "nbaiot",
+  "n_clients": 54,
+  "holder": [
+   0.889,
+   0.889,
+   0.944,
+   0.963,
+   0.111,
+   0.111,
+   0.722,
+   0.722,
+   0.667,
+   0.759,
+   0.741
+  ],
+  "minority_attack_share": 0.009
+ },
+ {
+  "dataset": "nbaiot_iid",
+  "n_clients": 54,
+  "holder": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.0,
+   0.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "minority_attack_share": 0.009
+ },
+ {
+  "dataset": "nbaiot_acs20",
+  "n_clients": 54,
+  "holder": [
+   0.87,
+   0.981,
+   0.981,
+   1.0,
+   0.611,
+   0.556,
+   0.926,
+   0.926,
+   0.907,
+   0.963,
+   0.963
+  ],
+  "minority_attack_share": 0.0
+ },
+ {
+  "dataset": "iot23",
+  "n_clients": 46,
+  "holder": [
+   0.957,
+   0.413,
+   0.087,
+   0.283,
+   0.174
+  ],
+  "minority_attack_share": 1.0
+ },
+ {
+  "dataset": "iot23_mix5",
+  "n_clients": 46,
+  "holder": [
+   1.0,
+   0.478,
+   0.087,
+   0.304,
+   0.196
+  ],
+  "minority_attack_share": 1.0
+ },
+ {
+  "dataset": "iot23_mix10",
+  "n_clients": 46,
+  "holder": [
+   1.0,
+   0.587,
+   0.109,
+   0.435,
+   0.326
+  ],
+  "minority_attack_share": 0.517
+ },
+ {
+  "dataset": "iot23_mix15",
+  "n_clients": 46,
+  "holder": [
+   1.0,
+   0.652,
+   0.239,
+   0.435,
+   0.457
+  ],
+  "minority_attack_share": 0.517
+ },
+ {
+  "dataset": "iot23_mix25",
+  "n_clients": 46,
+  "holder": [
+   1.0,
+   0.804,
+   0.391,
+   0.609,
+   0.565
+  ],
+  "minority_attack_share": 0.119
+ },
+ {
+  "dataset": "iot23_mix50",
+  "n_clients": 46,
+  "holder": [
+   1.0,
+   0.913,
+   0.587,
+   0.739,
+   0.696
+  ],
+  "minority_attack_share": 0.0
+ },
+ {
+  "dataset": "iot23_mix75",
+  "n_clients": 46,
+  "holder": [
+   1.0,
+   0.957,
+   0.63,
+   0.848,
+   0.848
+  ],
+  "minority_attack_share": 0.0
+ },
+ {
+  "dataset": "iot23_iid",
+  "n_clients": 46,
+  "holder": [
+   1.0,
+   0.978,
+   0.761,
+   0.826,
+   0.935
+  ],
+  "minority_attack_share": 0.0
+ },
+ {
+  "dataset": "iot23_acs5",
+  "n_clients": 46,
+  "holder": [
+   0.957,
+   0.435,
+   0.13,
+   0.326,
+   0.174
+  ],
+  "minority_attack_share": 1.0
+ },
+ {
+  "dataset": "iot23_acs20",
+  "n_clients": 46,
+  "holder": [
+   0.957,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "minority_attack_share": 0.0
+ },
+ {
+  "dataset": "iot23_acs50",
+  "n_clients": 46,
+  "holder": [
+   0.957,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "minority_attack_share": 0.0
+ },
+ {
+  "dataset": "ciciot",
+  "n_clients": 40,
+  "holder": [
+   0.9,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.8,
+   1.0,
+   0.525
+  ],
+  "minority_attack_share": 0.0
+ },
+ {
+  "dataset": "ciciot_mix10",
+  "n_clients": 40,
+  "holder": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.825,
+   1.0,
+   0.575
+  ],
+  "minority_attack_share": 0.0
+ },
+ {
+  "dataset": "ciciot_mix25",
+  "n_clients": 40,
+  "holder": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.7
+  ],
+  "minority_attack_share": 0.0
+ },
+ {
+  "dataset": "ciciot_iid",
+  "n_clients": 40,
+  "holder": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "minority_attack_share": 0.0
+ },
+ {
+  "dataset": "ciciot_acs20",
+  "n_clients": 40,
+  "holder": [
+   0.875,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.975
+  ],
+  "minority_attack_share": 0.0
+ },
+ {
+  "dataset": "ciciot_cov1",
+  "n_clients": 40,
+  "holder": [
+   0.9,
+   0.3,
+   1.0,
+   1.0,
+   1.0,
+   0.75,
+   1.0,
+   0.525
+  ],
+  "minority_attack_share": 0.373
+ },
+ {
+  "dataset": "ciciot_cov3",
+  "n_clients": 40,
+  "holder": [
+   0.9,
+   1.0,
+   1.0,
+   0.3,
+   1.0,
+   0.775,
+   1.0,
+   0.525
+  ],
+  "minority_attack_share": 0.093
+ },
+ {
+  "dataset": "ciciot_cov4",
+  "n_clients": 40,
+  "holder": [
+   0.9,
+   1.0,
+   1.0,
+   0.975,
+   0.3,
+   0.75,
+   1.0,
+   0.575
+  ],
+  "minority_attack_share": 0.148
+ },
+ {
+  "dataset": "medbiot",
+  "n_clients": 42,
+  "holder": [
+   1.0,
+   0.286,
+   0.286,
+   0.381
+  ],
+  "minority_attack_share": 1.0
+ },
+ {
+  "dataset": "medbiot_mix5",
+  "n_clients": 42,
+  "holder": [
+   1.0,
+   0.667,
+   0.714,
+   0.381
+  ],
+  "minority_attack_share": 0.201
+ },
+ {
+  "dataset": "medbiot_mix10",
+  "n_clients": 42,
+  "holder": [
+   1.0,
+   0.929,
+   0.929,
+   0.714
+  ],
+  "minority_attack_share": 0.0
+ },
+ {
+  "dataset": "medbiot_mix25",
+  "n_clients": 42,
+  "holder": [
+   1.0,
+   0.976,
+   0.976,
+   0.976
+  ],
+  "minority_attack_share": 0.0
+ },
+ {
+  "dataset": "medbiot_mix50",
+  "n_clients": 42,
+  "holder": [
+   1.0,
+   0.976,
+   1.0,
+   0.976
+  ],
+  "minority_attack_share": 0.0
+ },
+ {
+  "dataset": "medbiot_iid",
+  "n_clients": 42,
+  "holder": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "minority_attack_share": 0.0
+ },
+ {
+  "dataset": "medbiot_acs20",
+  "n_clients": 42,
+  "holder": [
+   1.0,
+   0.833,
+   0.833,
+   0.762
+  ],
+  "minority_attack_share": 0.0
+ }
+]

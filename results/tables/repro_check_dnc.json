@@ -1,0 +1,20 @@
+[
+ {
+  "grid": "a4_attacks",
+  "file": "9bfba0d6a5e5.json",
+  "defense": "dnc",
+  "attack": "fang_tm",
+  "leaves": 120,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a4_attacks",
+  "file": "a98a1a6bfa3d.json",
+  "defense": "dnc",
+  "attack": "evade_adaptive",
+  "leaves": 120,
+  "exact": true,
+  "diffs": []
+ }
+]

@@ -1,0 +1,294 @@
+{
+ "majority": {
+  "iot23@0.5": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.19594220110847194,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.20827395091053047,
+   "fltrust": 0.3963776722090261,
+   "fedgreed": 0.3492478226444972,
+   "server_only": 0.11270783847980996
+  },
+  "iot23@0.6": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.20007917656373714,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.25783847980997626,
+   "fltrust": 0.5204275534441805,
+   "fedgreed": 0.5033650039588282,
+   "server_only": 0.11270783847980996
+  },
+  "medbiot@0.5": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.16638403990024936,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.42097256857855364,
+   "fltrust": 0.5453366583541147,
+   "fedgreed": 0.1999002493765586,
+   "server_only": 0.20645054031587695
+  },
+  "medbiot@0.6": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.1768412302576891,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.5654031587697423,
+   "fltrust": 0.6570822942643392,
+   "fedgreed": 0.22756442227763926,
+   "server_only": 0.20645054031587695
+  },
+  "toniot@0.5": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.2514850313572359,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.22764169920719443,
+   "fltrust": 0.2181280321855402,
+   "fedgreed": 0.1667849958584783,
+   "server_only": 0.07016921074429061
+  },
+  "toniot@0.6": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.2616258430954917,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.26054904745000596,
+   "fltrust": 0.27115134303632704,
+   "fedgreed": 0.1956454857413324,
+   "server_only": 0.07016921074429061
+  },
+  "ciciot@0.5": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.4826769613431443,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.6746968597782155,
+   "fltrust": 0.6162555705254431,
+   "fedgreed": 0.16662866618302413,
+   "server_only": 0.27401803295678306
+  },
+  "ciciot@0.6": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.4814540366877396,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.718893149549176,
+   "fltrust": 0.6590216602756762,
+   "fedgreed": 0.16450409368846514,
+   "server_only": 0.27401803295678306
+  }
+ },
+ "majority_f1": {
+  "iot23@0.5": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.8530668970044573,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.8401160497349108,
+   "fltrust": 0.7457508752563757,
+   "fedgreed": 0.706369164773934,
+   "server_only": 0.8806043974477564
+  },
+  "iot23@0.6": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.8548237013069059,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.8081312243671676,
+   "fltrust": 0.6534895287239075,
+   "fedgreed": 0.6390348593323804,
+   "server_only": 0.8806043974477564
+  },
+  "medbiot@0.5": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.8621204205394489,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.7071787020072162,
+   "fltrust": 0.6278248007224339,
+   "fedgreed": 0.8536747767543783,
+   "server_only": 0.8336833357182414
+  },
+  "medbiot@0.6": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.8510649118976359,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.5689324293606418,
+   "fltrust": 0.5365183186251409,
+   "fedgreed": 0.8357365202849195,
+   "server_only": 0.8336833357182414
+  },
+  "toniot@0.5": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.7889212216537664,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.7875503219246135,
+   "fltrust": 0.8057120736152381,
+   "fedgreed": 0.8571600826945444,
+   "server_only": 0.9076194214596743
+  },
+  "toniot@0.6": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.7822481069845908,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.7582375135730868,
+   "fltrust": 0.7665526783852105,
+   "fedgreed": 0.8336681112322968,
+   "server_only": 0.9076194214596743
+  },
+  "ciciot@0.5": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.518495290093083,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.36407263715580396,
+   "fltrust": 0.4428903542500854,
+   "fedgreed": 0.7838816010841743,
+   "server_only": 0.6403664004302959
+  },
+  "ciciot@0.6": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.5109325517315322,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.32414801952953554,
+   "fltrust": 0.41420175496441247,
+   "fedgreed": 0.7801996604796354,
+   "server_only": 0.6403664004302959
+  }
+ },
+ "S1": {
+  "n_cells": 2,
+  "pass": false
+ },
+ "S2": {
+  "n_cells": 3,
+  "pass": false
+ },
+ "S3": {
+  "detail": {
+   "iot23": {
+    "fedavg": 0.9334771689584855,
+    "cvap:lam=0,tail=0.5,z=0,ew=1": 0.8931617081775596,
+    "server_only": 0.8806043974477564
+   },
+   "medbiot": {
+    "fedavg": 0.9009377082473318,
+    "cvap:lam=0,tail=0.5,z=0,ew=1": 0.8854178717463927,
+    "server_only": 0.8336833357182414
+   },
+   "toniot": {
+    "fedavg": 0.9309783243137542,
+    "cvap:lam=0,tail=0.5,z=0,ew=1": 0.9129209420924271,
+    "server_only": 0.9076194214596743
+   },
+   "ciciot": {
+    "fedavg": 0.8048671490226035,
+    "cvap:lam=0,tail=0.5,z=0,ew=1": 0.7526271807646934,
+    "server_only": 0.6403664004302959
+   }
+  },
+  "n_ok": 2,
+  "pass": false
+ },
+ "S4": {
+  "n_cells": 2,
+  "pass": false
+ },
+ "holm": {
+  "S1 iot23@0.5 CVA-P<server only": {
+   "p": 0.998046875,
+   "reject": false
+  },
+  "S2 iot23@0.5 FedGreed<server only": {
+   "p": 1.0,
+   "reject": false
+  },
+  "S1 iot23@0.6 CVA-P<server only": {
+   "p": 0.9990234375,
+   "reject": false
+  },
+  "S2 iot23@0.6 FedGreed<server only": {
+   "p": 1.0,
+   "reject": false
+  },
+  "S1 medbiot@0.5 CVA-P<server only": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "S2 medbiot@0.5 FedGreed<server only": {
+   "p": 0.2158203125,
+   "reject": false
+  },
+  "S1 medbiot@0.6 CVA-P<server only": {
+   "p": 0.001953125,
+   "reject": true
+  },
+  "S2 medbiot@0.6 FedGreed<server only": {
+   "p": 0.947265625,
+   "reject": false
+  },
+  "S1 toniot@0.5 CVA-P<server only": {
+   "p": 1.0,
+   "reject": false
+  },
+  "S2 toniot@0.5 FedGreed<server only": {
+   "p": 0.9970703125,
+   "reject": false
+  },
+  "S1 toniot@0.6 CVA-P<server only": {
+   "p": 1.0,
+   "reject": false
+  },
+  "S2 toniot@0.6 FedGreed<server only": {
+   "p": 1.0,
+   "reject": false
+  },
+  "S1 ciciot@0.5 CVA-P<server only": {
+   "p": 1.0,
+   "reject": false
+  },
+  "S2 ciciot@0.5 FedGreed<server only": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "S1 ciciot@0.6 CVA-P<server only": {
+   "p": 1.0,
+   "reject": false
+  },
+  "S2 ciciot@0.6 FedGreed<server only": {
+   "p": 0.0009765625,
+   "reject": true
+  }
+ },
+ "server_only": {
+  "iot23": {
+   "miss": 0.11270783847980996,
+   "fpr": 0.1236315789473684,
+   "f1": 0.8806043974477564
+  },
+  "medbiot": {
+   "miss": 0.20645054031587695,
+   "fpr": 0.10485714285714284,
+   "f1": 0.8336833357182414
+  },
+  "toniot": {
+   "miss": 0.07016921074429061,
+   "fpr": 0.09565610859728506,
+   "f1": 0.9076194214596743
+  },
+  "ciciot": {
+   "miss": 0.27401803295678306,
+   "fpr": 0.28762499999999996,
+   "f1": 0.6403664004302959
+  }
+ },
+ "check_attacker_changes_nothing": {
+  "iot23": {
+   "490": 0.0
+  },
+  "medbiot": {
+   "490": 0.0
+  },
+  "toniot": {
+   "490": 0.0
+  },
+  "ciciot": {
+   "490": 0.0
+  }
+ },
+ "thirty_descriptive": {
+  "iot23": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.16959619952494062,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.16561757719714965,
+   "fltrust": 0.2947743467933492,
+   "fedgreed": 0.2825613618368963,
+   "server_only": 0.11270783847980996
+  },
+  "medbiot": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.1854696591853699,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.24165419783873648,
+   "fltrust": 0.3217871986699917,
+   "fedgreed": 0.21753948462177886,
+   "server_only": 0.20645054031587695
+  },
+  "toniot": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.1292628091350136,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.16722281386818127,
+   "fltrust": 0.15226600402319254,
+   "fedgreed": 0.15641935865578036,
+   "server_only": 0.07016921074429061
+  },
+  "ciciot": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.343191004249145,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.5133640791791895,
+   "fltrust": 0.3424137216291844,
+   "fedgreed": 0.16285107265001553,
+   "server_only": 0.27401803295678306
+  }
+ },
+ "n_seeds": {
+  "iot23": 10,
+  "medbiot": 10,
+  "toniot": 10,
+  "ciciot": 10
+ }
+}

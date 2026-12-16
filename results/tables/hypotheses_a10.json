@@ -1,0 +1,29 @@
+{
+ "A10.C1": {
+  "verdict": "FAIL"
+ },
+ "A10.C2": {
+  "verdict": "FAIL"
+ },
+ "A10.C3": {
+  "verdict": "PASS"
+ },
+ "A10.C4": {
+  "verdict": "PASS"
+ },
+ "A10.C5": {
+  "verdict": "FAIL"
+ },
+ "A10.C6": {
+  "verdict": "PASS"
+ },
+ "A10.R1": {
+  "verdict": "PASS"
+ },
+ "A10.T1": {
+  "verdict": "FAIL"
+ },
+ "A10.T2": {
+  "verdict": "PASS"
+ }
+}

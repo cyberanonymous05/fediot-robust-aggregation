@@ -1,0 +1,203 @@
+{
+ "cells": 96,
+ "equivalent": 80,
+ "by_contrast": {
+  "mixed-uniform8": {
+   "sum": 45,
+   "count": 48
+  },
+  "mixed2-uniform8": {
+   "sum": 35,
+   "count": 48
+  }
+ },
+ "by_dataset": {
+  "iot23": {
+   "sum": 36,
+   "count": 48
+  },
+  "nbaiot": {
+   "sum": 44,
+   "count": 48
+  }
+ },
+ "not_equivalent": [
+  {
+   "dataset": "iot23",
+   "task": "behavior",
+   "defense": "bk_rfa",
+   "contrast": "mixed2-uniform8",
+   "mean": -0.0197,
+   "lo90": -0.0333,
+   "hi90": -0.0064,
+   "margin": 0.03,
+   "equivalent": false
+  },
+  {
+   "dataset": "iot23",
+   "task": "behavior",
+   "defense": "bulyan",
+   "contrast": "mixed2-uniform8",
+   "mean": 0.022,
+   "lo90": 0.0097,
+   "hi90": 0.0334,
+   "margin": 0.03,
+   "equivalent": false
+  },
+  {
+   "dataset": "iot23",
+   "task": "behavior",
+   "defense": "fedavg",
+   "contrast": "mixed2-uniform8",
+   "mean": -0.0516,
+   "lo90": -0.0704,
+   "hi90": -0.0333,
+   "margin": 0.03,
+   "equivalent": false
+  },
+  {
+   "dataset": "iot23",
+   "task": "behavior",
+   "defense": "flame",
+   "contrast": "mixed2-uniform8",
+   "mean": -0.0453,
+   "lo90": -0.057,
+   "hi90": -0.0351,
+   "margin": 0.03,
+   "equivalent": false
+  },
+  {
+   "dataset": "iot23",
+   "task": "behavior",
+   "defense": "median",
+   "contrast": "mixed2-uniform8",
+   "mean": 0.0274,
+   "lo90": 0.0141,
+   "hi90": 0.043,
+   "margin": 0.03,
+   "equivalent": false
+  },
+  {
+   "dataset": "iot23",
+   "task": "behavior",
+   "defense": "multikrum",
+   "contrast": "mixed2-uniform8",
+   "mean": 0.0428,
+   "lo90": 0.0161,
+   "hi90": 0.066,
+   "margin": 0.03,
+   "equivalent": false
+  },
+  {
+   "dataset": "iot23",
+   "task": "behavior",
+   "defense": "nat2",
+   "contrast": "mixed-uniform8",
+   "mean": 0.0226,
+   "lo90": 0.0106,
+   "hi90": 0.035,
+   "margin": 0.03,
+   "equivalent": false
+  },
+  {
+   "dataset": "iot23",
+   "task": "behavior",
+   "defense": "nat2",
+   "contrast": "mixed2-uniform8",
+   "mean": 0.072,
+   "lo90": 0.0415,
+   "hi90": 0.1038,
+   "margin": 0.03,
+   "equivalent": false
+  },
+  {
+   "dataset": "iot23",
+   "task": "behavior",
+   "defense": "rfa",
+   "contrast": "mixed2-uniform8",
+   "mean": -0.0477,
+   "lo90": -0.0629,
+   "hi90": -0.0322,
+   "margin": 0.03,
+   "equivalent": false
+  },
+  {
+   "dataset": "iot23",
+   "task": "behavior",
+   "defense": "trimmed_mean",
+   "contrast": "mixed-uniform8",
+   "mean": 0.0231,
+   "lo90": 0.0102,
+   "hi90": 0.0357,
+   "margin": 0.03,
+   "equivalent": false
+  },
+  {
+   "dataset": "iot23",
+   "task": "behavior",
+   "defense": "trimmed_mean",
+   "contrast": "mixed2-uniform8",
+   "mean": 0.0582,
+   "lo90": 0.0341,
+   "hi90": 0.0809,
+   "margin": 0.03,
+   "equivalent": false
+  },
+  {
+   "dataset": "iot23",
+   "task": "binary",
+   "defense": "fedavg",
+   "contrast": "mixed2-uniform8",
+   "mean": -0.0211,
+   "lo90": -0.0344,
+   "hi90": -0.0092,
+   "margin": 0.03,
+   "equivalent": false
+  },
+  {
+   "dataset": "nbaiot",
+   "task": "family",
+   "defense": "bk_cclip",
+   "contrast": "mixed2-uniform8",
+   "mean": 0.012,
+   "lo90": 0.0004,
+   "hi90": 0.0251,
+   "margin": 0.02,
+   "equivalent": false
+  },
+  {
+   "dataset": "nbaiot",
+   "task": "family",
+   "defense": "fedavg",
+   "contrast": "mixed2-uniform8",
+   "mean": -0.0429,
+   "lo90": -0.069,
+   "hi90": -0.0212,
+   "margin": 0.02,
+   "equivalent": false
+  },
+  {
+   "dataset": "nbaiot",
+   "task": "family",
+   "defense": "multikrum",
+   "contrast": "mixed-uniform8",
+   "mean": 0.0098,
+   "lo90": -0.0003,
+   "hi90": 0.0298,
+   "margin": 0.02,
+   "equivalent": false
+  },
+  {
+   "dataset": "nbaiot",
+   "task": "family",
+   "defense": "multikrum",
+   "contrast": "mixed2-uniform8",
+   "mean": 0.0087,
+   "lo90": -0.0022,
+   "hi90": 0.0288,
+   "margin": 0.02,
+   "equivalent": false
+  }
+ ],
+ "smallest_margin_for_all": 0.10381605122704578
+}

@@ -1,0 +1,71 @@
+[
+ {
+  "dataset": "iot23_red",
+  "n_clients": 36,
+  "holder": [
+   0.972,
+   0.417,
+   0.111,
+   0.222,
+   0.111
+  ],
+  "minority_attack_share": 1.0
+ },
+ {
+  "dataset": "iot23_red_acsin20",
+  "n_clients": 36,
+  "holder": [
+   0.972,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "minority_attack_share": 0.0
+ },
+ {
+  "dataset": "iot23_red_acsood20",
+  "n_clients": 36,
+  "holder": [
+   0.972,
+   1.0,
+   0.889,
+   1.0,
+   1.0
+  ],
+  "minority_attack_share": 0.0
+ },
+ {
+  "dataset": "medbiot_red",
+  "n_clients": 33,
+  "holder": [
+   1.0,
+   0.273,
+   0.273,
+   0.424
+  ],
+  "minority_attack_share": 1.0
+ },
+ {
+  "dataset": "medbiot_red_acsin20",
+  "n_clients": 33,
+  "holder": [
+   1.0,
+   0.848,
+   0.848,
+   0.758
+  ],
+  "minority_attack_share": 0.0
+ },
+ {
+  "dataset": "medbiot_red_acsood20",
+  "n_clients": 33,
+  "holder": [
+   1.0,
+   0.848,
+   0.848,
+   0.758
+  ],
+  "minority_attack_share": 0.0
+ }
+]

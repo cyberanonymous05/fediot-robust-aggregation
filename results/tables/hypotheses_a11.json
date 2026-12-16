@@ -1,0 +1,20 @@
+{
+ "A11.E1": {
+  "verdict": "FAIL"
+ },
+ "A11.E2": {
+  "verdict": "PASS"
+ },
+ "A11.E3": {
+  "verdict": "FAIL"
+ },
+ "A11.E4": {
+  "verdict": "FAIL"
+ },
+ "A11.E5": {
+  "verdict": "PASS"
+ },
+ "A11.E6": {
+  "verdict": "PASS"
+ }
+}

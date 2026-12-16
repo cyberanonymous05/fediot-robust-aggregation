@@ -1,0 +1,61 @@
+{
+ "config": {
+  "host_worker": false,
+  "port": null,
+  "clients": null,
+  "dataset": "medbiot",
+  "task": "binary",
+  "defense": "fedavg",
+  "bits": "mixed",
+  "seed": 410,
+  "rounds": 100,
+  "hosts": 5,
+  "mode": "exact",
+  "hidden": [
+   64,
+   32
+  ],
+  "compare": true
+ },
+ "final": {
+  "f1": 0.9020666241416754,
+  "acc": 0.9033284385707293,
+  "miss": 0.13657522859517873,
+  "fpr": 0.039523809523809524,
+  "asr": 0.4058187863674148,
+  "f1_mcu": 0.9456275739345879,
+  "f1_pi": 0.9058127921163993,
+  "f1_phone": 0.8118856215170871,
+  "benign_rate_by_class": {
+   "0": 0.9604761904761905,
+   "1": 0.34020833333333333,
+   "2": 0.0020833333333333333,
+   "3": 0.0
+  }
+ },
+ "bytes_up_wire": 17237225,
+ "bytes_up_payload": 17187225,
+ "bytes_down_wire": 137975697,
+ "model_bytes_down": 68880,
+ "round_s_mean": 0.04767631769180298,
+ "round_s_p95": 0.05211615562438965,
+ "client_train_cpu_s_mean": 0.006543682999999988,
+ "client_train_cpu_s_p95": 0.010022400000000209,
+ "host_maxrss_mb": [
+  402.5625,
+  418.109375,
+  416.0625,
+  397.640625,
+  415.703125
+ ],
+ "n_hosts": 5,
+ "n_params": 8610,
+ "simulator": {
+  "f1": 0.9020666241416754,
+  "miss": 0.13657522859517873,
+  "bytes_up": 17079225
+ },
+ "f1_equal": true,
+ "miss_equal": true,
+ "f1_abs_diff": 0.0
+}

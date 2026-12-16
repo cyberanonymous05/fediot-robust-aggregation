@@ -1,0 +1,165 @@
+{
+ "N-BaIoT": {
+  "n_in": 115,
+  "mean_client_train_rows": 2446.203703703704,
+  "batches_per_epoch": 38,
+  "insn_per_batch": 9297989,
+  "insn_nonlinear_residual": 5341,
+  "insn_train_epoch": 353328923,
+  "bits": {
+   "2": {
+    "insn_quant_pack": 251071,
+    "payload_bytes": 2441,
+    "insn_round_total": 353579994,
+    "quant_share_of_round": 0.0007100825959061474,
+    "modelled_seconds_at_1p5GHz": [
+     0.117859998,
+     0.294649995
+    ]
+   },
+   "4": {
+    "insn_quant_pack": 289350,
+    "payload_bytes": 4833,
+    "insn_round_total": 353618273,
+    "quant_share_of_round": 0.0008182552263072672,
+    "modelled_seconds_at_1p5GHz": [
+     0.11787275766666666,
+     0.2946818941666667
+    ]
+   },
+   "8": {
+    "insn_quant_pack": 365831,
+    "payload_bytes": 9618,
+    "insn_round_total": 353694754,
+    "quant_share_of_round": 0.0010343127678959015,
+    "modelled_seconds_at_1p5GHz": [
+     0.11789825133333333,
+     0.29474562833333334
+    ]
+   },
+   "16": {
+    "insn_quant_pack": 442445,
+    "payload_bytes": 19188,
+    "insn_round_total": 353771368,
+    "quant_share_of_round": 0.0012506523704880492,
+    "modelled_seconds_at_1p5GHz": [
+     0.11792378933333333,
+     0.29480947333333335
+    ]
+   }
+  },
+  "working_set_bytes_without_dataset": 235412
+ },
+ "IoT-23": {
+  "n_in": 67,
+  "mean_client_train_rows": 585.7826086956521,
+  "batches_per_epoch": 9,
+  "insn_per_batch": 6684289,
+  "insn_nonlinear_residual": 11536,
+  "insn_train_epoch": 60170137,
+  "bits": {
+   "2": {
+    "insn_quant_pack": 171406,
+    "payload_bytes": 1673,
+    "insn_round_total": 60341543,
+    "quant_share_of_round": 0.0028405969002151636,
+    "modelled_seconds_at_1p5GHz": [
+     0.020113847666666667,
+     0.05028461916666667
+    ]
+   },
+   "4": {
+    "insn_quant_pack": 197425,
+    "payload_bytes": 3297,
+    "insn_round_total": 60367562,
+    "quant_share_of_round": 0.0032703821963192747,
+    "modelled_seconds_at_1p5GHz": [
+     0.020122520666666668,
+     0.050306301666666664
+    ]
+   },
+   "8": {
+    "insn_quant_pack": 249317,
+    "payload_bytes": 6546,
+    "insn_round_total": 60419454,
+    "quant_share_of_round": 0.004126435833067939,
+    "modelled_seconds_at_1p5GHz": [
+     0.020139818,
+     0.050349545
+    ]
+   },
+   "16": {
+    "insn_quant_pack": 301439,
+    "payload_bytes": 13044,
+    "insn_round_total": 60471576,
+    "quant_share_of_round": 0.0049848047618272755,
+    "modelled_seconds_at_1p5GHz": [
+     0.020157192,
+     0.05039298
+    ]
+   }
+  },
+  "working_set_bytes_without_dataset": 235412
+ },
+ "MedBIoT": {
+  "n_in": 100,
+  "mean_client_train_rows": 1434.3333333333333,
+  "batches_per_epoch": 22,
+  "insn_per_batch": 8481418,
+  "insn_nonlinear_residual": 6494,
+  "insn_train_epoch": 186597690,
+  "bits": {
+   "2": {
+    "insn_quant_pack": 226094,
+    "payload_bytes": 2201,
+    "insn_round_total": 186823784,
+    "quant_share_of_round": 0.0012101992324489049,
+    "modelled_seconds_at_1p5GHz": [
+     0.06227459466666667,
+     0.15568648666666668
+    ]
+   },
+   "4": {
+    "insn_quant_pack": 260346,
+    "payload_bytes": 4353,
+    "insn_round_total": 186858036,
+    "quant_share_of_round": 0.0013932823311917932,
+    "modelled_seconds_at_1p5GHz": [
+     0.062286012,
+     0.15571503
+    ]
+   },
+   "8": {
+    "insn_quant_pack": 329327,
+    "payload_bytes": 8658,
+    "insn_round_total": 186927017,
+    "quant_share_of_round": 0.001761794551078724,
+    "modelled_seconds_at_1p5GHz": [
+     0.06230900566666667,
+     0.15577251416666665
+    ]
+   },
+   "16": {
+    "insn_quant_pack": 398289,
+    "payload_bytes": 17268,
+    "insn_round_total": 186995979,
+    "quant_share_of_round": 0.0021299334998000144,
+    "modelled_seconds_at_1p5GHz": [
+     0.062331993,
+     0.1558299825
+    ]
+   }
+  },
+  "working_set_bytes_without_dataset": 235412
+ },
+ "_method": {
+  "compiler": "aarch64-linux-gnu-gcc -O2 -march=armv8-a",
+  "emulator": "qemu-aarch64 -singlestep -d exec",
+  "ipc_range_assumed": [
+   0.8,
+   2.0
+  ],
+  "clock_hz_assumed": 1500000000.0,
+  "note": "instruction counts exact; time modelled from assumed IPC and clock; not a device measurement; no energy claimed"
+ }
+}

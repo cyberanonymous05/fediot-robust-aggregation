@@ -1,0 +1,145 @@
+{
+ "host": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+ "n_updates": 20,
+ "reps": 30,
+ "ms": {
+  "6597": {
+   "fedavg": {
+    "median": 0.036,
+    "p90": 0.037
+   },
+   "median": {
+    "median": 1.216,
+    "p90": 1.343
+   },
+   "trimmed_mean": {
+    "median": 0.696,
+    "p90": 0.718
+   },
+   "multikrum": {
+    "median": 0.151,
+    "p90": 0.161
+   },
+   "bulyan": {
+    "median": 1.556,
+    "p90": 1.713
+   },
+   "cclip": {
+    "median": 1.532,
+    "p90": 1.661
+   },
+   "rfa": {
+    "median": 2.121,
+    "p90": 2.889
+   },
+   "fltrust": {
+    "median": 0.168,
+    "p90": 0.18
+   },
+   "flame": {
+    "median": 0.473,
+    "p90": 0.511
+   },
+   "bk_cclip": {
+    "median": 0.785,
+    "p90": 0.867
+   },
+   "bk_rfa": {
+    "median": 1.116,
+    "p90": 1.147
+   }
+  },
+  "9603": {
+   "fedavg": {
+    "median": 0.075,
+    "p90": 0.117
+   },
+   "median": {
+    "median": 1.779,
+    "p90": 1.884
+   },
+   "trimmed_mean": {
+    "median": 1.043,
+    "p90": 1.064
+   },
+   "multikrum": {
+    "median": 0.199,
+    "p90": 0.206
+   },
+   "bulyan": {
+    "median": 2.323,
+    "p90": 2.465
+   },
+   "cclip": {
+    "median": 2.388,
+    "p90": 2.507
+   },
+   "rfa": {
+    "median": 4.171,
+    "p90": 4.486
+   },
+   "fltrust": {
+    "median": 0.21,
+    "p90": 0.226
+   },
+   "flame": {
+    "median": 0.577,
+    "p90": 0.598
+   },
+   "bk_cclip": {
+    "median": 1.127,
+    "p90": 1.259
+   },
+   "bk_rfa": {
+    "median": 1.907,
+    "p90": 1.976
+   }
+  },
+  "100000": {
+   "fedavg": {
+    "median": 0.596,
+    "p90": 0.605
+   },
+   "median": {
+    "median": 18.795,
+    "p90": 19.002
+   },
+   "trimmed_mean": {
+    "median": 10.661,
+    "p90": 10.806
+   },
+   "multikrum": {
+    "median": 2.072,
+    "p90": 2.103
+   },
+   "bulyan": {
+    "median": 24.792,
+    "p90": 25.091
+   },
+   "cclip": {
+    "median": 25.986,
+    "p90": 26.586
+   },
+   "rfa": {
+    "median": 52.325,
+    "p90": 53.534
+   },
+   "fltrust": {
+    "median": 4.095,
+    "p90": 5.622
+   },
+   "flame": {
+    "median": 6.84,
+    "p90": 10.838
+   },
+   "bk_cclip": {
+    "median": 16.39,
+    "p90": 16.829
+   },
+   "bk_rfa": {
+    "median": 32.72,
+    "p90": 33.741
+   }
+  }
+ }
+}

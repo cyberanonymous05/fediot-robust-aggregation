@@ -1,0 +1,211 @@
+{
+ "majority": {
+  "iot23@0.5": {
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.163895486935867,
+   "cva:mode=abs,z=-0.5,anchor=2": 0.20467141726049087,
+   "fltrust": 0.29538796516231197,
+   "fedgreed": 0.4284441805225653
+  },
+  "iot23@0.6": {
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.1799881235154394,
+   "cva:mode=abs,z=-0.5,anchor=2": 0.38568883610451304,
+   "fltrust": 0.3918250197941409,
+   "fedgreed": 0.42529691211401427
+  },
+  "medbiot@0.5": {
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.1503990024937656,
+   "cva:mode=abs,z=-0.5,anchor=2": 0.16582709891936825,
+   "fltrust": 0.44335827098919367,
+   "fedgreed": 0.1720864505403159
+  },
+  "medbiot@0.6": {
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.1511388196176226,
+   "cva:mode=abs,z=-0.5,anchor=2": 0.16866999168744806,
+   "fltrust": 0.5767664172901081,
+   "fedgreed": 0.1721695760598504
+  },
+  "toniot@0.5": {
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.08720861436516389,
+   "cva:mode=abs,z=-0.5,anchor=2": 0.12644657436989704,
+   "fltrust": 0.22217489054549758,
+   "fedgreed": 0.15678617915039642
+  },
+  "toniot@0.6": {
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.11279138563483611,
+   "cva:mode=abs,z=-0.5,anchor=2": 0.14627854691752457,
+   "fltrust": 0.2964501242456514,
+   "fedgreed": 0.18331558395456157
+  },
+  "ciciot@0.5": {
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.36120841537983206,
+   "cva:mode=abs,z=-0.5,anchor=2": 0.5108975023318478,
+   "fltrust": 0.6487770753445952,
+   "fedgreed": 0.15819255881438493
+  },
+  "ciciot@0.6": {
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.3472069644522749,
+   "cva:mode=abs,z=-0.5,anchor=2": 0.7715048191522438,
+   "fltrust": 0.7093222095553944,
+   "fedgreed": 0.15932220955539436
+  }
+ },
+ "G1": {
+  "n_cells": 8,
+  "pass": true
+ },
+ "G2": {
+  "n_cells": 8,
+  "pass": true
+ },
+ "G3": {
+  "n_cells": 6,
+  "diff": {
+   "iot23@0.5": -0.2645486935866983,
+   "iot23@0.6": -0.24530878859857486,
+   "medbiot@0.5": -0.021687448046550317,
+   "medbiot@0.6": -0.021030756442227794,
+   "toniot@0.5": -0.06957756478523253,
+   "toniot@0.6": -0.07052419831972546,
+   "ciciot@0.5": 0.20301585656544713,
+   "ciciot@0.6": 0.18788475489688053
+  },
+  "pass": true
+ },
+ "G4": {
+  "detail": {
+   "iot23": {
+    "fedavg": 0.9353372078340095,
+    "fltrust": 0.8916333440558214,
+    "cva:mode=abs,z=-0.5,anchor=2": 0.941274939539442,
+    "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.9264283291952099,
+    "fedgreed": 0.7654467596402019
+   },
+   "medbiot": {
+    "fedavg": 0.899677355698228,
+    "fltrust": 0.8862496695009577,
+    "cva:mode=abs,z=-0.5,anchor=2": 0.8974288790988053,
+    "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.8927648139455295,
+    "fedgreed": 0.8482766674383468
+   },
+   "toniot": {
+    "fedavg": 0.9204174867128213,
+    "fltrust": 0.9058104158719473,
+    "cva:mode=abs,z=-0.5,anchor=2": 0.9039606220880222,
+    "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.9230930707865529,
+    "fedgreed": 0.8721290212230486
+   },
+   "ciciot": {
+    "fedavg": 0.8066369693398586,
+    "fltrust": 0.7901724028364884,
+    "cva:mode=abs,z=-0.5,anchor=2": 0.7999446874612192,
+    "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.7690432924596278,
+    "fedgreed": 0.7845349031579676
+   }
+  },
+  "n_over_fedgreed": 3,
+  "n_near_fedavg": 3,
+  "pass": true
+ },
+ "G5": {
+  "detail": {
+   "iot23": {
+    "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.17747426761678545,
+    "cva:mode=abs,z=-0.5,anchor=2": 0.2108669833729216,
+    "fltrust": 0.2638163103721298,
+    "fedgreed": 0.2904592240696754
+   },
+   "medbiot": {
+    "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.22421446384039903,
+    "cva:mode=abs,z=-0.5,anchor=2": 0.24630091438071489,
+    "fltrust": 0.2385785536159601,
+    "fedgreed": 0.21258520365752287
+   },
+   "toniot": {
+    "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.16918707845225417,
+    "cva:mode=abs,z=-0.5,anchor=2": 0.14917761211690925,
+    "fltrust": 0.15211217607383742,
+    "fedgreed": 0.16075020707608567
+   },
+   "ciciot": {
+    "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.47765571561819875,
+    "cva:mode=abs,z=-0.5,anchor=2": 0.3757176909524303,
+    "fltrust": 0.37716861850969013,
+    "fedgreed": 0.16734376619338792
+   }
+  },
+  "n_within": 3,
+  "pass": true
+ },
+ "holm": {
+  "G1 iot23@0.5 CVA-H<CVA-S": {
+   "p": 0.0966796875,
+   "reject": false
+  },
+  "G2 iot23@0.5 CVA-H<FLTrust": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "G1 iot23@0.6 CVA-H<CVA-S": {
+   "p": 0.001953125,
+   "reject": true
+  },
+  "G2 iot23@0.6 CVA-H<FLTrust": {
+   "p": 0.001953125,
+   "reject": true
+  },
+  "G1 medbiot@0.5 CVA-H<CVA-S": {
+   "p": 0.0048828125,
+   "reject": true
+  },
+  "G2 medbiot@0.5 CVA-H<FLTrust": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "G1 medbiot@0.6 CVA-H<CVA-S": {
+   "p": 0.009765625,
+   "reject": true
+  },
+  "G2 medbiot@0.6 CVA-H<FLTrust": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "G1 toniot@0.5 CVA-H<CVA-S": {
+   "p": 0.0244140625,
+   "reject": true
+  },
+  "G2 toniot@0.5 CVA-H<FLTrust": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "G1 toniot@0.6 CVA-H<CVA-S": {
+   "p": 0.001953125,
+   "reject": true
+  },
+  "G2 toniot@0.6 CVA-H<FLTrust": {
+   "p": 0.001953125,
+   "reject": true
+  },
+  "G1 ciciot@0.5 CVA-H<CVA-S": {
+   "p": 0.0068359375,
+   "reject": true
+  },
+  "G2 ciciot@0.5 CVA-H<FLTrust": {
+   "p": 0.001953125,
+   "reject": true
+  },
+  "G1 ciciot@0.6 CVA-H<CVA-S": {
+   "p": 0.001953125,
+   "reject": true
+  },
+  "G2 ciciot@0.6 CVA-H<FLTrust": {
+   "p": 0.0009765625,
+   "reject": true
+  }
+ },
+ "n_seeds": {
+  "iot23": 10,
+  "medbiot": 10,
+  "toniot": 10,
+  "ciciot": 10
+ }
+}

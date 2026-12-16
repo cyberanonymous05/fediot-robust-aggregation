@@ -1,0 +1,56 @@
+[
+ {
+  "grid": "final_main",
+  "file": "7c2b5a496138.json",
+  "defense": "multikrum",
+  "attack": "dba",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_evade",
+  "file": "b9a9762da5fa.json",
+  "defense": "rfa",
+  "attack": "evade_adaptive",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_root",
+  "file": "111d8ae0eefb.json",
+  "defense": "fltrust",
+  "attack": "none",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "ext_share",
+  "file": "53fb6cd4b41a.json",
+  "defense": "multikrum",
+  "attack": "ipm",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a4_medbiot",
+  "file": "bfc5ee9f52a6.json",
+  "defense": "multikrum",
+  "attack": "evade_adaptive",
+  "leaves": 119,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a4_attacks",
+  "file": "bde243708ee8.json",
+  "defense": "nnm_cclip",
+  "attack": "evade_adaptive",
+  "leaves": 126,
+  "exact": true,
+  "diffs": []
+ }
+]

@@ -1,0 +1,353 @@
+{
+ "C1": {
+  "detail": {
+   "iot23": {
+    "fedavg": 0.9347589422420395,
+    "fltrust": 0.9203890823826659,
+    "cva:mode=abs,z=-0.5,anchor=2": 0.9398165913212029,
+    "server_only": 0.8888558434570164,
+    "ok": true
+   },
+   "medbiot": {
+    "fedavg": 0.8918737699735434,
+    "fltrust": 0.8731261975512412,
+    "cva:mode=abs,z=-0.5,anchor=2": 0.8889792871282877,
+    "server_only": 0.8313661920906836,
+    "ok": true
+   },
+   "toniot": {
+    "fedavg": 0.9385011153349401,
+    "fltrust": 0.8994368705733178,
+    "cva:mode=abs,z=-0.5,anchor=2": 0.8998762044660322,
+    "server_only": 0.9046296566569636,
+    "ok": false
+   }
+  },
+  "pass": false
+ },
+ "C2": {
+  "detail": {
+   "iot23": {
+    "fltrust": 0.20118764845605702,
+    "cva": 0.2040380047505938
+   },
+   "medbiot": {
+    "fltrust": 0.21932668329177057,
+    "cva": 0.2743391521197008
+   },
+   "toniot": {
+    "fltrust": 0.1817891373801917,
+    "cva": 0.15530706425275115
+   }
+  },
+  "pass": false
+ },
+ "C3": {
+  "detail": {
+   "iot23": {
+    "cva": 0.16359857482185272,
+    "fltrust": 0.21454869358669834
+   },
+   "medbiot": {
+    "cva": 0.1641645885286783,
+    "fltrust": 0.2705070656691604
+   },
+   "toniot": {
+    "cva": 0.12151224707135251,
+    "fltrust": 0.1973494261034197
+   }
+  },
+  "pass": true
+ },
+ "C4": {
+  "detail": {
+   "iot23@0.5": {
+    "median": 1.0,
+    "fltrust": 0.2751583531274743,
+    "cva:mode=abs,z=-0.5,anchor=2": 0.1813341250989707
+   },
+   "iot23@0.6": {
+    "median": 1.0,
+    "fltrust": 0.3342438638163104,
+    "cva:mode=abs,z=-0.5,anchor=2": 0.22298099762470308
+   },
+   "medbiot@0.5": {
+    "median": 1.0,
+    "fltrust": 0.4617871986699916,
+    "cva:mode=abs,z=-0.5,anchor=2": 0.17525353283458023
+   },
+   "medbiot@0.6": {
+    "median": 1.0,
+    "fltrust": 0.5495428096425602,
+    "cva:mode=abs,z=-0.5,anchor=2": 0.2862261014131338
+   },
+   "toniot@0.5": {
+    "median": 1.0,
+    "fltrust": 0.2646905691634126,
+    "cva:mode=abs,z=-0.5,anchor=2": 0.13827949355105904
+   },
+   "toniot@0.6": {
+    "median": 1.0,
+    "fltrust": 0.35527156549520766,
+    "cva:mode=abs,z=-0.5,anchor=2": 0.13158206129452138
+   }
+  },
+  "C4a_cva_le_0.30_in_ge5_of_6": true,
+  "C4b_cva_lt_fltrust_in_ge5_of_6": true,
+  "C4c_median_gt_0.9_in_all_6": true,
+  "pass": true
+ },
+ "C5": {
+  "detail": {
+   "iot23": {
+    "nogate": 0.3985748218527316,
+    "cva": 0.2040380047505938
+   },
+   "medbiot": {
+    "nogate": 0.2936242726517041,
+    "cva": 0.2743391521197008
+   }
+  },
+  "pass": false
+ },
+ "C6": {
+  "detail": {
+   "iot23": 0.05096074786418647,
+   "medbiot": 0.057613095037604034
+  },
+  "pass": true
+ },
+ "R1": {
+  "detail": {
+   "iot23": {
+    "median": 1.0,
+    "cclip": 1.0,
+    "rfa": 1.0
+   },
+   "medbiot": {
+    "median": 0.8633582709891936,
+    "cclip": 1.0,
+    "rfa": 0.7746882793017457
+   }
+  },
+  "pass": true
+ },
+ "T1": {
+  "detail": {
+   "median": 0.3279966867826293,
+   "multikrum": 1.0,
+   "bulyan": 0.8067684297716247,
+   "cclip": 0.6645959058099633,
+   "rfa": 0.29338539817773046,
+   "flame": 0.26532954679919535
+  },
+  "n_above_0.5": 3,
+  "pass": false
+ },
+ "T2": {
+  "fedavg": 0.7735977824606798,
+  "median": 0.6302539383574695,
+  "gap": 0.14334384410321033,
+  "pass": true
+ },
+ "T3": {
+  "note": "if T1 and T2 both pass or both fail the accounts agree on toniot; if exactly one passes, that account predicted it better"
+ },
+ "holm": {
+  "C2 iot23 CVA<FLTrust": {
+   "p": 0.384765625,
+   "reject": false
+  },
+  "C3 iot23 CVA<FLTrust": {
+   "p": 0.052734375,
+   "reject": false
+  },
+  "C3 medbiot CVA<FLTrust": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "C3 toniot CVA<FLTrust": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "C5 iot23 CVA<noGate": {
+   "p": 0.0244140625,
+   "reject": false
+  },
+  "C5 medbiot CVA<noGate": {
+   "p": 0.455078125,
+   "reject": false
+  }
+ },
+ "n_seeds_core": {
+  "iot23": 10,
+  "medbiot": 10,
+  "toniot": 10
+ },
+ "descriptive": {
+  "pool": {
+   "iot23_acs20/fltrust": {
+    "clean_f1": 0.946341861636802,
+    "worst_case_miss": 0.09845605700712588
+   },
+   "iot23_acs20/cva:mode=abs,z=-0.5,anchor=2": {
+    "clean_f1": 0.9441665742219593,
+    "worst_case_miss": 0.12236737925574033
+   },
+   "medbiot_acs20/fltrust": {
+    "clean_f1": 0.8804121498403491,
+    "worst_case_miss": 0.1866749792186201
+   },
+   "medbiot_acs20/cva:mode=abs,z=-0.5,anchor=2": {
+    "clean_f1": 0.890385294484701,
+    "worst_case_miss": 0.3082543640897755
+   }
+  },
+  "rootsize": {
+   "iot23/fltrust/10": {
+    "clean_miss": 0.061737925574030086,
+    "gate_miss": 0.13915281076801267
+   },
+   "iot23/fltrust/20": {
+    "clean_miss": 0.07539588281868567,
+    "gate_miss": 0.26577593032462393
+   },
+   "iot23/fltrust/40": {
+    "clean_miss": 0.07496041171813142,
+    "gate_miss": 0.18630245447347585
+   },
+   "iot23/fltrust/80": {
+    "clean_miss": 0.12682106096595408,
+    "gate_miss": 0.18905384006334125
+   },
+   "iot23/cva:mode=abs,z=-0.5,anchor=2/10": {
+    "clean_miss": 0.016152019002375298,
+    "gate_miss": 0.18079968329374504
+   },
+   "iot23/cva:mode=abs,z=-0.5,anchor=2/20": {
+    "clean_miss": 0.0635193982581156,
+    "gate_miss": 0.271021377672209
+   },
+   "iot23/cva:mode=abs,z=-0.5,anchor=2/40": {
+    "clean_miss": 0.07418844022169438,
+    "gate_miss": 0.13735154394299287
+   },
+   "iot23/cva:mode=abs,z=-0.5,anchor=2/80": {
+    "clean_miss": 0.07575217735550277,
+    "gate_miss": 0.08764845605700712
+   },
+   "medbiot/fltrust/10": {
+    "clean_miss": 0.12750623441396508,
+    "gate_miss": 0.3111388196176226
+   },
+   "medbiot/fltrust/20": {
+    "clean_miss": 0.1336658354114713,
+    "gate_miss": 0.2603241895261846
+   },
+   "medbiot/fltrust/40": {
+    "clean_miss": 0.14365752285951788,
+    "gate_miss": 0.2072568578553616
+   },
+   "medbiot/fltrust/80": {
+    "clean_miss": 0.13825436408977557,
+    "gate_miss": 0.196284289276808
+   },
+   "medbiot/cva:mode=abs,z=-0.5,anchor=2/10": {
+    "clean_miss": 0.12390689941812136,
+    "gate_miss": 0.34819617622610144
+   },
+   "medbiot/cva:mode=abs,z=-0.5,anchor=2/20": {
+    "clean_miss": 0.12078137988362428,
+    "gate_miss": 0.1761014131338321
+   },
+   "medbiot/cva:mode=abs,z=-0.5,anchor=2/40": {
+    "clean_miss": 0.1347797173732336,
+    "gate_miss": 0.27416458852867825
+   },
+   "medbiot/cva:mode=abs,z=-0.5,anchor=2/80": {
+    "clean_miss": 0.14166251039068994,
+    "gate_miss": 0.16898586866167914
+   }
+  },
+  "contamination": {
+   "iot23/fltrust/0.0": {
+    "clean_f1": 0.9203890823826659,
+    "tailored_miss": 0.18630245447347585
+   },
+   "iot23/fltrust/0.05": {
+    "clean_f1": 0.8868287047796443,
+    "tailored_miss": 0.2522763262074426
+   },
+   "iot23/fltrust/0.1": {
+    "clean_f1": 0.8959557551340813,
+    "tailored_miss": 0.38640142517814724
+   },
+   "iot23/fltrust/0.2": {
+    "clean_f1": 0.8750534666817403,
+    "tailored_miss": 0.3948733174980206
+   },
+   "iot23/cva:mode=abs,z=-0.5,anchor=2/0.0": {
+    "clean_f1": 0.9398165913212029,
+    "tailored_miss": 0.17436658749010292
+   },
+   "iot23/cva:mode=abs,z=-0.5,anchor=2/0.05": {
+    "clean_f1": 0.9073676185011925,
+    "tailored_miss": 0.15374109263657956
+   },
+   "iot23/cva:mode=abs,z=-0.5,anchor=2/0.1": {
+    "clean_f1": 0.9154072802763344,
+    "tailored_miss": 0.172486144101346
+   },
+   "iot23/cva:mode=abs,z=-0.5,anchor=2/0.2": {
+    "clean_f1": 0.9012176012388666,
+    "tailored_miss": 0.15217735550277117
+   },
+   "medbiot/fltrust/0.0": {
+    "clean_f1": 0.8731261975512412,
+    "tailored_miss": 0.20774729842061515
+   },
+   "medbiot/fltrust/0.05": {
+    "clean_f1": 0.8785885651409335,
+    "tailored_miss": 0.2892601828761431
+   },
+   "medbiot/fltrust/0.1": {
+    "clean_f1": 0.8797140218345904,
+    "tailored_miss": 0.41174563591022445
+   },
+   "medbiot/fltrust/0.2": {
+    "clean_f1": 0.886203759341392,
+    "tailored_miss": 0.5229343308395678
+   },
+   "medbiot/cva:mode=abs,z=-0.5,anchor=2/0.0": {
+    "clean_f1": 0.8889792871282877,
+    "tailored_miss": 0.15926849542809643
+   },
+   "medbiot/cva:mode=abs,z=-0.5,anchor=2/0.05": {
+    "clean_f1": 0.8982641239972173,
+    "tailored_miss": 0.16585203657522862
+   },
+   "medbiot/cva:mode=abs,z=-0.5,anchor=2/0.1": {
+    "clean_f1": 0.9007388550046915,
+    "tailored_miss": 0.1693433083956775
+   },
+   "medbiot/cva:mode=abs,z=-0.5,anchor=2/0.2": {
+    "clean_f1": 0.893484598292374,
+    "tailored_miss": 0.22845386533665835
+   }
+  },
+  "nbaiot": {
+   "fedavg": {
+    "clean_f1": 0.9940459369606701,
+    "worst_case_miss": 1.0
+   },
+   "fltrust": {
+    "clean_f1": 0.9924087910575091,
+    "worst_case_miss": 0.006583989780711093
+   },
+   "cva:mode=abs,z=-0.5,anchor=2": {
+    "clean_f1": 0.9925166086419435,
+    "worst_case_miss": 0.005500851607408984
+   }
+  }
+ }
+}

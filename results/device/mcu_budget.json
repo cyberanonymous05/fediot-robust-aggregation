@@ -1,0 +1,58 @@
+{
+ "N-BaIoT": {
+  "params": 9570,
+  "weights_kb": 37.3828125,
+  "grads_kb": 37.3828125,
+  "update_payload_bytes": {
+   "2": 2441,
+   "4": 4833,
+   "8": 9618,
+   "16": 19188,
+   "32": 38280
+  },
+  "train_ram_kb_bs64": 180.765625,
+  "train_ram_kb_bs16": 101.265625
+ },
+ "IoT-23": {
+  "params": 6498,
+  "weights_kb": 25.3828125,
+  "grads_kb": 25.3828125,
+  "update_payload_bytes": {
+   "2": 1673,
+   "4": 3297,
+   "8": 6546,
+   "16": 13044,
+   "32": 25992
+  },
+  "train_ram_kb_bs64": 132.765625,
+  "train_ram_kb_bs16": 71.265625
+ },
+ "CICIoT2023": {
+  "params": 4706,
+  "weights_kb": 18.3828125,
+  "grads_kb": 18.3828125,
+  "update_payload_bytes": {
+   "2": 1225,
+   "4": 2401,
+   "8": 4754,
+   "16": 9460,
+   "32": 18824
+  },
+  "train_ram_kb_bs64": 104.765625,
+  "train_ram_kb_bs16": 53.765625
+ },
+ "MedBIoT": {
+  "params": 8610,
+  "weights_kb": 33.6328125,
+  "grads_kb": 33.6328125,
+  "update_payload_bytes": {
+   "2": 2201,
+   "4": 4353,
+   "8": 8658,
+   "16": 17268,
+   "32": 34440
+  },
+  "train_ram_kb_bs64": 165.765625,
+  "train_ram_kb_bs16": 91.890625
+ }
+}

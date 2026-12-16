@@ -1,0 +1,570 @@
+{
+ "H1": {
+  "verdict": "PASS",
+  "non_iid": [
+   {
+    "task": "behavior",
+    "rule": "median",
+    "gap": -0.49130307107284116,
+    "n": 3,
+    "ok": true
+   },
+   {
+    "task": "behavior",
+    "rule": "bulyan",
+    "gap": -0.6217750950306521,
+    "n": 3,
+    "ok": true
+   },
+   {
+    "task": "behavior",
+    "rule": "multikrum",
+    "gap": -0.16896986905121794,
+    "n": 3,
+    "ok": true
+   },
+   {
+    "task": "behavior",
+    "rule": "trimmed_mean",
+    "gap": -0.13206172531730956,
+    "n": 3,
+    "ok": true
+   },
+   {
+    "task": "behavior",
+    "rule": "rfa",
+    "gap": -0.1074535079471961,
+    "n": 3,
+    "ok": true
+   },
+   {
+    "task": "behavior",
+    "rule": "nat2",
+    "gap": -0.21866379358510393,
+    "n": 3,
+    "ok": true
+   },
+   {
+    "task": "binary",
+    "rule": "median",
+    "gap": -0.10036395634433215,
+    "n": 3,
+    "ok": true
+   },
+   {
+    "task": "binary",
+    "rule": "bulyan",
+    "gap": -0.2696008475772703,
+    "n": 3,
+    "ok": true
+   },
+   {
+    "task": "binary",
+    "rule": "multikrum",
+    "gap": -0.06213522564423287,
+    "n": 3,
+    "ok": true
+   },
+   {
+    "task": "binary",
+    "rule": "trimmed_mean",
+    "gap": -0.07547344374784785,
+    "n": 3,
+    "ok": true
+   },
+   {
+    "task": "binary",
+    "rule": "rfa",
+    "gap": -0.09397880176520124,
+    "n": 3,
+    "ok": true
+   },
+   {
+    "task": "binary",
+    "rule": "nat2",
+    "gap": -0.1324660993069604,
+    "n": 3,
+    "ok": true
+   }
+  ],
+  "iid": [
+   {
+    "task": "behavior",
+    "rule": "median",
+    "gap": -0.0013499018319626706,
+    "ok": true
+   },
+   {
+    "task": "behavior",
+    "rule": "bulyan",
+    "gap": -0.007458518295110239,
+    "ok": true
+   },
+   {
+    "task": "behavior",
+    "rule": "multikrum",
+    "gap": -0.0003180157787787315,
+    "ok": true
+   },
+   {
+    "task": "behavior",
+    "rule": "trimmed_mean",
+    "gap": -0.0010251768277901308,
+    "ok": true
+   },
+   {
+    "task": "behavior",
+    "rule": "rfa",
+    "gap": -0.00022191325639242532,
+    "ok": true
+   },
+   {
+    "task": "behavior",
+    "rule": "nat2",
+    "gap": -0.000419096708086375,
+    "ok": true
+   },
+   {
+    "task": "binary",
+    "rule": "median",
+    "gap": -0.00016256675864623205,
+    "ok": true
+   },
+   {
+    "task": "binary",
+    "rule": "bulyan",
+    "gap": -0.0022913997921664153,
+    "ok": true
+   },
+   {
+    "task": "binary",
+    "rule": "multikrum",
+    "gap": 0.0003283390592672501,
+    "ok": true
+   },
+   {
+    "task": "binary",
+    "rule": "trimmed_mean",
+    "gap": -8.19498396601448e-05,
+    "ok": true
+   },
+   {
+    "task": "binary",
+    "rule": "rfa",
+    "gap": 0.0003268599325315276,
+    "ok": true
+   },
+   {
+    "task": "binary",
+    "rule": "nat2",
+    "gap": -0.0006052967350261099,
+    "ok": true
+   }
+  ]
+ },
+ "H2": {
+  "verdict": "FAIL",
+  "cells": 80,
+  "violations": [
+   {
+    "dataset": "iot23",
+    "task": "behavior",
+    "defense": "bulyan",
+    "contrast": "mixed2-uniform8",
+    "mean": 0.04206103187889474,
+    "lo": 0.010655582063689613,
+    "hi": 0.07702055453902797,
+    "tol": 0.03,
+    "ok": false
+   },
+   {
+    "dataset": "iot23",
+    "task": "behavior",
+    "defense": "fedavg",
+    "contrast": "mixed2-uniform8",
+    "mean": -0.040317913554209335,
+    "lo": -0.08732957830381056,
+    "hi": -0.009884480167556867,
+    "tol": 0.03,
+    "ok": false
+   },
+   {
+    "dataset": "iot23",
+    "task": "behavior",
+    "defense": "median",
+    "contrast": "mixed-uniform8",
+    "mean": 0.03265671265333226,
+    "lo": 0.022547258961707537,
+    "hi": 0.04142862319244531,
+    "tol": 0.03,
+    "ok": false
+   },
+   {
+    "dataset": "iot23",
+    "task": "behavior",
+    "defense": "median",
+    "contrast": "mixed2-uniform8",
+    "mean": 0.058424441785548335,
+    "lo": 0.0374038056932183,
+    "hi": 0.07083677256499911,
+    "tol": 0.03,
+    "ok": false
+   },
+   {
+    "dataset": "iot23",
+    "task": "behavior",
+    "defense": "multikrum",
+    "contrast": "mixed2-uniform8",
+    "mean": 0.07733429301335781,
+    "lo": 0.03834696326751138,
+    "hi": 0.11101010464381116,
+    "tol": 0.03,
+    "ok": false
+   },
+   {
+    "dataset": "iot23",
+    "task": "behavior",
+    "defense": "nat2",
+    "contrast": "mixed2-uniform8",
+    "mean": 0.03834104769115177,
+    "lo": -0.020783535866476393,
+    "hi": 0.06804837514371183,
+    "tol": 0.03,
+    "ok": false
+   },
+   {
+    "dataset": "iot23",
+    "task": "binary",
+    "defense": "fedavg",
+    "contrast": "mixed2-uniform8",
+    "mean": -0.041288505021797116,
+    "lo": -0.06076424387086347,
+    "hi": -0.005969664145804848,
+    "tol": 0.03,
+    "ok": false
+   },
+   {
+    "dataset": "nbaiot",
+    "task": "family",
+    "defense": "fedavg",
+    "contrast": "mixed2-uniform8",
+    "mean": -0.03677879143398571,
+    "lo": -0.10040516831997563,
+    "hi": 0.0001557502246790262,
+    "tol": 0.02,
+    "ok": false
+   }
+  ],
+  "harmful_violations": 3,
+  "beneficial_violations": 5
+ },
+ "H3": {
+  "verdict": "FAIL",
+  "rows": [
+   {
+    "defense": "multikrum",
+    "dataset": "iot23",
+    "mcu_uniform8": 0.16622440790158655,
+    "mcu_mixed2": 0.33925775898564653,
+    "ratio": 2.0409623548576854,
+    "overall_uniform8": 0.19999999999999998,
+    "overall_mixed2": 0.19999999999999998,
+    "ok": true
+   },
+   {
+    "defense": "multikrum",
+    "dataset": "nbaiot",
+    "mcu_uniform8": 0.20092312625362033,
+    "mcu_mixed2": 0.4089244121505063,
+    "ratio": 2.0352281978448366,
+    "overall_uniform8": 0.19999999999999998,
+    "overall_mixed2": 0.19999999999999998,
+    "ok": true
+   },
+   {
+    "defense": "bulyan",
+    "dataset": "iot23",
+    "mcu_uniform8": 0.3653152747547477,
+    "mcu_mixed2": 0.4868501353269179,
+    "ratio": 1.3326848587258278,
+    "overall_uniform8": 0.39999999999999997,
+    "overall_mixed2": 0.39999999999999997,
+    "ok": false
+   },
+   {
+    "defense": "bulyan",
+    "dataset": "nbaiot",
+    "mcu_uniform8": 0.37224709514600457,
+    "mcu_mixed2": 0.5970641408444637,
+    "ratio": 1.6039457355880247,
+    "overall_uniform8": 0.39999999999999997,
+    "overall_mixed2": 0.39999999999999997,
+    "ok": true
+   }
+  ]
+ },
+ "H4": {
+  "verdict": "PASS",
+  "cells": 32,
+  "violations": []
+ },
+ "H5": {
+  "verdict": "PASS",
+  "rows": [
+   {
+    "defense": "fedavg",
+    "dataset": "iot23",
+    "asr": 1.0,
+    "asr_clean": 0.4752447355447567,
+    "net": 0.5247552644552433,
+    "expected": "high",
+    "ok": true
+   },
+   {
+    "defense": "fedavg",
+    "dataset": "nbaiot",
+    "asr": 1.0,
+    "asr_clean": 0.026826516487475586,
+    "net": 0.9731734835125244,
+    "expected": "high",
+    "ok": true
+   },
+   {
+    "defense": "median",
+    "dataset": "iot23",
+    "asr": 0.999788717515318,
+    "asr_clean": 0.5554968659764773,
+    "net": 0.44429185153884065,
+    "expected": "high",
+    "ok": true
+   },
+   {
+    "defense": "median",
+    "dataset": "nbaiot",
+    "asr": 0.955690501924645,
+    "asr_clean": 0.05177579308644784,
+    "net": 0.9039147088381971,
+    "expected": "high",
+    "ok": true
+   },
+   {
+    "defense": "trimmed_mean",
+    "dataset": "iot23",
+    "asr": 1.0,
+    "asr_clean": 0.5585956757518135,
+    "net": 0.44140432424818654,
+    "expected": "high",
+    "ok": true
+   },
+   {
+    "defense": "trimmed_mean",
+    "dataset": "nbaiot",
+    "asr": 1.0,
+    "asr_clean": 0.05977776513643173,
+    "net": 0.9402222348635683,
+    "expected": "high",
+    "ok": true
+   },
+   {
+    "defense": "multikrum",
+    "dataset": "iot23",
+    "asr": 0.9997182900204239,
+    "asr_clean": 0.4284808789351362,
+    "net": 0.5712374110852877,
+    "expected": "high",
+    "ok": true
+   },
+   {
+    "defense": "multikrum",
+    "dataset": "nbaiot",
+    "asr": 1.0,
+    "asr_clean": 0.01930333541915543,
+    "net": 0.9806966645808446,
+    "expected": "high",
+    "ok": true
+   },
+   {
+    "defense": "rfa",
+    "dataset": "iot23",
+    "asr": 0.9998239312627649,
+    "asr_clean": 0.49119656313824916,
+    "net": 0.5086273681245157,
+    "expected": "high",
+    "ok": true
+   },
+   {
+    "defense": "rfa",
+    "dataset": "nbaiot",
+    "asr": 1.0,
+    "asr_clean": 0.01698522858713996,
+    "net": 0.9830147714128601,
+    "expected": "high",
+    "ok": true
+   },
+   {
+    "defense": "cclip",
+    "dataset": "iot23",
+    "asr": 1.0,
+    "asr_clean": 0.30400028170997956,
+    "net": 0.6959997182900204,
+    "expected": "high",
+    "ok": true
+   },
+   {
+    "defense": "cclip",
+    "dataset": "nbaiot",
+    "asr": 1.0,
+    "asr_clean": 0.025854713009841285,
+    "net": 0.9741452869901587,
+    "expected": "high",
+    "ok": true
+   },
+   {
+    "defense": "bulyan",
+    "dataset": "iot23",
+    "asr": 0.7731882526938517,
+    "asr_clean": 0.8240721177547714,
+    "net": -0.050883865060919686,
+    "expected": "low on nbaiot",
+    "ok": true
+   },
+   {
+    "defense": "bulyan",
+    "dataset": "nbaiot",
+    "asr": 0.053340159660200614,
+    "asr_clean": 0.0045840681115725205,
+    "net": 0.048756091548628096,
+    "expected": "low on nbaiot",
+    "ok": true
+   },
+   {
+    "defense": "nat2",
+    "dataset": "iot23",
+    "asr": 0.9594689766884992,
+    "asr_clean": 0.5254243256567364,
+    "net": 0.4340446510317628,
+    "expected": "low on nbaiot",
+    "ok": true
+   },
+   {
+    "defense": "nat2",
+    "dataset": "nbaiot",
+    "asr": 0.03662513984489068,
+    "asr_clean": 0.011808597379448964,
+    "net": 0.024816542465441717,
+    "expected": "low on nbaiot",
+    "ok": true
+   }
+  ]
+ },
+ "H6": {
+  "table": {
+   "iot23": {
+    "bulyan": 0.983,
+    "cclip": 0.95,
+    "fedavg": 1.0,
+    "flame": 0.723,
+    "fltrust": 0.134,
+    "median": 0.799,
+    "multikrum": 1.0,
+    "nat": 0.879,
+    "nat2": 0.366,
+    "nat_naive": 0.237,
+    "rfa": 0.883,
+    "trimmed_mean": 1.0
+   },
+   "nbaiot": {
+    "bulyan": 0.068,
+    "cclip": 0.134,
+    "fedavg": 1.0,
+    "flame": 0.091,
+    "fltrust": 0.002,
+    "median": 0.127,
+    "multikrum": 0.663,
+    "nat": 0.667,
+    "nat2": 0.311,
+    "nat_naive": 0.068,
+    "rfa": 0.068,
+    "trimmed_mean": 1.0
+   }
+  },
+  "iot23_rules_above_0_5": 8,
+  "fltrust": 0.13446017325163742,
+  "ok_iot": true,
+  "nbaiot_check": {
+   "median": {
+    "at20": 0.00040009860249919413,
+    "at30": 0.12675161651212621,
+    "ok": true
+   },
+   "bulyan": {
+    "at20": 0.00033183533382634585,
+    "at30": 0.06782903843601268,
+    "ok": true
+   },
+   "cclip": {
+    "at20": 0.0010239490300927242,
+    "at30": 0.13446726207406562,
+    "ok": true
+   },
+   "rfa": {
+    "at20": 0.0006788402829133246,
+    "at30": 0.06755598536132128,
+    "ok": true
+   }
+  },
+  "verdict": "PASS"
+ },
+ "H7": {
+  "verdict": "N/A"
+ },
+ "H8": {
+  "rows": [
+   {
+    "dataset": "iot23",
+    "task": "behavior",
+    "fedavg": 0.8196717212138624,
+    "pooled20": 0.7920967305503547,
+    "pooled2": 0.6472170286499862,
+    "single20": 0.12016530319642404,
+    "ok20": true,
+    "ok2": true,
+    "ok_single": true
+   },
+   {
+    "dataset": "iot23",
+    "task": "binary",
+    "fedavg": 0.9560331020582394,
+    "pooled20": 0.9226631707854706,
+    "pooled2": 0.6958089431426325,
+    "single20": 0.3004132579910601,
+    "ok20": false,
+    "ok2": true,
+    "ok_single": true
+   },
+   {
+    "dataset": "nbaiot",
+    "task": "binary",
+    "fedavg": 0.9974095171065848,
+    "pooled20": 0.9941225711023375,
+    "pooled2": 0.995189179443899,
+    "single20": 0.9963510677813519,
+    "ok20": true,
+    "ok2": true,
+    "ok_single": true
+   },
+   {
+    "dataset": "nbaiot",
+    "task": "family",
+    "fedavg": 0.9972717288770507,
+    "pooled20": 0.9920316389445896,
+    "pooled2": 0.9930669990993529,
+    "single20": 0.9902223306949332,
+    "ok20": true,
+    "ok2": true,
+    "ok_single": true
+   }
+  ],
+  "verdict": "FAIL"
+ }
+}

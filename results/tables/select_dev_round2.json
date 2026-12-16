@@ -1,0 +1,106 @@
+{
+ "verdict": {
+  "reference": "cva:mode=abs,z=-0.5,anchor=2",
+  "reference_worst30_mean": 0.1587032107295729,
+  "eligible": [
+   "cvae:z=-0.5,ze=0.5,anchor=2",
+   "cvae:z=-0.5,ze=0,anchor=2",
+   "cvae:z=0,ze=0,anchor=2"
+  ],
+  "best": "cvae:z=-0.5,ze=0,anchor=2",
+  "improvement_over_reference": -0.008757319754585657,
+  "winner": null
+ },
+ "rows": {
+  "cva:mode=abs,z=-0.5,anchor=2": {
+   "clean_f1": {
+    "iot23": 0.9573886141207698,
+    "medbiot": 0.8259497101587637,
+    "toniot": 0.9136853493654975
+   },
+   "eligible": true,
+   "worst30": {
+    "iot23": 0.19057680118318193,
+    "medbiot": 0.19777290661990354,
+    "toniot": 0.08775992438563326
+   },
+   "worst30_mean": 0.1587032107295729,
+   "tailored50_mean": 0.1477249493860743
+  },
+  "cvae:z=-0.5,ze=0,anchor=2": {
+   "clean_f1": {
+    "iot23": 0.9578292716578669,
+    "medbiot": 0.8174760241245747,
+    "toniot": 0.9234266941229746
+   },
+   "eligible": true,
+   "worst30": {
+    "iot23": 0.22138178744982043,
+    "medbiot": 0.18626918018412977,
+    "toniot": 0.09473062381852551
+   },
+   "worst30_mean": 0.16746053048415857,
+   "tailored50_mean": 0.13749563725237687
+  },
+  "cvae:z=-0.5,ze=0.5,anchor=2": {
+   "clean_f1": {
+    "iot23": 0.9585711227584787,
+    "medbiot": 0.815660121889034,
+    "toniot": 0.9389096811548665
+   },
+   "eligible": true,
+   "worst30": {
+    "iot23": 0.19877456158884427,
+    "medbiot": 0.18669004822446295,
+    "toniot": 0.10207939508506617
+   },
+   "worst30_mean": 0.1625146682994578,
+   "tailored50_mean": 0.15468489687921747
+  },
+  "cvae:z=0,ze=0,anchor=2": {
+   "clean_f1": {
+    "iot23": 0.953852102327996,
+    "medbiot": 0.8181955981735329,
+    "toniot": 0.9237479603131569
+   },
+   "eligible": true,
+   "worst30": {
+    "iot23": 0.25066553982674833,
+    "medbiot": 0.20024550635686103,
+    "toniot": 0.1376890359168242
+   },
+   "worst30_mean": 0.1962000273668112,
+   "tailored50_mean": 0.1554005759142676
+  },
+  "fedgreed": {
+   "clean_f1": {
+    "iot23": 0.7474351797924786,
+    "medbiot": 0.8012115181944646,
+    "toniot": 0.872220490283657
+   },
+   "eligible": false,
+   "worst30": {
+    "iot23": 0.30935981407141344,
+    "medbiot": 0.20438404208680402,
+    "toniot": 0.18223062381852553
+   },
+   "worst30_mean": 0.231991493325581,
+   "tailored50_mean": 0.25252716367601646
+  },
+  "fltrust": {
+   "clean_f1": {
+    "iot23": 0.9371158511962872,
+    "medbiot": 0.788449735020267,
+    "toniot": 0.897028011322654
+   },
+   "eligible": false,
+   "worst30": {
+    "iot23": 0.3225438411155715,
+    "medbiot": 0.3007277509864094,
+    "toniot": 0.140382797731569
+   },
+   "worst30_mean": 0.25455146327785,
+   "tailored50_mean": 0.40832678658636895
+  }
+ }
+}

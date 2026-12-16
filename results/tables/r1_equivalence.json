@@ -1,0 +1,174 @@
+{
+ "f1_per_attack": {
+  "contrasts": 864,
+  "equivalent_at_prereg_margin": 658,
+  "equivalent_holm": 526,
+  "significant_difference_holm": 9,
+  "equivalent_at_margin": {
+   "0.01": 507,
+   "0.02": 596,
+   "0.03": 665,
+   "0.05": 729
+  },
+  "abs_mean_diff_quantiles": {
+   "0.5": 0.0005715328742317727,
+   "0.9": 0.03542855247703897,
+   "0.99": 0.16647984827387027,
+   "1.0": 0.43514304962519246
+  },
+  "abs_dz_quantiles": {
+   "0.5": 0.32286116860231473,
+   "0.9": 0.817612661009651,
+   "1.0": 6.690627791050083
+  },
+  "ci95_halfwidth_median": 0.001897412455596255,
+  "mdd80_median": 0.002638378430133482,
+  "mdd80_q90": 0.07186285503190212,
+  "share_mdd80_below_margin": 0.7627314814814815,
+  "sd_uniform8_median": 0.009555934762266549,
+  "by_contrast": {
+   "mixed-uniform8": {
+    "sum": 375,
+    "count": 432
+   },
+   "mixed2-uniform8": {
+    "sum": 283,
+    "count": 432
+   }
+  },
+  "by_dataset": {
+   "iot23": {
+    "sum": 243,
+    "count": 432
+   },
+   "nbaiot": {
+    "sum": 415,
+    "count": 432
+   }
+  },
+  "largest_abs_diff": {
+   "dataset": "iot23",
+   "task": "behavior",
+   "defense": "rfa",
+   "attack": "noise_cover",
+   "contrast": "mixed2-uniform8",
+   "mean": -0.43514304962519246,
+   "lo95": -0.48166821816780864,
+   "hi95": -0.3886178810825763
+  }
+ },
+ "f1_rule_task": {
+  "contrasts": 96,
+  "equivalent_at_prereg_margin": 78,
+  "equivalent_holm": 70,
+  "significant_difference_holm": 2,
+  "equivalent_at_margin": {
+   "0.01": 60,
+   "0.02": 72,
+   "0.03": 81,
+   "0.05": 89
+  },
+  "abs_mean_diff_quantiles": {
+   "0.5": 0.0011365032300280574,
+   "0.9": 0.022288315910819527,
+   "0.99": 0.05885491931504486,
+   "1.0": 0.0719821500655531
+  },
+  "abs_dz_quantiles": {
+   "0.5": 0.3394596936807306,
+   "0.9": 1.0139034418755848,
+   "1.0": 2.0005718572775066
+  },
+  "ci95_halfwidth_median": 0.0037200733428686544,
+  "mdd80_median": 0.005172813764024174,
+  "mdd80_q90": 0.031204046923593527,
+  "share_mdd80_below_margin": 0.875,
+  "sd_uniform8_median": 0.01604053228936387,
+  "by_contrast": {
+   "mixed-uniform8": {
+    "sum": 45,
+    "count": 48
+   },
+   "mixed2-uniform8": {
+    "sum": 33,
+    "count": 48
+   }
+  },
+  "by_dataset": {
+   "iot23": {
+    "sum": 34,
+    "count": 48
+   },
+   "nbaiot": {
+    "sum": 44,
+    "count": 48
+   }
+  },
+  "largest_abs_diff": {
+   "dataset": "iot23",
+   "task": "behavior",
+   "defense": "nat2",
+   "contrast": "mixed2-uniform8",
+   "mean": 0.0719821500655531,
+   "lo95": 0.026090009216384505,
+   "hi95": 0.1178742909147217
+  }
+ },
+ "miss_evasion": {
+  "contrasts": 156,
+  "equivalent_at_prereg_margin": 85,
+  "equivalent_holm": 77,
+  "significant_difference_holm": 0,
+  "equivalent_at_margin": {
+   "0.01": 75,
+   "0.02": 77,
+   "0.03": 77,
+   "0.05": 85
+  },
+  "abs_mean_diff_quantiles": {
+   "0.5": 0.004633372432766929,
+   "0.9": 0.12523153076431764,
+   "0.99": 0.25778602533650025,
+   "1.0": 0.40704971258249945
+  },
+  "abs_dz_quantiles": {
+   "0.5": 0.2845986849015737,
+   "0.9": 0.6509842412362351,
+   "1.0": 1.41395615558605
+  },
+  "ci95_halfwidth_median": 0.0246557304730132,
+  "mdd80_median": 0.03428413641289223,
+  "mdd80_q90": 0.35062946828499275,
+  "share_mdd80_below_margin": 0.5192307692307693,
+  "sd_uniform8_median": 0.0007472469926012834,
+  "by_contrast": {
+   "mixed-uniform8": {
+    "sum": 50,
+    "count": 78
+   },
+   "mixed2-uniform8": {
+    "sum": 35,
+    "count": 78
+   }
+  },
+  "by_dataset": {
+   "iot23": {
+    "sum": 44,
+    "count": 78
+   },
+   "nbaiot": {
+    "sum": 41,
+    "count": 78
+   }
+  },
+  "largest_abs_diff": {
+   "dataset": "nbaiot",
+   "task": "binary",
+   "defense": "cclip",
+   "contrast": "mixed2-uniform8",
+   "mean": 0.40704971258249945,
+   "lo95": 0.06046189710437139,
+   "hi95": 0.7536375280606276
+  }
+ }
+}

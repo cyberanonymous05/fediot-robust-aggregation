@@ -1,0 +1,107 @@
+{
+ "CVA-P-F": {
+  "base": {
+   "fallback_late": 0.0,
+   "miss60": 0.2753460514036653,
+   "f1": 0.835883502407592,
+   "span60": null,
+   "n_runs": 36,
+   "datasets": [
+    "ciciot",
+    "iot23",
+    "medbiot",
+    "toniot"
+   ]
+  },
+  "cands": {
+   "A": {
+    "fallback_late": 0.9947916666666666,
+    "miss60": 0.17737391542326342,
+    "f1": 0.7911461547117363,
+    "span60": null,
+    "n_runs": 36,
+    "datasets": [
+     "ciciot",
+     "iot23",
+     "medbiot",
+     "toniot"
+    ]
+   },
+   "B": {
+    "fallback_late": 0.7729166666666667,
+    "miss60": 0.18338505865875426,
+    "f1": 0.7969885700040494,
+    "span60": 0.1860247903353398,
+    "n_runs": 48,
+    "datasets": [
+     "ciciot",
+     "iot23",
+     "medbiot",
+     "toniot"
+    ]
+   },
+   "C": {
+    "fallback_late": 0.84296875,
+    "miss60": 0.1797164766427085,
+    "f1": 0.7950392696068984,
+    "span60": 0.18079985223645506,
+    "n_runs": 48,
+    "datasets": [
+     "ciciot",
+     "iot23",
+     "medbiot",
+     "toniot"
+    ]
+   }
+  },
+  "qualified": [],
+  "choice": "B",
+  "choice_rule": "cvap:lam=0,tail=0.5,z=0,ew=1,final=1,rank_tol=1e-10,fq=1,fz=0"
+ },
+ "CVA-H-F": {
+  "base": {
+   "fallback_late": 0.0,
+   "miss60": 0.4334775557398756,
+   "f1": 0.8600762757181681,
+   "span60": null,
+   "n_runs": 36,
+   "datasets": [
+    "ciciot",
+    "iot23",
+    "medbiot",
+    "toniot"
+   ]
+  },
+  "cands": {
+   "A'": {
+    "fallback_late": 0.8020833333333334,
+    "miss60": 0.2465593633608687,
+    "f1": 0.8064711681441884,
+    "span60": null,
+    "n_runs": 36,
+    "datasets": [
+     "ciciot",
+     "iot23",
+     "medbiot",
+     "toniot"
+    ]
+   },
+   "B'": {
+    "fallback_late": 0.7319444444444444,
+    "miss60": 0.2633547637971101,
+    "f1": 0.812172008079219,
+    "span60": null,
+    "n_runs": 36,
+    "datasets": [
+     "ciciot",
+     "iot23",
+     "medbiot",
+     "toniot"
+    ]
+   }
+  },
+  "qualified": [],
+  "choice": "B'",
+  "choice_rule": "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8,final=1,fz=0"
+ }
+}

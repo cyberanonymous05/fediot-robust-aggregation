@@ -1,0 +1,21 @@
+iot23 FedAvg none 480 f1 0.925 miss 0.107 sim f1 0.925 sim miss 0.107 train ms 9.11 wifi ms 17.8
+iot23 FedAvg none 481 f1 0.961 miss 0.041 sim f1 0.961 sim miss 0.041 train ms 4.78 wifi ms 18.6
+iot23 FedAvg none 482 f1 0.956 miss 0.025 sim f1 0.954 sim miss 0.025 train ms 4.77 wifi ms 20.3
+medbiot FedAvg none 480 f1 0.905 miss 0.133 sim f1 0.902 sim miss 0.134 train ms 26.02 wifi ms 26.3
+medbiot FedAvg none 481 f1 0.904 miss 0.127 sim f1 0.904 sim miss 0.127 train ms 26.05 wifi ms 26.0
+medbiot FedAvg none 482 f1 0.906 miss 0.133 sim f1 0.9 sim miss 0.132 train ms 22.75 wifi ms 25.6
+idle 0 1.273 W 0 epochs temp=38.9'C throttled=0x0
+busy 0 2.55 W 14616 epochs temp=52.1'C throttled=0x0
+idle 1 1.304 W 0 epochs temp=40.6'C throttled=0x0
+busy 1 2.54 W 14634 epochs temp=52.7'C throttled=0x0
+idle 2 1.308 W 0 epochs temp=40.6'C throttled=0x0
+busy 2 2.573 W 14634 epochs temp=53.2'C throttled=0x0
+{"idle_w": 1.294949201897827, "busy_w": 2.5546117089762803, "epoch_s_median": 0.007283494500143206, "marginal_mj_per_epoch": 9.174744942342517, "working_memory_bytes_median": 148216.0, "throttled_end": "throttled=0x0"}
+idle 0 1.286 W 0 epochs temp=40.6'C throttled=0x0
+busy 0 2.558 W 5056 epochs temp=52.1'C throttled=0x0
+idle 1 1.317 W 0 epochs temp=40.0'C throttled=0x0
+busy 1 2.559 W 5056 epochs temp=52.1'C throttled=0x0
+idle 2 1.311 W 0 epochs temp=38.9'C throttled=0x0
+busy 2 2.574 W 5056 epochs temp=52.1'C throttled=0x0
+{"idle_w": 1.3048107883025744, "busy_w": 2.563535148037579, "epoch_s_median": 0.025871624500041435, "marginal_mj_per_epoch": 32.565243984119114, "working_memory_bytes_median": 195816.0, "throttled_end": "throttled=0x0"}
+PI_DONE

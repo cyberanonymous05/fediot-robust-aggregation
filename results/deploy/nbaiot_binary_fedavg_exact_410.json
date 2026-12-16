@@ -1,0 +1,68 @@
+{
+ "config": {
+  "host_worker": false,
+  "port": null,
+  "clients": null,
+  "dataset": "nbaiot",
+  "task": "binary",
+  "defense": "fedavg",
+  "bits": "mixed",
+  "seed": 410,
+  "rounds": 100,
+  "hosts": 5,
+  "mode": "exact",
+  "hidden": [
+   64,
+   32
+  ],
+  "compare": true
+ },
+ "final": {
+  "f1": 0.9941264187637353,
+  "acc": 0.9968063248168662,
+  "miss": 0.0036459442197147116,
+  "fpr": 0.0008333333333333334,
+  "asr": 0.00721205024483713,
+  "f1_mcu": 0.9943492468942493,
+  "f1_pi": 0.9942398703165054,
+  "f1_phone": 0.9933148878605293,
+  "benign_rate_by_class": {
+   "0": 0.9991666666666666,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4": 0.672316384180791,
+   "5": 0.09045226130653267,
+   "6": 0.0,
+   "7": 0.0,
+   "8": 0.0,
+   "9": 0.0,
+   "10": 0.0
+  }
+ },
+ "bytes_up_wire": 19283945,
+ "bytes_up_payload": 19233945,
+ "bytes_down_wire": 153335839,
+ "model_bytes_down": 76560,
+ "round_s_mean": 0.0640636420249939,
+ "round_s_p95": 0.0742134928703308,
+ "client_train_cpu_s_mean": 0.009266856000000007,
+ "client_train_cpu_s_p95": 0.013250349999999942,
+ "host_maxrss_mb": [
+  471.234375,
+  474.546875,
+  473.578125,
+  479.375,
+  482.078125
+ ],
+ "n_hosts": 5,
+ "n_params": 9570,
+ "simulator": {
+  "f1": 0.9941264187637353,
+  "miss": 0.0036459442197147116,
+  "bytes_up": 19125945
+ },
+ "f1_equal": true,
+ "miss_equal": true,
+ "f1_abs_diff": 0.0
+}

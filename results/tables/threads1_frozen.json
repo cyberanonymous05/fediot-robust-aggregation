@@ -1,0 +1,74 @@
+[
+ {
+  "grid": "final_evade",
+  "file": "f676cc1c2ead.json",
+  "defense": "fltrust",
+  "attack": "evade_adaptive",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_evade",
+  "file": "6b28a79c449d.json",
+  "defense": "bk_rfa",
+  "attack": "evade_adaptive",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_evade",
+  "file": "db0466abc21f.json",
+  "defense": "flame",
+  "attack": "evade_adaptive",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_evade",
+  "file": "75cd9a1e7cea.json",
+  "defense": "fltrust",
+  "attack": "evade_adaptive",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_main",
+  "file": "1026df00c457.json",
+  "defense": "flame",
+  "attack": "min_max",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_main",
+  "file": "65247dcb8d84.json",
+  "defense": "multikrum",
+  "attack": "dba",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_main",
+  "file": "c59e1b9a0788.json",
+  "defense": "rfa",
+  "attack": "noise_cover",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_main",
+  "file": "bbe5ad5b67fa.json",
+  "defense": "bk_rfa",
+  "attack": "min_max",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ }
+]

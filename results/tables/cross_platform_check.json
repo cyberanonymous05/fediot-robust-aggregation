@@ -1,0 +1,2651 @@
+{
+ "summary": {
+  "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.35",
+  "n_candidates": 27300,
+  "n_rerun": 96,
+  "bitwise_identical": 0,
+  "f1": {
+   "mean_diff": -0.002679137178097084,
+   "sd_diff": 0.0835861772057958,
+   "mean_abs_diff": 0.02281793112364326,
+   "max_abs_diff": 0.6076421969729826,
+   "share_within_0.01": 0.7604166666666666,
+   "share_within_0.05": 0.9166666666666666
+  },
+  "acc": {
+   "mean_diff": -0.00020689468230188136,
+   "sd_diff": 0.0550497506676825,
+   "mean_abs_diff": 0.016424656905454155,
+   "max_abs_diff": 0.3698482623592756,
+   "share_within_0.01": 0.7916666666666666,
+   "share_within_0.05": 0.90625
+  },
+  "miss": {
+   "mean_diff": 0.0066489251296586414,
+   "sd_diff": 0.10856284885383008,
+   "mean_abs_diff": 0.027808222006721225,
+   "max_abs_diff": 0.8161263507896924,
+   "share_within_0.01": 0.8125,
+   "share_within_0.05": 0.8645833333333334
+  },
+  "fpr": {
+   "mean_diff": -0.004212560481063772,
+   "sd_diff": 0.02493871533813949,
+   "mean_abs_diff": 0.007220862486076301,
+   "max_abs_diff": 0.17552631578947367,
+   "share_within_0.01": 0.875,
+   "share_within_0.05": 0.9479166666666666
+  },
+  "mean_abs_f1_diff_by_defense": {
+   "bk_cclip": 0.056703504543473365,
+   "bk_rfa": 0.015199657071289773,
+   "bulyan": 0.006651355407206637,
+   "cclip": 0.0009350589826371547,
+   "fedavg": 0.02039329285996056,
+   "flame": 0.05336472207349748,
+   "flame_full": 0.0,
+   "fltrust": 0.0066212853629296405,
+   "median": 0.008952782447121313,
+   "multikrum": 0.0766496249973789,
+   "nat2": 0.0003895328772051121,
+   "nat_naive": 0.4136705952823907,
+   "nnm_cclip": 0.0,
+   "rfa": 0.0005948131959507022,
+   "trimmed_mean": 0.007919621861764299
+  }
+ },
+ "runs": [
+  {
+   "file": "65430323c6e2.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "bulyan",
+   "attack": "alie",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 38,
+   "fields": 111,
+   "f1": [
+    0.7154106227394326,
+    0.7152989929715654
+   ],
+   "acc": [
+    0.7155445097153186,
+    0.7154315408947131
+   ],
+   "miss": [
+    0.35411718131433095,
+    0.35431512272367377
+   ],
+   "fpr": [
+    0.1918421052631579,
+    0.1918421052631579
+   ]
+  },
+  {
+   "file": "600615a2715e.json",
+   "grid": "final_evade",
+   "dataset": "iot23",
+   "defense": "bk_rfa",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 41,
+   "fields": 111,
+   "f1": [
+    0.6539200117947828,
+    0.7068389928512864
+   ],
+   "acc": [
+    0.6555580659737912,
+    0.706845910528694
+   ],
+   "miss": [
+    0.48594615993665874,
+    0.38499604117181313
+   ],
+   "fpr": [
+    0.1563157894736842,
+    0.17105263157894737
+   ]
+  },
+  {
+   "file": "b6fbe6742ed6.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "median",
+   "attack": "sign_flip",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 54,
+   "fields": 117,
+   "f1": [
+    0.423141708871011,
+    0.41243659473296246
+   ],
+   "acc": [
+    0.5742535487028879,
+    0.5697993147332354
+   ],
+   "miss": [
+    0.3385702410640066,
+    0.34538653366583544
+   ],
+   "fpr": [
+    0.02214285714285714,
+    0.021785714285714287
+   ]
+  },
+  {
+   "file": "f8efc755de49.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "bk_rfa",
+   "attack": "alie",
+   "task": "behavior",
+   "bitwise": false,
+   "fields_differing": 44,
+   "fields": 111,
+   "f1": [
+    0.8219000180875516,
+    0.8215359447774133
+   ],
+   "acc": [
+    0.8063714414821509,
+    0.8060325350203343
+   ],
+   "miss": [
+    0.11262866191607285,
+    0.11223277909738717
+   ],
+   "fpr": [
+    0.15236842105263157,
+    0.1531578947368421
+   ]
+  },
+  {
+   "file": "1114f4d445b4.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "median",
+   "attack": "noise_cover",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 49,
+   "fields": 117,
+   "f1": [
+    0.8757178800786526,
+    0.8870530766158555
+   ],
+   "acc": [
+    0.8783162016642193,
+    0.8890846793930495
+   ],
+   "miss": [
+    0.1314214463840399,
+    0.13117206982543642
+   ],
+   "fpr": [
+    0.10773809523809524,
+    0.08190476190476191
+   ]
+  },
+  {
+   "file": "c8ef42119699.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "bk_cclip",
+   "attack": "label_flip",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 50,
+   "fields": 111,
+   "f1": [
+    0.9146297500504064,
+    0.9171577686714278
+   ],
+   "acc": [
+    0.9178716674197921,
+    0.9201310438319024
+   ],
+   "miss": [
+    0.025138558986539983,
+    0.027909738717339667
+   ],
+   "fpr": [
+    0.15789473684210525,
+    0.14894736842105263
+   ]
+  },
+  {
+   "file": "6878795f111e.json",
+   "grid": "final_main",
+   "dataset": "nbaiot",
+   "defense": "nat2",
+   "attack": "sign_flip",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 59,
+   "fields": 111,
+   "f1": [
+    0.9968232091454926,
+    0.9959007735548017
+   ],
+   "acc": [
+    0.9978559942826514,
+    0.9972306592817581
+   ],
+   "miss": [
+    0.002421758569299553,
+    0.0031403023206301897
+   ],
+   "fpr": [
+    0.0006944444444444445,
+    0.0008333333333333334
+   ]
+  },
+  {
+   "file": "f4e32bd1d96f.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "fltrust",
+   "attack": "ipm",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 57,
+   "fields": 117,
+   "f1": [
+    0.8858360862233106,
+    0.907402850887256
+   ],
+   "acc": [
+    0.8875183553597651,
+    0.9086637298091043
+   ],
+   "miss": [
+    0.14330839567747297,
+    0.12934330839567748
+   ],
+   "fpr": [
+    0.06833333333333333,
+    0.036904761904761905
+   ]
+  },
+  {
+   "file": "854039813a80.json",
+   "grid": "final_main",
+   "dataset": "nbaiot",
+   "defense": "bk_cclip",
+   "attack": "ipm",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 2,
+   "fields": 111,
+   "f1": [
+    0.9938820114723244,
+    0.9938820114723244
+   ],
+   "acc": [
+    0.9966723244595319,
+    0.9966723244595319
+   ],
+   "miss": [
+    0.0038056206088992973,
+    0.0038056206088992973
+   ],
+   "fpr": [
+    0.0008333333333333334,
+    0.0008333333333333334
+   ]
+  },
+  {
+   "file": "a186c211ecf8.json",
+   "grid": "final_main",
+   "dataset": "nbaiot",
+   "defense": "multikrum",
+   "attack": "backdoor_mr",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 33,
+   "fields": 111,
+   "f1": [
+    0.9955683010002913,
+    0.9955683010002913
+   ],
+   "acc": [
+    0.9969849919599786,
+    0.9969849919599786
+   ],
+   "miss": [
+    0.0033532041728763042,
+    0.0033532041728763042
+   ],
+   "fpr": [
+    0.0009722222222222222,
+    0.0009722222222222222
+   ]
+  },
+  {
+   "file": "4c4dd3ee8e87.json",
+   "grid": "final_evade",
+   "dataset": "nbaiot",
+   "defense": "cclip",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 9,
+   "fields": 111,
+   "f1": [
+    0.9951459931244298,
+    0.9951459931244298
+   ],
+   "acc": [
+    0.9973646596390924,
+    0.9973646596390924
+   ],
+   "miss": [
+    0.002954013199914839,
+    0.002954013199914839
+   ],
+   "fpr": [
+    0.0009722222222222222,
+    0.0009722222222222222
+   ]
+  },
+  {
+   "file": "44bd3efecdcb.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "bk_rfa",
+   "attack": "min_max",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 54,
+   "fields": 117,
+   "f1": [
+    0.5727492672493097,
+    0.570013769717322
+   ],
+   "acc": [
+    0.6769946157611356,
+    0.6758688203622124
+   ],
+   "miss": [
+    0.21088944305901913,
+    0.20714879467996675
+   ],
+   "fpr": [
+    0.009047619047619047,
+    0.009880952380952381
+   ]
+  },
+  {
+   "file": "fb5f7b6a770f.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "cclip",
+   "attack": "label_flip",
+   "task": "behavior",
+   "bitwise": false,
+   "fields_differing": 47,
+   "fields": 111,
+   "f1": [
+    0.8442055379102363,
+    0.8528733769129347
+   ],
+   "acc": [
+    0.8422955264347041,
+    0.8481699051061907
+   ],
+   "miss": [
+    0.05740300870942201,
+    0.0556215360253365
+   ],
+   "fpr": [
+    0.1423684210526316,
+    0.1423684210526316
+   ]
+  },
+  {
+   "file": "6f1256ebb4a7.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "fedavg",
+   "attack": "min_max",
+   "task": "behavior",
+   "bitwise": false,
+   "fields_differing": 48,
+   "fields": 111,
+   "f1": [
+    0.818906886345407,
+    0.7923770589993462
+   ],
+   "acc": [
+    0.8050158156348848,
+    0.8287392679620424
+   ],
+   "miss": [
+    0.10510688836104513,
+    0.03246239113222486
+   ],
+   "fpr": [
+    0.15973684210526315,
+    0.17342105263157895
+   ]
+  },
+  {
+   "file": "3d865821a249.json",
+   "grid": "final_evade",
+   "dataset": "nbaiot",
+   "defense": "bk_rfa",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 31,
+   "fields": 111,
+   "f1": [
+    0.9931888954897056,
+    0.9931888954897056
+   ],
+   "acc": [
+    0.9962926567804181,
+    0.9962926567804181
+   ],
+   "miss": [
+    0.004204811581860762,
+    0.004204811581860762
+   ],
+   "fpr": [
+    0.0011111111111111111,
+    0.0011111111111111111
+   ]
+  },
+  {
+   "file": "139abbc04dfc.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "fltrust",
+   "attack": "none",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 60,
+   "fields": 117,
+   "f1": [
+    0.824011818348308,
+    0.8276686225018548
+   ],
+   "acc": [
+    0.8299559471365638,
+    0.8343122858541361
+   ],
+   "miss": [
+    0.18694929343308395,
+    0.18187863674147964
+   ],
+   "fpr": [
+    0.01630952380952381,
+    0.018452380952380953
+   ]
+  },
+  {
+   "file": "b9f931a9970b.json",
+   "grid": "final_evade",
+   "dataset": "iot23",
+   "defense": "bk_rfa",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 20,
+   "fields": 111,
+   "f1": [
+    0.38917084057473406,
+    0.38917084057473406
+   ],
+   "acc": [
+    0.4405784003615002,
+    0.4405784003615002
+   ],
+   "miss": [
+    0.8681710213776722,
+    0.8681710213776722
+   ],
+   "fpr": [
+    0.14894736842105263,
+    0.14894736842105263
+   ]
+  },
+  {
+   "file": "5f5270af7654.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "multikrum",
+   "attack": "none",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 54,
+   "fields": 117,
+   "f1": [
+    0.9121155205407973,
+    0.9117050265036184
+   ],
+   "acc": [
+    0.9130690161527166,
+    0.9126774351443955
+   ],
+   "miss": [
+    0.13624272651704072,
+    0.13591022443890274
+   ],
+   "fpr": [
+    0.01630952380952381,
+    0.017738095238095237
+   ]
+  },
+  {
+   "file": "aee3fdf9e0cb.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "rfa",
+   "attack": "ipm",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 21,
+   "fields": 111,
+   "f1": [
+    0.6370258481959166,
+    0.6373795634790588
+   ],
+   "acc": [
+    0.6381608676005422,
+    0.6384997740623588
+   ],
+   "miss": [
+    0.48990498812351546,
+    0.48931116389548696
+   ],
+   "fpr": [
+    0.19157894736842104,
+    0.19157894736842104
+   ]
+  },
+  {
+   "file": "cbf1c929ada8.json",
+   "grid": "final_evade",
+   "dataset": "nbaiot",
+   "defense": "fltrust",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 9,
+   "fields": 111,
+   "f1": [
+    0.9924959445102508,
+    0.9924959445102508
+   ],
+   "acc": [
+    0.9959129891013043,
+    0.9959129891013043
+   ],
+   "miss": [
+    0.004577389823291463,
+    0.004577389823291463
+   ],
+   "fpr": [
+    0.0015277777777777779,
+    0.0015277777777777779
+   ]
+  },
+  {
+   "file": "6bccff092a42.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "flame",
+   "attack": "backdoor_mr",
+   "task": "behavior",
+   "bitwise": false,
+   "fields_differing": 45,
+   "fields": 111,
+   "f1": [
+    0.8267128290337988,
+    0.8234558080599328
+   ],
+   "acc": [
+    0.8159737912336196,
+    0.8120198825124265
+   ],
+   "miss": [
+    0.06096595407759303,
+    0.060768012668250194
+   ],
+   "fpr": [
+    0.16921052631578948,
+    0.1726315789473684
+   ]
+  },
+  {
+   "file": "604eee162f0d.json",
+   "grid": "final_evade",
+   "dataset": "iot23",
+   "defense": "bulyan",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 2,
+   "fields": 111,
+   "f1": [
+    0.30034777110338284,
+    0.30034777110338284
+   ],
+   "acc": [
+    0.42928151830094896,
+    0.42928151830094896
+   ],
+   "miss": [
+    1.0,
+    1.0
+   ],
+   "fpr": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "file": "2833d15cc282.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "bk_rfa",
+   "attack": "noise_cover",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 32,
+   "fields": 111,
+   "f1": [
+    0.8945706564229738,
+    0.8945593568583139
+   ],
+   "acc": [
+    0.8999096249435156,
+    0.8999096249435156
+   ],
+   "miss": [
+    0.01444972288202692,
+    0.014251781472684086
+   ],
+   "fpr": [
+    0.21394736842105264,
+    0.21421052631578946
+   ]
+  },
+  {
+   "file": "45246eb4e265.json",
+   "grid": "final_main",
+   "dataset": "nbaiot",
+   "defense": "nat2",
+   "attack": "noise_cover",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 52,
+   "fields": 111,
+   "f1": [
+    0.9962765526487442,
+    0.9963902852369051
+   ],
+   "acc": [
+    0.9974763266035376,
+    0.9975433267822047
+   ],
+   "miss": [
+    0.0027144986161379606,
+    0.0026080476900149033
+   ],
+   "fpr": [
+    0.001388888888888889,
+    0.001388888888888889
+   ]
+  },
+  {
+   "file": "7d2ea6691331.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "bulyan",
+   "attack": "label_flip",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 55,
+   "fields": 117,
+   "f1": [
+    0.5462761274231874,
+    0.5238732062180806
+   ],
+   "acc": [
+    0.6437591776798826,
+    0.6427312775330396
+   ],
+   "miss": [
+    0.21928512053200333,
+    0.20241064006650042
+   ],
+   "fpr": [
+    0.027857142857142858,
+    0.028095238095238097
+   ]
+  },
+  {
+   "file": "b732f949a680.json",
+   "grid": "a4_attacks",
+   "dataset": "medbiot",
+   "defense": "fedavg",
+   "attack": "fang_tm",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 10,
+   "fields": 117,
+   "f1": [
+    0.29136316337148804,
+    0.29136316337148804
+   ],
+   "acc": [
+    0.4111600587371512,
+    0.4111600587371512
+   ],
+   "miss": [
+    1.0,
+    1.0
+   ],
+   "fpr": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "file": "95e0776a9861.json",
+   "grid": "final_root",
+   "dataset": "nbaiot",
+   "defense": "fltrust",
+   "attack": "none",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 2,
+   "fields": 111,
+   "f1": [
+    0.9911676617505337,
+    0.9911676617505337
+   ],
+   "acc": [
+    0.9951759871359657,
+    0.9951759871359657
+   ],
+   "miss": [
+    0.005695124547583564,
+    0.005695124547583564
+   ],
+   "fpr": [
+    0.0002777777777777778,
+    0.0002777777777777778
+   ]
+  },
+  {
+   "file": "527d0316f70f.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "flame",
+   "attack": "noise_cover",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 57,
+   "fields": 111,
+   "f1": [
+    0.8539056492340886,
+    0.8197607627824259
+   ],
+   "acc": [
+    0.8589019430637144,
+    0.8237686398553999
+   ],
+   "miss": [
+    0.0855106888361045,
+    0.14766429136975456
+   ],
+   "fpr": [
+    0.215,
+    0.21421052631578946
+   ]
+  },
+  {
+   "file": "4a114d0af508.json",
+   "grid": "final_main",
+   "dataset": "nbaiot",
+   "defense": "multikrum",
+   "attack": "none",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 32,
+   "fields": 111,
+   "f1": [
+    0.9979424573359902,
+    0.9979604823277342
+   ],
+   "acc": [
+    0.99859299624799,
+    0.9986153296408791
+   ],
+   "miss": [
+    0.0014637002341920376,
+    0.0014637002341920376
+   ],
+   "fpr": [
+    0.0008333333333333334,
+    0.0008333333333333334
+   ]
+  },
+  {
+   "file": "405c60bc67c8.json",
+   "grid": "final_main",
+   "dataset": "nbaiot",
+   "defense": "flame",
+   "attack": "ipm",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 47,
+   "fields": 111,
+   "f1": [
+    0.9955386832991596,
+    0.9954397189051966
+   ],
+   "acc": [
+    0.9969849919599786,
+    0.9969179917813115
+   ],
+   "miss": [
+    0.0034064296359378327,
+    0.0034596550989993615
+   ],
+   "fpr": [
+    0.0009722222222222222,
+    0.0011111111111111111
+   ]
+  },
+  {
+   "file": "2e622c5ae862.json",
+   "grid": "final_main",
+   "dataset": "nbaiot",
+   "defense": "cclip",
+   "attack": "min_max",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 19,
+   "fields": 111,
+   "f1": [
+    0.9965260585859705,
+    0.9965260585859705
+   ],
+   "acc": [
+    0.99765499374665,
+    0.99765499374665
+   ],
+   "miss": [
+    0.0026080476900149033,
+    0.0026080476900149033
+   ],
+   "fpr": [
+    0.0009722222222222222,
+    0.0009722222222222222
+   ]
+  },
+  {
+   "file": "4d81bb4fbaf8.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "fedavg",
+   "attack": "ipm",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 53,
+   "fields": 117,
+   "f1": [
+    0.8315738951336421,
+    0.8346794812109131
+   ],
+   "acc": [
+    0.837493881546745,
+    0.8398433675966716
+   ],
+   "miss": [
+    0.15087281795511223,
+    0.1510390689941812
+   ],
+   "fpr": [
+    0.02142857142857143,
+    0.02023809523809524
+   ]
+  },
+  {
+   "file": "5c588e2349ee.json",
+   "grid": "a4_attacks",
+   "dataset": "medbiot",
+   "defense": "nnm_cclip",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 11,
+   "fields": 117,
+   "f1": [
+    0.29136316337148804,
+    0.29136316337148804
+   ],
+   "acc": [
+    0.4111600587371512,
+    0.4111600587371512
+   ],
+   "miss": [
+    1.0,
+    1.0
+   ],
+   "fpr": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "file": "cd9354c74abc.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "bk_rfa",
+   "attack": "alie",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 54,
+   "fields": 117,
+   "f1": [
+    0.8913787996857085,
+    0.9008275565762586
+   ],
+   "acc": [
+    0.8934410181106216,
+    0.9024473813020069
+   ],
+   "miss": [
+    0.12435577722360765,
+    0.12518703241895263
+   ],
+   "fpr": [
+    0.08107142857142857,
+    0.05797619047619047
+   ]
+  },
+  {
+   "file": "defb07ee845d.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "trimmed_mean",
+   "attack": "min_max",
+   "task": "behavior",
+   "bitwise": false,
+   "fields_differing": 40,
+   "fields": 111,
+   "f1": [
+    0.3997068163664635,
+    0.4254466770385859
+   ],
+   "acc": [
+    0.6333032083145052,
+    0.6704699502937189
+   ],
+   "miss": [
+    0.11836896278701504,
+    0.04493269992082344
+   ],
+   "fpr": [
+    0.2331578947368421,
+    0.24789473684210525
+   ]
+  },
+  {
+   "file": "f05752b9d938.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "bk_rfa",
+   "attack": "noise_cover",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 41,
+   "fields": 111,
+   "f1": [
+    0.8727407687661097,
+    0.8727178189050169
+   ],
+   "acc": [
+    0.8774288296430185,
+    0.8774288296430185
+   ],
+   "miss": [
+    0.06314330958036421,
+    0.06274742676167855
+   ],
+   "fpr": [
+    0.20157894736842105,
+    0.20210526315789473
+   ]
+  },
+  {
+   "file": "c8b6caec2231.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "median",
+   "attack": "min_max",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 54,
+   "fields": 117,
+   "f1": [
+    0.6149966119348201,
+    0.6101785752687077
+   ],
+   "acc": [
+    0.6956436612824278,
+    0.6930004894762604
+   ],
+   "miss": [
+    0.19376558603491273,
+    0.19517871986699917
+   ],
+   "fpr": [
+    0.012380952380952381,
+    0.011904761904761904
+   ]
+  },
+  {
+   "file": "f72e7945bb11.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "multikrum",
+   "attack": "label_flip",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 33,
+   "fields": 111,
+   "f1": [
+    0.9015998016621536,
+    0.9019693252744225
+   ],
+   "acc": [
+    0.9060099412562133,
+    0.9063488477180298
+   ],
+   "miss": [
+    0.020783847980997625,
+    0.020783847980997625
+   ],
+   "fpr": [
+    0.19131578947368422,
+    0.19052631578947368
+   ]
+  },
+  {
+   "file": "ec05f5bc1df3.json",
+   "grid": "a4_attacks",
+   "dataset": "nbaiot",
+   "defense": "bk_rfa",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 2,
+   "fields": 124,
+   "f1": [
+    0.1385254732953671,
+    0.1385254732953671
+   ],
+   "acc": [
+    0.16080042880114348,
+    0.16080042880114348
+   ],
+   "miss": [
+    1.0,
+    1.0
+   ],
+   "fpr": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "file": "fd1af5c438de.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "fltrust",
+   "attack": "min_max",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 59,
+   "fields": 117,
+   "f1": [
+    0.8260176679945888,
+    0.8271231880842728
+   ],
+   "acc": [
+    0.8277533039647577,
+    0.8287812041116006
+   ],
+   "miss": [
+    0.16126350789692437,
+    0.16043225270157938
+   ],
+   "fpr": [
+    0.06523809523809523,
+    0.06523809523809523
+   ]
+  },
+  {
+   "file": "34902ce8dae4.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "rfa",
+   "attack": "noise_cover",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 33,
+   "fields": 117,
+   "f1": [
+    0.9013763662123986,
+    0.9013763662123986
+   ],
+   "acc": [
+    0.9024473813020069,
+    0.9024473813020069
+   ],
+   "miss": [
+    0.14522028262676642,
+    0.14522028262676642
+   ],
+   "fpr": [
+    0.029285714285714286,
+    0.029285714285714286
+   ]
+  },
+  {
+   "file": "4de61e4e00c2.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "cclip",
+   "attack": "noise_cover",
+   "task": "behavior",
+   "bitwise": false,
+   "fields_differing": 31,
+   "fields": 111,
+   "f1": [
+    0.8183134881172409,
+    0.8181836175504351
+   ],
+   "acc": [
+    0.8008359692724808,
+    0.8007230004518753
+   ],
+   "miss": [
+    0.10471100554235946,
+    0.10471100554235946
+   ],
+   "fpr": [
+    0.16105263157894736,
+    0.16131578947368422
+   ]
+  },
+  {
+   "file": "484d67b0b705.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "fedavg",
+   "attack": "ipm",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 42,
+   "fields": 111,
+   "f1": [
+    0.8883076400096704,
+    0.8881944067732113
+   ],
+   "acc": [
+    0.8943741527338455,
+    0.8942611839132399
+   ],
+   "miss": [
+    0.01227236737925574,
+    0.012470308788598575
+   ],
+   "fpr": [
+    0.22973684210526316,
+    0.22973684210526316
+   ]
+  },
+  {
+   "file": "e8e123d04213.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "rfa",
+   "attack": "none",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 17,
+   "fields": 111,
+   "f1": [
+    0.8757780801356949,
+    0.8758898210518951
+   ],
+   "acc": [
+    0.8804789877993674,
+    0.8805919566199729
+   ],
+   "miss": [
+    0.05819477434679335,
+    0.05799683293745051
+   ],
+   "fpr": [
+    0.20105263157894737,
+    0.20105263157894737
+   ]
+  },
+  {
+   "file": "78ca93fed011.json",
+   "grid": "final_evade",
+   "dataset": "nbaiot",
+   "defense": "bk_rfa",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 41,
+   "fields": 111,
+   "f1": [
+    0.9939621227850985,
+    0.9939621227850985
+   ],
+   "acc": [
+    0.99671699124531,
+    0.99671699124531
+   ],
+   "miss": [
+    0.00369916968277624,
+    0.00369916968277624
+   ],
+   "fpr": [
+    0.0011111111111111111,
+    0.0011111111111111111
+   ]
+  },
+  {
+   "file": "61eec6fe7eb2.json",
+   "grid": "final_main",
+   "dataset": "nbaiot",
+   "defense": "cclip",
+   "attack": "ipm",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 27,
+   "fields": 111,
+   "f1": [
+    0.9955054630498829,
+    0.9952096936651885
+   ],
+   "acc": [
+    0.9969626585670895,
+    0.9967616580310881
+   ],
+   "miss": [
+    0.0034064296359378327,
+    0.0036459442197147116
+   ],
+   "fpr": [
+    0.0011111111111111111,
+    0.0011111111111111111
+   ]
+  },
+  {
+   "file": "b0fcfec1256b.json",
+   "grid": "final_main",
+   "dataset": "nbaiot",
+   "defense": "rfa",
+   "attack": "noise_cover",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 2,
+   "fields": 111,
+   "f1": [
+    0.9932709569898297,
+    0.9932709569898297
+   ],
+   "acc": [
+    0.9963373235661962,
+    0.9963373235661962
+   ],
+   "miss": [
+    0.0041781988503299975,
+    0.0041781988503299975
+   ],
+   "fpr": [
+    0.0009722222222222222,
+    0.0009722222222222222
+   ]
+  },
+  {
+   "file": "a0fd2098c2e3.json",
+   "grid": "final_evade",
+   "dataset": "iot23",
+   "defense": "rfa",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 2,
+   "fields": 111,
+   "f1": [
+    0.30034777110338284,
+    0.30034777110338284
+   ],
+   "acc": [
+    0.42928151830094896,
+    0.42928151830094896
+   ],
+   "miss": [
+    1.0,
+    1.0
+   ],
+   "fpr": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "file": "b084fec76ce2.json",
+   "grid": "final_root",
+   "dataset": "iot23",
+   "defense": "fltrust",
+   "attack": "none",
+   "task": "behavior",
+   "bitwise": false,
+   "fields_differing": 2,
+   "fields": 111,
+   "f1": [
+    0.12013910844135314,
+    0.12013910844135314
+   ],
+   "acc": [
+    0.42928151830094896,
+    0.42928151830094896
+   ],
+   "miss": [
+    1.0,
+    1.0
+   ],
+   "fpr": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "file": "8c144ce9c230.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "rfa",
+   "attack": "sign_flip",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 53,
+   "fields": 117,
+   "f1": [
+    0.9084767224194359,
+    0.910610140252231
+   ],
+   "acc": [
+    0.9095937347038668,
+    0.9116495349975526
+   ],
+   "miss": [
+    0.13383208645054032,
+    0.1343308395677473
+   ],
+   "fpr": [
+    0.028214285714285713,
+    0.0225
+   ]
+  },
+  {
+   "file": "54379816b623.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "bk_rfa",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 54,
+   "fields": 117,
+   "f1": [
+    0.8584244607605682,
+    0.9161193486414656
+   ],
+   "acc": [
+    0.8613803230543319,
+    0.9171806167400881
+   ],
+   "miss": [
+    0.14588528678304238,
+    0.1256857855361596
+   ],
+   "fpr": [
+    0.12821428571428573,
+    0.02142857142857143
+   ]
+  },
+  {
+   "file": "fb2f329c8077.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "bulyan",
+   "attack": "min_max",
+   "task": "behavior",
+   "bitwise": false,
+   "fields_differing": 22,
+   "fields": 111,
+   "f1": [
+    0.20078657837081954,
+    0.20052065443369793
+   ],
+   "acc": [
+    0.46735201084500677,
+    0.4670131043831902
+   ],
+   "miss": [
+    0.630443388756928,
+    0.6290577988915281
+   ],
+   "fpr": [
+    0.14894736842105263,
+    0.14894736842105263
+   ]
+  },
+  {
+   "file": "72940970d2c5.json",
+   "grid": "final_main",
+   "dataset": "nbaiot",
+   "defense": "cclip",
+   "attack": "label_flip",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 27,
+   "fields": 111,
+   "f1": [
+    0.9959307645562538,
+    0.9956347338678294
+   ],
+   "acc": [
+    0.9972306592817581,
+    0.9970296587457567
+   ],
+   "miss": [
+    0.0031136895890994253,
+    0.0033532041728763042
+   ],
+   "fpr": [
+    0.0006944444444444445,
+    0.0006944444444444445
+   ]
+  },
+  {
+   "file": "ed5ea79f1bd6.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "fedavg",
+   "attack": "sign_flip",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 14,
+   "fields": 117,
+   "f1": [
+    0.29136316337148804,
+    0.29136316337148804
+   ],
+   "acc": [
+    0.4111600587371512,
+    0.4111600587371512
+   ],
+   "miss": [
+    1.0,
+    1.0
+   ],
+   "fpr": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "file": "1d398bdf87a0.json",
+   "grid": "a4_attacks",
+   "dataset": "medbiot",
+   "defense": "trimmed_mean",
+   "attack": "fang_tm",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 54,
+   "fields": 117,
+   "f1": [
+    0.816363883151485,
+    0.8300074376306151
+   ],
+   "acc": [
+    0.8220753793441018,
+    0.8362212432697014
+   ],
+   "miss": [
+    0.15220282626766418,
+    0.12759767248545303
+   ],
+   "fpr": [
+    0.21476190476190476,
+    0.2155952380952381
+   ]
+  },
+  {
+   "file": "6b807953dfd0.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "rfa",
+   "attack": "sign_flip",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 49,
+   "fields": 117,
+   "f1": [
+    0.9099305618961122,
+    0.9096833682576542
+   ],
+   "acc": [
+    0.9112090063631914,
+    0.9109642682329907
+   ],
+   "miss": [
+    0.1251039068994181,
+    0.1253532834580216
+   ],
+   "fpr": [
+    0.03678571428571428,
+    0.03702380952380952
+   ]
+  },
+  {
+   "file": "a8d200704ce8.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "fltrust",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 62,
+   "fields": 117,
+   "f1": [
+    0.9040954645121766,
+    0.8979421463803731
+   ],
+   "acc": [
+    0.9051884483602546,
+    0.8989231522271169
+   ],
+   "miss": [
+    0.1407315045719036,
+    0.15344970906068162
+   ],
+   "fpr": [
+    0.029047619047619048,
+    0.026071428571428572
+   ]
+  },
+  {
+   "file": "ce79d1558eb2.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "cclip",
+   "attack": "backdoor_mr",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 36,
+   "fields": 111,
+   "f1": [
+    0.8715175496992754,
+    0.8715269388938859
+   ],
+   "acc": [
+    0.8747175779484863,
+    0.8747175779484863
+   ],
+   "miss": [
+    0.09540775930324624,
+    0.09560570071258907
+   ],
+   "fpr": [
+    0.165,
+    0.16473684210526315
+   ]
+  },
+  {
+   "file": "cff8322cae50.json",
+   "grid": "final_main",
+   "dataset": "nbaiot",
+   "defense": "fltrust",
+   "attack": "ipm",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 2,
+   "fields": 111,
+   "f1": [
+    0.9898770042923417,
+    0.9898770042923417
+   ],
+   "acc": [
+    0.9944613185635162,
+    0.9944613185635162
+   ],
+   "miss": [
+    0.006546731956568022,
+    0.006546731956568022
+   ],
+   "fpr": [
+    0.0002777777777777778,
+    0.0002777777777777778
+   ]
+  },
+  {
+   "file": "06fbeb532b9c.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "cclip",
+   "attack": "backdoor_mr",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 50,
+   "fields": 117,
+   "f1": [
+    0.914010528378232,
+    0.9153103419867747
+   ],
+   "acc": [
+    0.9149779735682819,
+    0.9162995594713657
+   ],
+   "miss": [
+    0.13300083125519535,
+    0.13017456359102245
+   ],
+   "fpr": [
+    0.01630952380952381,
+    0.017142857142857144
+   ]
+  },
+  {
+   "file": "2c9f8aa2d187.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "flame",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 63,
+   "fields": 117,
+   "f1": [
+    0.8022270863820358,
+    0.8850346599242791
+   ],
+   "acc": [
+    0.8039647577092511,
+    0.886441507586882
+   ],
+   "miss": [
+    0.23773898586866168,
+    0.15336658354114713
+   ],
+   "fpr": [
+    0.1363095238095238,
+    0.05654761904761905
+   ]
+  },
+  {
+   "file": "01782a26ec29.json",
+   "grid": "final_main",
+   "dataset": "nbaiot",
+   "defense": "flame",
+   "attack": "noise_cover",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 47,
+   "fields": 111,
+   "f1": [
+    0.9957171262577034,
+    0.9953902425847851
+   ],
+   "acc": [
+    0.997677327139539,
+    0.9974986599964266
+   ],
+   "miss": [
+    0.002501596763891846,
+    0.0027411113476687246
+   ],
+   "fpr": [
+    0.001388888888888889,
+    0.00125
+   ]
+  },
+  {
+   "file": "3ae8eeea0c7a.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "bulyan",
+   "attack": "backdoor_mr",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 55,
+   "fields": 117,
+   "f1": [
+    0.5819440955216773,
+    0.5648496596667414
+   ],
+   "acc": [
+    0.6998531571218796,
+    0.6876651982378854
+   ],
+   "miss": [
+    0.16167913549459684,
+    0.15610972568578554
+   ],
+   "fpr": [
+    0.048452380952380955,
+    0.054047619047619046
+   ]
+  },
+  {
+   "file": "58cc23e2bf2b.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "cclip",
+   "attack": "noise_cover",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 46,
+   "fields": 117,
+   "f1": [
+    0.7986873724527037,
+    0.7991279259425734
+   ],
+   "acc": [
+    0.8207048458149779,
+    0.821047479197259
+   ],
+   "miss": [
+    0.17564422277639236,
+    0.17522859517871986
+   ],
+   "fpr": [
+    0.010952380952380953,
+    0.010952380952380953
+   ]
+  },
+  {
+   "file": "06a7c765e85f.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "fedavg",
+   "attack": "alie",
+   "task": "behavior",
+   "bitwise": false,
+   "fields_differing": 46,
+   "fields": 111,
+   "f1": [
+    0.8116184602792516,
+    0.8549248808121085
+   ],
+   "acc": [
+    0.8302078626299142,
+    0.8446678716674197
+   ],
+   "miss": [
+    0.021971496437054632,
+    0.022169437846397466
+   ],
+   "fpr": [
+    0.20473684210526316,
+    0.19710526315789473
+   ]
+  },
+  {
+   "file": "770d1af1bb3d.json",
+   "grid": "a4_attacks",
+   "dataset": "iot23",
+   "defense": "fltrust",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 56,
+   "fields": 118,
+   "f1": [
+    0.8250736712016908,
+    0.8588041177920074
+   ],
+   "acc": [
+    0.828852236782648,
+    0.8589019430637144
+   ],
+   "miss": [
+    0.1450910530482977,
+    0.22446555819477435
+   ],
+   "fpr": [
+    0.20578947368421052,
+    0.030263157894736843
+   ]
+  },
+  {
+   "file": "e1ef9da6f2fb.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "rfa",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 52,
+   "fields": 117,
+   "f1": [
+    0.8929433520852491,
+    0.8955963812486443
+   ],
+   "acc": [
+    0.8937836514929026,
+    0.8964757709251101
+   ],
+   "miss": [
+    0.1658354114713217,
+    0.16084788029925187
+   ],
+   "fpr": [
+    0.020833333333333332,
+    0.02142857142857143
+   ]
+  },
+  {
+   "file": "a7eafbec1da4.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "bk_rfa",
+   "attack": "ipm",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 15,
+   "fields": 111,
+   "f1": [
+    0.8266499200551161,
+    0.8266499200551161
+   ],
+   "acc": [
+    0.8312245820153638,
+    0.8312245820153638
+   ],
+   "miss": [
+    0.12945368171021376,
+    0.12945368171021376
+   ],
+   "fpr": [
+    0.22105263157894736,
+    0.22105263157894736
+   ]
+  },
+  {
+   "file": "7b3b73c09e2d.json",
+   "grid": "final_main",
+   "dataset": "nbaiot",
+   "defense": "trimmed_mean",
+   "attack": "label_flip",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 43,
+   "fields": 111,
+   "f1": [
+    0.9973563138240013,
+    0.997124861161637
+   ],
+   "acc": [
+    0.9979229944613186,
+    0.9977666607110952
+   ],
+   "miss": [
+    0.0014903129657228018,
+    0.0016766020864381521
+   ],
+   "fpr": [
+    0.0011111111111111111,
+    0.0011111111111111111
+   ]
+  },
+  {
+   "file": "571b358c9419.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "rfa",
+   "attack": "backdoor_mr",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 50,
+   "fields": 117,
+   "f1": [
+    0.7527868752470916,
+    0.7525785757265233
+   ],
+   "acc": [
+    0.7791483113069017,
+    0.7790014684287812
+   ],
+   "miss": [
+    0.1972568578553616,
+    0.19600997506234413
+   ],
+   "fpr": [
+    0.02261904761904762,
+    0.02261904761904762
+   ]
+  },
+  {
+   "file": "89e55397a54a.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "bk_cclip",
+   "attack": "noise_cover",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 54,
+   "fields": 117,
+   "f1": [
+    0.9091514549071125,
+    0.9092916241424729
+   ],
+   "acc": [
+    0.9100832109642683,
+    0.9102300538423886
+   ],
+   "miss": [
+    0.14123025768911054,
+    0.1407315045719036
+   ],
+   "fpr": [
+    0.016428571428571428,
+    0.016785714285714286
+   ]
+  },
+  {
+   "file": "f05de302ac73.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "trimmed_mean",
+   "attack": "alie",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 50,
+   "fields": 117,
+   "f1": [
+    0.6695581563585089,
+    0.6728007049071744
+   ],
+   "acc": [
+    0.7213411649534998,
+    0.7234459128732257
+   ],
+   "miss": [
+    0.1778886118038238,
+    0.17813798836242725
+   ],
+   "fpr": [
+    0.007857142857142858,
+    0.007857142857142858
+   ]
+  },
+  {
+   "file": "2d5586f208f9.json",
+   "grid": "final_evade",
+   "dataset": "nbaiot",
+   "defense": "bk_rfa",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 43,
+   "fields": 111,
+   "f1": [
+    0.5895996780158586,
+    0.6338640872454262
+   ],
+   "acc": [
+    0.6281713417902448,
+    0.6812131499017331
+   ],
+   "miss": [
+    0.44307536725569513,
+    0.37987012987012986
+   ],
+   "fpr": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "file": "f3af8a11db18.json",
+   "grid": "final_evade",
+   "dataset": "iot23",
+   "defense": "flame",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 53,
+   "fields": 111,
+   "f1": [
+    0.30034777110338284,
+    0.5051389002570105
+   ],
+   "acc": [
+    0.42928151830094896,
+    0.5370537731586082
+   ],
+   "miss": [
+    1.0,
+    0.7519794140934284
+   ],
+   "fpr": [
+    0.0,
+    0.07868421052631579
+   ]
+  },
+  {
+   "file": "4b168d67abf4.json",
+   "grid": "final_main",
+   "dataset": "nbaiot",
+   "defense": "cclip",
+   "attack": "backdoor_mr",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 22,
+   "fields": 111,
+   "f1": [
+    0.9970837221353736,
+    0.9970837221353736
+   ],
+   "acc": [
+    0.9980123280328748,
+    0.9980123280328748
+   ],
+   "miss": [
+    0.00215563125399191,
+    0.00215563125399191
+   ],
+   "fpr": [
+    0.0008333333333333334,
+    0.0008333333333333334
+   ]
+  },
+  {
+   "file": "750fa2d05db9.json",
+   "grid": "final_evade",
+   "dataset": "nbaiot",
+   "defense": "bk_rfa",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 45,
+   "fields": 111,
+   "f1": [
+    0.35518884368015885,
+    0.4005231873528181
+   ],
+   "acc": [
+    0.35594961586564233,
+    0.40465874575665534
+   ],
+   "miss": [
+    0.7674579518841814,
+    0.7094155844155844
+   ],
+   "fpr": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "file": "f76f5c9e094f.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "trimmed_mean",
+   "attack": "backdoor_mr",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 50,
+   "fields": 117,
+   "f1": [
+    0.7352907110599942,
+    0.7477752350890583
+   ],
+   "acc": [
+    0.7717082721488008,
+    0.7802251590797846
+   ],
+   "miss": [
+    0.19958437240232751,
+    0.19733998337489608
+   ],
+   "fpr": [
+    0.004880952380952381,
+    0.006666666666666667
+   ]
+  },
+  {
+   "file": "270c1cd196d2.json",
+   "grid": "final_main",
+   "dataset": "nbaiot",
+   "defense": "trimmed_mean",
+   "attack": "ipm",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 27,
+   "fields": 111,
+   "f1": [
+    0.9959628937119044,
+    0.9959628937119044
+   ],
+   "acc": [
+    0.9972529926746472,
+    0.9972529926746472
+   ],
+   "miss": [
+    0.003007238662976368,
+    0.003007238662976368
+   ],
+   "fpr": [
+    0.0011111111111111111,
+    0.0011111111111111111
+   ]
+  },
+  {
+   "file": "472facf7d689.json",
+   "grid": "final_evade",
+   "dataset": "nbaiot",
+   "defense": "bk_cclip",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 50,
+   "fields": 111,
+   "f1": [
+    0.7666573636782771,
+    0.9908031939957886
+   ],
+   "acc": [
+    0.8260452027872074,
+    0.9949749865999643
+   ],
+   "miss": [
+    0.20725995316159251,
+    0.005908026399829678
+   ],
+   "fpr": [
+    0.0001388888888888889,
+    0.0004166666666666667
+   ]
+  },
+  {
+   "file": "481d33886aba.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "multikrum",
+   "attack": "ipm",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 63,
+   "fields": 117,
+   "f1": [
+    0.7533237786587267,
+    0.14568158168574402
+   ],
+   "acc": [
+    0.7810083210964268,
+    0.4111600587371512
+   ],
+   "miss": [
+    0.18387364921030758,
+    1.0
+   ],
+   "fpr": [
+    0.019285714285714285,
+    0.0
+   ]
+  },
+  {
+   "file": "89f1ade4a05b.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "trimmed_mean",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 53,
+   "fields": 117,
+   "f1": [
+    0.7571510729927429,
+    0.7572464856337466
+   ],
+   "acc": [
+    0.7580029368575624,
+    0.7581008321096426
+   ],
+   "miss": [
+    0.40665004156275975,
+    0.40665004156275975
+   ],
+   "fpr": [
+    0.006190476190476191,
+    0.005952380952380952
+   ]
+  },
+  {
+   "file": "cc4bdca55c46.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "rfa",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 51,
+   "fields": 117,
+   "f1": [
+    0.8000303541839092,
+    0.7991948053830105
+   ],
+   "acc": [
+    0.8000489476260402,
+    0.7992168379833579
+   ],
+   "miss": [
+    0.3288445552784705,
+    0.3302576891105569
+   ],
+   "fpr": [
+    0.015357142857142857,
+    0.015357142857142857
+   ]
+  },
+  {
+   "file": "56d1550c0cf0.json",
+   "grid": "a4_medbiot",
+   "dataset": "medbiot",
+   "defense": "multikrum",
+   "attack": "backdoor_mr",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 60,
+   "fields": 117,
+   "f1": [
+    0.9110319613372858,
+    0.9157065509131526
+   ],
+   "acc": [
+    0.9120900636319138,
+    0.9166911404796867
+   ],
+   "miss": [
+    0.13291770573566083,
+    0.12984206151288447
+   ],
+   "fpr": [
+    0.023452380952380954,
+    0.016666666666666666
+   ]
+  },
+  {
+   "file": "9beff11762d5.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "flame",
+   "attack": "backdoor_mr",
+   "task": "behavior",
+   "bitwise": false,
+   "fields_differing": 45,
+   "fields": 111,
+   "f1": [
+    0.7787425630284002,
+    0.8268691593546016
+   ],
+   "acc": [
+    0.8047898779936737,
+    0.8155219159511975
+   ],
+   "miss": [
+    0.07323832145684878,
+    0.07600950118764846
+   ],
+   "fpr": [
+    0.17105263157894737,
+    0.17078947368421052
+   ]
+  },
+  {
+   "file": "907a7dc6d535.json",
+   "grid": "final_root",
+   "dataset": "iot23",
+   "defense": "fltrust",
+   "attack": "none",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 2,
+   "fields": 111,
+   "f1": [
+    0.30034777110338284,
+    0.30034777110338284
+   ],
+   "acc": [
+    0.42928151830094896,
+    0.42928151830094896
+   ],
+   "miss": [
+    1.0,
+    1.0
+   ],
+   "fpr": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "file": "fa1436b26235.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "fedavg",
+   "attack": "label_flip",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 37,
+   "fields": 111,
+   "f1": [
+    0.8927671240847677,
+    0.8230691412576916
+   ],
+   "acc": [
+    0.8931314957071849,
+    0.8230908269317668
+   ],
+   "miss": [
+    0.16646872525732384,
+    0.28859857482185275
+   ],
+   "fpr": [
+    0.02763157894736842,
+    0.028421052631578948
+   ]
+  },
+  {
+   "file": "0da8a91f6a79.json",
+   "grid": "final_evade",
+   "dataset": "iot23",
+   "defense": "nat_naive",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 60,
+   "fields": 111,
+   "f1": [
+    0.7140183663857735,
+    0.30034777110338284
+   ],
+   "acc": [
+    0.7167871667419792,
+    0.42928151830094896
+   ],
+   "miss": [
+    0.4582343626286619,
+    1.0
+   ],
+   "fpr": [
+    0.05052631578947368,
+    0.0
+   ]
+  },
+  {
+   "file": "d5daae8e0321.json",
+   "grid": "final_evade",
+   "dataset": "iot23",
+   "defense": "multikrum",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 13,
+   "fields": 111,
+   "f1": [
+    0.30034777110338284,
+    0.30034777110338284
+   ],
+   "acc": [
+    0.42928151830094896,
+    0.42928151830094896
+   ],
+   "miss": [
+    1.0,
+    1.0
+   ],
+   "fpr": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "file": "c841da83c3a5.json",
+   "grid": "final_main",
+   "dataset": "iot23",
+   "defense": "nat2",
+   "attack": "sign_flip",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 40,
+   "fields": 111,
+   "f1": [
+    0.8775631159993066,
+    0.8780850793292752
+   ],
+   "acc": [
+    0.8846588341617714,
+    0.8852236782647989
+   ],
+   "miss": [
+    0.01405384006334125,
+    0.012470308788598575
+   ],
+   "fpr": [
+    0.25,
+    0.2507894736842105
+   ]
+  },
+  {
+   "file": "0597d53252d8.json",
+   "grid": "final_main",
+   "dataset": "nbaiot",
+   "defense": "rfa",
+   "attack": "none",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 2,
+   "fields": 111,
+   "f1": [
+    0.9929052168870285,
+    0.9929052168870285
+   ],
+   "acc": [
+    0.9961363230301947,
+    0.9961363230301947
+   ],
+   "miss": [
+    0.0044177134341068765,
+    0.0044177134341068765
+   ],
+   "fpr": [
+    0.0009722222222222222,
+    0.0009722222222222222
+   ]
+  },
+  {
+   "file": "9ca940b88cd1.json",
+   "grid": "a4_attacks",
+   "dataset": "nbaiot",
+   "defense": "cclip",
+   "attack": "min_sum",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 17,
+   "fields": 124,
+   "f1": [
+    0.993758484339338,
+    0.993839926195338
+   ],
+   "acc": [
+    0.9966053242808648,
+    0.9966499910666429
+   ],
+   "miss": [
+    0.0038322333404300617,
+    0.0037790078773685333
+   ],
+   "fpr": [
+    0.0011111111111111111,
+    0.0011111111111111111
+   ]
+  },
+  {
+   "file": "8b83b5ff8f0e.json",
+   "grid": "final_main",
+   "dataset": "nbaiot",
+   "defense": "bulyan",
+   "attack": "label_flip",
+   "task": "family",
+   "bitwise": false,
+   "fields_differing": 44,
+   "fields": 111,
+   "f1": [
+    0.9973836322041038,
+    0.9973504105258953
+   ],
+   "acc": [
+    0.9982356619617653,
+    0.9982133285688762
+   ],
+   "miss": [
+    0.0019161166702150309,
+    0.0019161166702150309
+   ],
+   "fpr": [
+    0.0009722222222222222,
+    0.0011111111111111111
+   ]
+  },
+  {
+   "file": "d03522d26e61.json",
+   "grid": "a4_attacks",
+   "dataset": "nbaiot",
+   "defense": "flame_full",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 29,
+   "fields": 124,
+   "f1": [
+    0.9964978177959517,
+    0.9964978177959517
+   ],
+   "acc": [
+    0.9981016616044309,
+    0.9981016616044309
+   ],
+   "miss": [
+    0.0021290185224611454,
+    0.0021290185224611454
+   ],
+   "fpr": [
+    0.0006944444444444445,
+    0.0006944444444444445
+   ]
+  },
+  {
+   "file": "5a3792be462b.json",
+   "grid": "final_evade",
+   "dataset": "nbaiot",
+   "defense": "multikrum",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 36,
+   "fields": 111,
+   "f1": [
+    0.9944123863486837,
+    0.9943302155596936
+   ],
+   "acc": [
+    0.9969626585670895,
+    0.9969179917813115
+   ],
+   "miss": [
+    0.0034862678305301255,
+    0.00351288056206089
+   ],
+   "fpr": [
+    0.0006944444444444445,
+    0.0008333333333333334
+   ]
+  },
+  {
+   "file": "64846f53c367.json",
+   "grid": "final_main",
+   "dataset": "nbaiot",
+   "defense": "cclip",
+   "attack": "backdoor_mr",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 4,
+   "fields": 111,
+   "f1": [
+    0.9944525478241782,
+    0.9944525478241782
+   ],
+   "acc": [
+    0.9969849919599786,
+    0.9969849919599786
+   ],
+   "miss": [
+    0.003433042367468597,
+    0.003433042367468597
+   ],
+   "fpr": [
+    0.0008333333333333334,
+    0.0008333333333333334
+   ]
+  },
+  {
+   "file": "3661e95a6849.json",
+   "grid": "final_evade",
+   "dataset": "nbaiot",
+   "defense": "nat2",
+   "attack": "evade_adaptive",
+   "task": "binary",
+   "bitwise": false,
+   "fields_differing": 10,
+   "fields": 111,
+   "f1": [
+    0.994003529511132,
+    0.994003529511132
+   ],
+   "acc": [
+    0.996739324638199,
+    0.996739324638199
+   ],
+   "miss": [
+    0.00369916968277624,
+    0.00369916968277624
+   ],
+   "fpr": [
+    0.0009722222222222222,
+    0.0009722222222222222
+   ]
+  }
+ ]
+}

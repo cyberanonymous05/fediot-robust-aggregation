@@ -1,0 +1,74 @@
+[
+ {
+  "grid": "a15_test",
+  "file": "ada69fdd1642.json",
+  "defense": "cva:mode=abs,z=1e9,anchor=2",
+  "attack": "evade_adaptive",
+  "leaves": 121,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a15_test",
+  "file": "bc6a39b0af25.json",
+  "defense": "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8",
+  "attack": "evade_adaptive",
+  "leaves": 121,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a15_test",
+  "file": "110ce6f8f2d8.json",
+  "defense": "cva:mode=abs,z=-0.5,anchor=2",
+  "attack": "evade_adaptive",
+  "leaves": 120,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a15_test",
+  "file": "74c4d5b79fe7.json",
+  "defense": "cva:mode=abs,z=1e9,anchor=2",
+  "attack": "evade_adaptive",
+  "leaves": 121,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a15_test",
+  "file": "e3915493fdf3.json",
+  "defense": "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8",
+  "attack": "evade_gate",
+  "leaves": 124,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a15_test",
+  "file": "d847f8459681.json",
+  "defense": "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8",
+  "attack": "evade_gate",
+  "leaves": 121,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a15_test",
+  "file": "b675010bb841.json",
+  "defense": "cva:mode=abs,z=-0.5,anchor=2",
+  "attack": "evade_gate",
+  "leaves": 121,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a15_test",
+  "file": "8aa3399e0b2b.json",
+  "defense": "fedgreed",
+  "attack": "evade_tailored",
+  "leaves": 124,
+  "exact": true,
+  "diffs": []
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "grid": "a4_attacks",
+  "file": "f7239125ea38.json",
+  "defense": "freqfed",
+  "attack": "fang_tm",
+  "leaves": 120,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a4_attacks",
+  "file": "8416b908d55b.json",
+  "defense": "freqfed",
+  "attack": "evade_adaptive",
+  "leaves": 126,
+  "exact": true,
+  "diffs": []
+ }
+]

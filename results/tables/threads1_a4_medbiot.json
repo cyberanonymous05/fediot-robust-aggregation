@@ -1,0 +1,56 @@
+[
+ {
+  "grid": "a4_medbiot",
+  "file": "eb74f48de519.json",
+  "defense": "flame",
+  "attack": "noise_cover",
+  "leaves": 119,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a4_medbiot",
+  "file": "69bc47f39eda.json",
+  "defense": "nat2",
+  "attack": "none",
+  "leaves": 119,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a4_medbiot",
+  "file": "d2c6d8424ba8.json",
+  "defense": "trimmed_mean",
+  "attack": "evade_adaptive",
+  "leaves": 119,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a4_medbiot",
+  "file": "f7cff74f55ec.json",
+  "defense": "multikrum",
+  "attack": "evade_adaptive",
+  "leaves": 119,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a4_medbiot",
+  "file": "752b61f93f7e.json",
+  "defense": "bulyan",
+  "attack": "evade_adaptive",
+  "leaves": 119,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a4_medbiot",
+  "file": "0b2c41236bfa.json",
+  "defense": "nat2",
+  "attack": "backdoor_mr",
+  "leaves": 119,
+  "exact": true,
+  "diffs": []
+ }
+]

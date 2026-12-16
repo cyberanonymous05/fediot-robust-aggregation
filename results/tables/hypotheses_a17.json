@@ -1,0 +1,23 @@
+{
+ "A17.Q1": {
+  "verdict": "PASS"
+ },
+ "A17.Q2": {
+  "verdict": "FAIL"
+ },
+ "A17.Q3": {
+  "verdict": "PASS"
+ },
+ "A17.Q4": {
+  "verdict": "FAIL"
+ },
+ "A17.Q5": {
+  "verdict": "FAIL"
+ },
+ "A17.Q6": {
+  "verdict": "PASS"
+ },
+ "A17.Q7": {
+  "verdict": "PASS"
+ }
+}

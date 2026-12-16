@@ -1,0 +1,242 @@
+{
+ "majority": {
+  "iot23@0.5": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.19594220110847194,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.20827395091053047,
+   "fltrust": 0.3963776722090261,
+   "fedgreed": 0.3492478226444972
+  },
+  "iot23@0.6": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.20007917656373714,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.25783847980997626,
+   "fltrust": 0.5204275534441805,
+   "fedgreed": 0.5033650039588282
+  },
+  "medbiot@0.5": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.16638403990024936,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.42097256857855364,
+   "fltrust": 0.5453366583541147,
+   "fedgreed": 0.1999002493765586
+  },
+  "medbiot@0.6": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.1768412302576891,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.5654031587697423,
+   "fltrust": 0.6570822942643392,
+   "fedgreed": 0.22756442227763926
+  },
+  "toniot@0.5": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.2514850313572359,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.22764169920719443,
+   "fltrust": 0.2181280321855402,
+   "fedgreed": 0.1667849958584783
+  },
+  "toniot@0.6": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.2616258430954917,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.26054904745000596,
+   "fltrust": 0.27115134303632704,
+   "fedgreed": 0.1956454857413324
+  },
+  "ciciot@0.5": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.4826769613431443,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.6746968597782155,
+   "fltrust": 0.6162555705254431,
+   "fedgreed": 0.16662866618302413
+  },
+  "ciciot@0.6": {
+   "cvap:lam=0,tail=0.5,z=0,ew=1": 0.4814540366877396,
+   "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.718893149549176,
+   "fltrust": 0.6590216602756762,
+   "fedgreed": 0.16450409368846514
+  }
+ },
+ "cvap_without_span": {
+  "iot23@0.5": 0.18715360253365004,
+  "iot23@0.6": 0.19188440221694378,
+  "medbiot@0.5": 0.1520947630922693,
+  "medbiot@0.6": 0.16674147963424774,
+  "toniot@0.5": 0.16677316293929717,
+  "toniot@0.6": 0.24766299846172055,
+  "ciciot@0.5": 0.3887760389677687,
+  "ciciot@0.6": 0.4632293501917298
+ },
+ "Q1": {
+  "n_cells": 7,
+  "pass": true
+ },
+ "Q2": {
+  "n_cells": 6,
+  "pass": false
+ },
+ "Q3": {
+  "n_cells": 6,
+  "pass": true
+ },
+ "Q4": {
+  "n_cells": 4,
+  "diff": {
+   "iot23@0.5": -0.15330562153602528,
+   "iot23@0.6": -0.3032858273950911,
+   "medbiot@0.5": -0.03351620947630923,
+   "medbiot@0.6": -0.05072319201995015,
+   "toniot@0.5": 0.08470003549875757,
+   "toniot@0.6": 0.0659803573541593,
+   "ciciot@0.5": 0.3160482951601202,
+   "ciciot@0.6": 0.3169499429992745
+  },
+  "pass": false
+ },
+ "Q5": {
+  "detail": {
+   "iot23": {
+    "fedavg": 0.9334771689584855,
+    "cvap:lam=0,tail=0.5,z=0,ew=1": 0.8931617081775596,
+    "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.9375909775638176,
+    "fltrust": 0.8661228386119628,
+    "fedgreed": 0.766117509570614
+   },
+   "medbiot": {
+    "fedavg": 0.9009377082473318,
+    "cvap:lam=0,tail=0.5,z=0,ew=1": 0.8854178717463927,
+    "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.8889151069692701,
+    "fltrust": 0.8920347502276835,
+    "fedgreed": 0.843192492265403
+   },
+   "toniot": {
+    "fedavg": 0.9309783243137542,
+    "cvap:lam=0,tail=0.5,z=0,ew=1": 0.9129209420924271,
+    "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.9285588916128595,
+    "fltrust": 0.9266091163875068,
+    "fedgreed": 0.8726184205073405
+   },
+   "ciciot": {
+    "fedavg": 0.8048671490226035,
+    "cvap:lam=0,tail=0.5,z=0,ew=1": 0.7526271807646934,
+    "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.7711903783340531,
+    "fltrust": 0.7836727668563273,
+    "fedgreed": 0.7829511071460804
+   }
+  },
+  "n_ok": 2,
+  "pass": false
+ },
+ "Q6": {
+  "detail": {
+   "iot23": {
+    "cvap:lam=0,tail=0.5,z=0,ew=1": 0.16959619952494062,
+    "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.16561757719714965,
+    "fltrust": 0.2947743467933492,
+    "fedgreed": 0.2825613618368963
+   },
+   "medbiot": {
+    "cvap:lam=0,tail=0.5,z=0,ew=1": 0.1854696591853699,
+    "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.24165419783873648,
+    "fltrust": 0.3217871986699917,
+    "fedgreed": 0.21753948462177886
+   },
+   "toniot": {
+    "cvap:lam=0,tail=0.5,z=0,ew=1": 0.1292628091350136,
+    "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.16722281386818127,
+    "fltrust": 0.15226600402319254,
+    "fedgreed": 0.15641935865578036
+   },
+   "ciciot": {
+    "cvap:lam=0,tail=0.5,z=0,ew=1": 0.343191004249145,
+    "cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8": 0.5133640791791895,
+    "fltrust": 0.3424137216291844,
+    "fedgreed": 0.16285107265001553
+   }
+  },
+  "n_ok": 4,
+  "pass": true
+ },
+ "Q7": {
+  "n_cells": 8,
+  "rise": {
+   "iot23@0.5": 0.008788598574821893,
+   "iot23@0.6": 0.00819477434679336,
+   "medbiot@0.5": 0.014289276807980061,
+   "medbiot@0.6": 0.010099750623441373,
+   "toniot@0.5": 0.08471186841793871,
+   "toniot@0.6": 0.013962844633771149,
+   "ciciot@0.5": 0.09390092237537562,
+   "ciciot@0.6": 0.018224686496009834
+  },
+  "pass": true
+ },
+ "holm": {
+  "Q1 iot23@0.5 CVA-P<FLTrust": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "Q2 iot23@0.5 CVA-P<CVA-H": {
+   "p": 0.5,
+   "reject": false
+  },
+  "Q1 iot23@0.6 CVA-P<FLTrust": {
+   "p": 0.001953125,
+   "reject": true
+  },
+  "Q2 iot23@0.6 CVA-P<CVA-H": {
+   "p": 0.0244140625,
+   "reject": false
+  },
+  "Q1 medbiot@0.5 CVA-P<FLTrust": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "Q2 medbiot@0.5 CVA-P<CVA-H": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "Q1 medbiot@0.6 CVA-P<FLTrust": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "Q2 medbiot@0.6 CVA-P<CVA-H": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "Q1 toniot@0.5 CVA-P<FLTrust": {
+   "p": 0.9755859375,
+   "reject": false
+  },
+  "Q2 toniot@0.5 CVA-P<CVA-H": {
+   "p": 0.8623046875,
+   "reject": false
+  },
+  "Q1 toniot@0.6 CVA-P<FLTrust": {
+   "p": 0.2783203125,
+   "reject": false
+  },
+  "Q2 toniot@0.6 CVA-P<CVA-H": {
+   "p": 0.384765625,
+   "reject": false
+  },
+  "Q1 ciciot@0.5 CVA-P<FLTrust": {
+   "p": 0.0068359375,
+   "reject": true
+  },
+  "Q2 ciciot@0.5 CVA-P<CVA-H": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "Q1 ciciot@0.6 CVA-P<FLTrust": {
+   "p": 0.0009765625,
+   "reject": true
+  },
+  "Q2 ciciot@0.6 CVA-P<CVA-H": {
+   "p": 0.0009765625,
+   "reject": true
+  }
+ },
+ "n_seeds": {
+  "iot23@0.5": 10,
+  "iot23@0.6": 10,
+  "medbiot@0.5": 10,
+  "medbiot@0.6": 10,
+  "toniot@0.5": 10,
+  "toniot@0.6": 10,
+  "ciciot@0.5": 10,
+  "ciciot@0.6": 10
+ }
+}

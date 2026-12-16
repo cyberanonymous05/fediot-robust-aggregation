@@ -1,0 +1,182 @@
+[
+ {
+  "grid": "final_main",
+  "file": "7c2b5a496138.json",
+  "defense": "multikrum",
+  "attack": "dba",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_main",
+  "file": "f4c15d83dc57.json",
+  "defense": "nat2",
+  "attack": "backdoor_mr",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_evade",
+  "file": "b9a9762da5fa.json",
+  "defense": "rfa",
+  "attack": "evade_adaptive",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_evade",
+  "file": "10e26fa301f6.json",
+  "defense": "multikrum",
+  "attack": "evade_adaptive",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_ctrl",
+  "file": "6f7e35f59b1d.json",
+  "defense": "rfa",
+  "attack": "noise_cover",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_ctrl",
+  "file": "d8e970b12a04.json",
+  "defense": "fltrust",
+  "attack": "noise_cover",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_root",
+  "file": "a2ced429b110.json",
+  "defense": "fltrust",
+  "attack": "none",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_root",
+  "file": "8910d55f32a5.json",
+  "defense": "fltrust",
+  "attack": "none",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_iid",
+  "file": "fcb2b38766d5.json",
+  "defense": "bulyan",
+  "attack": "none",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "final_iid",
+  "file": "d547dbcc3f70.json",
+  "defense": "nat2",
+  "attack": "none",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "ext_share",
+  "file": "61fe4648cb8a.json",
+  "defense": "fedavg",
+  "attack": "ipm",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "ext_share",
+  "file": "9c2f7cba671f.json",
+  "defense": "trimmed_mean",
+  "attack": "backdoor_mr",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "ext_arch",
+  "file": "908a0e152267.json",
+  "defense": "multikrum",
+  "attack": "evade_adaptive",
+  "leaves": 111,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "ext_arch",
+  "file": "f062092545ad.json",
+  "defense": "rfa",
+  "attack": "evade_adaptive",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "ext_dose",
+  "file": "410f6dd27839.json",
+  "defense": "fltrust",
+  "attack": "none",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "ext_dose",
+  "file": "91664b21e15e.json",
+  "defense": "rfa",
+  "attack": "none",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "ext_ciciot_main",
+  "file": "2f535fa41263.json",
+  "defense": "flame",
+  "attack": "dba",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "ext_ciciot_main",
+  "file": "5ecb0a246609.json",
+  "defense": "bk_rfa",
+  "attack": "none",
+  "leaves": 113,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a4_medbiot",
+  "file": "340b788a6e5f.json",
+  "defense": "nat2",
+  "attack": "dba",
+  "leaves": 119,
+  "exact": true,
+  "diffs": []
+ },
+ {
+  "grid": "a4_medbiot",
+  "file": "233ce26d185d.json",
+  "defense": "bk_rfa",
+  "attack": "evade_adaptive",
+  "leaves": 119,
+  "exact": true,
+  "diffs": []
+ }
+]
