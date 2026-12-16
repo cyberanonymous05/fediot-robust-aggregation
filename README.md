@@ -62,6 +62,14 @@ python3 -I scripts/run_r1.py r1_t8 --count     # number of runs in test 8
 tar -xzf results/runs/r1_t8.tar.gz -C results/runs && python3 -I scripts/eval_r1.py t8
 ```
 
+## Known issue
+
+`tests/test_ext.py::test_flame_noise_scale_is_lambda_times_median_norm` gives twelve identical updates to the FLAME rule.
+All pairwise cosine distances are then zero up to rounding, and whether HDBSCAN puts the twelve points in one cluster
+depends on that rounding. On our machines the test passes; on the GitHub runners it failed in 4 of 11 runs of the same code
+(all other 284 tests passed in every run). The test and `src/fedq/defenses.py` are hashed in
+`docs/freeze_manifest_a19.json` and are therefore left unchanged.
+
 ## License
 
 MIT (see `LICENSE`).
