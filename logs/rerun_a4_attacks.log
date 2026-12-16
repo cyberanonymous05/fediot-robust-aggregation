@@ -1,0 +1,137 @@
+68 failed runs in a4_attacks
+  03d81f835c98.json iot23 freqfed evade_adaptive seed 411: ValueError('np.nan values found in precomputed-dense')
+  0569a8d2a8c9.json nbaiot freqfed evade_tailored seed 410: ValueError('np.nan values found in precomputed-dense')
+  078ad2660fae.json nbaiot dnc evade_tailored seed 416: LinAlgError('SVD did not converge')
+  0a8a021c8813.json iot23 dnc evade_adaptive seed 411: LinAlgError('SVD did not converge')
+  11a9d3a27028.json iot23 dnc evade_adaptive seed 410: LinAlgError('SVD did not converge')
+  134f6aef08d6.json nbaiot dnc evade_tailored seed 414: LinAlgError('SVD did not converge')
+  1ea148b6f4e6.json iot23 dnc evade_tailored seed 418: LinAlgError('SVD did not converge')
+  1efc7c9d81fb.json iot23 dnc evade_adaptive seed 417: LinAlgError('SVD did not converge')
+  21cb4e7e66bb.json nbaiot dnc agr_tailored seed 417: LinAlgError('SVD did not converge')
+  22b0a9bd1d95.json iot23 freqfed evade_tailored seed 416: ValueError('np.nan values found in precomputed-dense')
+  27dc2d07a56c.json nbaiot dnc evade_adaptive seed 412: LinAlgError('SVD did not converge')
+  2db2c32bab12.json iot23 dnc evade_tailored seed 413: LinAlgError('SVD did not converge')
+  3088178bf189.json nbaiot dnc agr_tailored seed 414: LinAlgError('SVD did not converge')
+  331fcf1aa17c.json nbaiot dnc evade_tailored seed 412: LinAlgError('SVD did not converge')
+  332f84d8cd1e.json iot23 freqfed evade_adaptive seed 418: ValueError('np.nan values found in precomputed-dense')
+  35547c3c1a74.json nbaiot dnc evade_tailored seed 419: LinAlgError('SVD did not converge')
+  35575da0a541.json nbaiot dnc agr_tailored seed 412: LinAlgError('SVD did not converge')
+  40c833d74a37.json nbaiot dnc agr_tailored seed 419: LinAlgError('SVD did not converge')
+  41d85075ff5c.json nbaiot dnc evade_tailored seed 418: LinAlgError('SVD did not converge')
+  464cb5df7750.json nbaiot dnc evade_tailored seed 413: LinAlgError('SVD did not converge')
+  473796527c78.json iot23 freqfed evade_adaptive seed 417: ValueError('np.nan values found in precomputed-dense')
+  4e638ca7ae05.json iot23 dnc evade_adaptive seed 412: LinAlgError('SVD did not converge')
+  51251c226060.json iot23 freqfed evade_tailored seed 413: ValueError('np.nan values found in precomputed-dense')
+  5c38337e689a.json iot23 dnc evade_adaptive seed 413: LinAlgError('SVD did not converge')
+  5d314bf4fd54.json nbaiot freqfed evade_tailored seed 412: ValueError('np.nan values found in precomputed-dense')
+  69cf26b5688f.json iot23 dnc evade_tailored seed 414: LinAlgError('SVD did not converge')
+  6ada6d8ad79f.json iot23 freqfed evade_adaptive seed 419: ValueError('np.nan values found in precomputed-dense')
+  6b80a52b5bda.json nbaiot dnc evade_tailored seed 410: LinAlgError('SVD did not converge')
+  6bb47fc8ba74.json iot23 freqfed evade_tailored seed 419: ValueError('np.nan values found in precomputed-dense')
+  6f7ce75461c3.json nbaiot dnc evade_tailored seed 412: LinAlgError('SVD did not converge')
+  7195a4d09b08.json iot23 dnc evade_adaptive seed 416: LinAlgError('SVD did not converge')
+  77c4a551242f.json nbaiot dnc agr_tailored seed 413: LinAlgError('SVD did not converge')
+  81a1d82bb02f.json iot23 freqfed evade_tailored seed 419: ValueError('np.nan values found in precomputed-dense')
+  81de9b02034e.json iot23 dnc evade_tailored seed 416: LinAlgError('SVD did not converge')
+  81f1c51a8c9e.json iot23 freqfed evade_tailored seed 410: ValueError('np.nan values found in precomputed-dense')
+  83674b61f173.json iot23 dnc evade_adaptive seed 415: LinAlgError('SVD did not converge')
+  8b9031b67fd7.json iot23 freqfed agr_tailored seed 414: ValueError('np.nan values found in precomputed-dense')
+  8fc252969c10.json iot23 freqfed evade_tailored seed 414: ValueError('np.nan values found in precomputed-dense')
+  9466a80bc36d.json iot23 freqfed evade_adaptive seed 410: ValueError('np.nan values found in precomputed-dense')
+  9c999327a900.json nbaiot dnc evade_tailored seed 410: LinAlgError('SVD did not converge')
+  9d59db44ecf7.json nbaiot dnc agr_tailored seed 410: LinAlgError('SVD did not converge')
+  9d93d880448a.json iot23 freqfed evade_adaptive seed 413: ValueError('np.nan values found in precomputed-dense')
+  a27562ba6282.json iot23 dnc evade_tailored seed 410: LinAlgError('SVD did not converge')
+  a336a8311822.json nbaiot dnc agr_tailored seed 416: LinAlgError('SVD did not converge')
+  a3c1a127feba.json nbaiot dnc agr_tailored seed 415: LinAlgError('SVD did not converge')
+  a784d179f907.json nbaiot dnc evade_tailored seed 418: LinAlgError('SVD did not converge')
+  a84d3d4480f9.json nbaiot dnc evade_tailored seed 411: LinAlgError('SVD did not converge')
+  ad355a96a8e5.json nbaiot dnc agr_tailored seed 418: LinAlgError('SVD did not converge')
+  bd92947e610c.json iot23 dnc evade_tailored seed 419: LinAlgError('SVD did not converge')
+  befffb93d8ba.json iot23 freqfed evade_tailored seed 411: ValueError('np.nan values found in precomputed-dense')
+  c1397af24f9e.json nbaiot dnc evade_tailored seed 419: LinAlgError('SVD did not converge')
+  c3fd914d9868.json iot23 freqfed evade_adaptive seed 416: ValueError('np.nan values found in precomputed-dense')
+  cb194f65484f.json iot23 freqfed evade_adaptive seed 414: ValueError('np.nan values found in precomputed-dense')
+  cda91eccbeeb.json iot23 dnc evade_tailored seed 415: LinAlgError('SVD did not converge')
+  d038c62c163b.json iot23 dnc evade_tailored seed 412: LinAlgError('SVD did not converge')
+  d33fd16bc6a5.json nbaiot freqfed agr_tailored seed 412: ValueError('np.nan values found in precomputed-dense')
+  d41490bc30c9.json nbaiot dnc evade_tailored seed 416: LinAlgError('SVD did not converge')
+  dae4f921fd04.json iot23 dnc evade_adaptive seed 418: LinAlgError('SVD did not converge')
+  dcd383682d18.json iot23 dnc evade_tailored seed 417: LinAlgError('SVD did not converge')
+  e83e4e8ca065.json iot23 freqfed evade_tailored seed 410: ValueError('np.nan values found in precomputed-dense')
+  edf152810c58.json iot23 freqfed evade_tailored seed 417: ValueError('np.nan values found in precomputed-dense')
+  efd8c55f8389.json iot23 freqfed evade_tailored seed 414: ValueError('np.nan values found in precomputed-dense')
+  f18c64a72e1e.json nbaiot dnc evade_tailored seed 417: LinAlgError('SVD did not converge')
+  f2e47a927256.json nbaiot dnc agr_tailored seed 411: LinAlgError('SVD did not converge')
+  f75d60422656.json iot23 freqfed evade_adaptive seed 415: ValueError('np.nan values found in precomputed-dense')
+  f809298ec576.json nbaiot dnc evade_tailored seed 413: LinAlgError('SVD did not converge')
+  fa6d2c15b141.json nbaiot dnc evade_tailored seed 417: LinAlgError('SVD did not converge')
+  fab0bf3d16e6.json iot23 freqfed evade_adaptive seed 412: ValueError('np.nan values found in precomputed-dense')
+11a9d3a27028.json 7s ok
+1efc7c9d81fb.json 7s ok
+0a8a021c8813.json 8s ok
+03d81f835c98.json 11s ok
+1ea148b6f4e6.json 13s ok
+2db2c32bab12.json 12s ok
+22b0a9bd1d95.json 17s ok
+332f84d8cd1e.json 6s ok
+078ad2660fae.json 27s ok
+134f6aef08d6.json 28s ok
+0569a8d2a8c9.json 29s ok
+27dc2d07a56c.json 23s ok
+21cb4e7e66bb.json 36s ok
+473796527c78.json 6s ok
+331fcf1aa17c.json 26s ok
+5c38337e689a.json 5s ok
+4e638ca7ae05.json 10s ok
+35547c3c1a74.json 25s ok
+3088178bf189.json 39s ok
+51251c226060.json 16s ok
+41d85075ff5c.json 25s ok
+6ada6d8ad79f.json 5s ok
+464cb5df7750.json 26s ok
+40c833d74a37.json 30s ok
+7195a4d09b08.json 5s ok
+35575da0a541.json 36s ok
+69cf26b5688f.json 16s ok
+6bb47fc8ba74.json 17s ok
+83674b61f173.json 7s ok
+81de9b02034e.json 12s ok
+5d314bf4fd54.json 28s ok
+81a1d82bb02f.json 17s ok
+6b80a52b5bda.json 25s ok
+9466a80bc36d.json 5s ok
+6f7ce75461c3.json 25s ok
+81f1c51a8c9e.json 17s ok
+9d93d880448a.json 6s ok
+77c4a551242f.json 30s ok
+8fc252969c10.json 17s ok
+a27562ba6282.json 12s ok
+8b9031b67fd7.json 23s ok
+9c999327a900.json 26s ok
+bd92947e610c.json 14s ok
+9d59db44ecf7.json 31s ok
+a784d179f907.json 26s ok
+befffb93d8ba.json 17s ok
+c3fd914d9868.json 6s ok
+cb194f65484f.json 5s ok
+a84d3d4480f9.json 26s ok
+a3c1a127feba.json 33s ok
+a336a8311822.json 35s ok
+dae4f921fd04.json 8s ok
+cda91eccbeeb.json 13s ok
+d038c62c163b.json 12s ok
+c1397af24f9e.json 26s ok
+dcd383682d18.json 15s ok
+ad355a96a8e5.json 41s ok
+e83e4e8ca065.json 17s ok
+f75d60422656.json 6s ok
+d41490bc30c9.json 26s ok
+efd8c55f8389.json 17s ok
+edf152810c58.json 17s ok
+fab0bf3d16e6.json 6s ok
+d33fd16bc6a5.json 32s ok
+f18c64a72e1e.json 22s ok
+f809298ec576.json 20s ok
+f2e47a927256.json 25s ok
+fa6d2c15b141.json 19s ok

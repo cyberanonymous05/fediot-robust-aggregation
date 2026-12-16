@@ -1,0 +1,8 @@
+a4_attacks 9c5c93e7d760.json flame_full fang_tm 120 fields compared, exact
+a4_attacks a98a1a6bfa3d.json dnc evade_adaptive 120 fields compared, exact
+a4_attacks 12066a710858.json nnm_cclip evade_tailored 126 fields compared, exact
+a4_attacks 6a123f43a87e.json freqfed evade_tailored 126 fields compared, exact
+a4_attacks cc9c67e0e018.json dnc min_sum 126 fields compared, exact
+a4_attacks c23ee648d485.json freqfed fang_tm 120 fields compared, exact
+all exact (6 runs)
+T1_DONE

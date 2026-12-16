@@ -1,0 +1,7 @@
+final_main 7c2b5a496138.json multikrum dba 113 fields compared, exact
+final_evade b9a9762da5fa.json rfa evade_adaptive 113 fields compared, exact
+final_root 111d8ae0eefb.json fltrust none 113 fields compared, exact
+ext_share 53fb6cd4b41a.json multikrum ipm 113 fields compared, exact
+a4_medbiot bfc5ee9f52a6.json multikrum evade_adaptive 119 fields compared, exact
+a4_attacks bde243708ee8.json nnm_cclip evade_adaptive 126 fields compared, exact
+all exact (6 runs)

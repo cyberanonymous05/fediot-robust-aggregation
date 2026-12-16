@@ -1,0 +1,140 @@
+freeze_manifest.json: NOT REBUILT data/processed/iot23_iid.npz (absent from this environment, docs/disclosures.md 2026-10-27)
+freeze_manifest.json: rebuilt, bytes differ data/processed/nbaiot.npz (docs/disclosures.md 2026-10-27)
+freeze_manifest.json: NOT REBUILT data/processed/nbaiot_iid.npz (absent from this environment, docs/disclosures.md 2026-10-27)
+freeze_manifest.json: rebuilt, bytes differ data/processed/nbaiot_manifest.json (docs/disclosures.md 2026-10-27)
+freeze_manifest.json: allowed scripts/build_bib.py
+freeze_manifest.json: allowed scripts/make_figures.py
+freeze_manifest.json: allowed scripts/prepare_iot23.py
+freeze_manifest.json: allowed scripts/run_grid.py
+freeze_manifest.json: allowed src/fedq/attacks.py
+freeze_manifest.json: allowed src/fedq/data.py
+freeze_manifest.json: allowed src/fedq/defenses.py
+freeze_manifest.json: allowed src/fedq/fl.py
+freeze_manifest.json: 46 files, 12 changed
+freeze_manifest_a10.json: appended to docs/preregistration_extension.md (hashed text = first 30906 bytes)
+freeze_manifest_a10.json: appended to docs/disclosures.md (hashed text = first 13948 bytes)
+freeze_manifest_a10.json: allowed scripts/run_grid.py
+freeze_manifest_a10.json: allowed scripts/run_a4.py
+freeze_manifest_a10.json: allowed src/fedq/fl.py
+freeze_manifest_a10.json: allowed src/fedq/validated.py
+freeze_manifest_a10.json: allowed src/fedq/data.py
+freeze_manifest_a10.json: allowed tests/test_cva.py
+freeze_manifest_a10.json: 27 files, 8 changed
+freeze_manifest_a11.json: appended to docs/preregistration_extension.md (hashed text = first 39287 bytes)
+freeze_manifest_a11.json: appended to docs/disclosures.md (hashed text = first 19341 bytes)
+freeze_manifest_a11.json: allowed scripts/run_a11.py
+freeze_manifest_a11.json: allowed scripts/run_grid.py
+freeze_manifest_a11.json: allowed scripts/run_a4.py
+freeze_manifest_a11.json: allowed src/fedq/fl.py
+freeze_manifest_a11.json: allowed src/fedq/validated.py
+freeze_manifest_a11.json: allowed src/fedq/hybrid.py
+freeze_manifest_a11.json: allowed src/fedq/data.py
+freeze_manifest_a11.json: allowed tests/test_cva.py
+freeze_manifest_a11.json: allowed tests/test_cvat.py
+freeze_manifest_a11.json: 33 files, 11 changed
+freeze_manifest_a13.json: appended to docs/preregistration_extension.md (hashed text = first 44412 bytes)
+freeze_manifest_a13.json: appended to docs/disclosures.md (hashed text = first 23095 bytes)
+freeze_manifest_a13.json: allowed scripts/run_grid.py
+freeze_manifest_a13.json: allowed scripts/run_a4.py
+freeze_manifest_a13.json: allowed src/fedq/fl.py
+freeze_manifest_a13.json: allowed src/fedq/validated.py
+freeze_manifest_a13.json: allowed src/fedq/hybrid.py
+freeze_manifest_a13.json: allowed src/fedq/data.py
+freeze_manifest_a13.json: allowed tests/test_cva.py
+freeze_manifest_a13.json: allowed tests/test_cvat.py
+freeze_manifest_a13.json: 32 files, 10 changed
+freeze_manifest_a14.json: appended to docs/preregistration_extension.md (hashed text = first 46841 bytes)
+freeze_manifest_a14.json: appended to docs/disclosures.md (hashed text = first 27984 bytes)
+freeze_manifest_a14.json: allowed scripts/eval_a14.py
+freeze_manifest_a14.json: allowed scripts/run_a14.py
+freeze_manifest_a14.json: allowed scripts/run_grid.py
+freeze_manifest_a14.json: allowed scripts/run_a4.py
+freeze_manifest_a14.json: allowed src/fedq/fl.py
+freeze_manifest_a14.json: allowed src/fedq/validated.py
+freeze_manifest_a14.json: allowed src/fedq/hybrid.py
+freeze_manifest_a14.json: allowed src/fedq/data.py
+freeze_manifest_a14.json: allowed tests/test_cva.py
+freeze_manifest_a14.json: allowed tests/test_cvat.py
+freeze_manifest_a14.json: allowed tests/test_eval_a14.py
+freeze_manifest_a14.json: 28 files, 13 changed
+freeze_manifest_a14b.json: appended to docs/preregistration_extension.md (hashed text = first 48221 bytes)
+freeze_manifest_a14b.json: allowed scripts/run_grid.py
+freeze_manifest_a14b.json: allowed scripts/run_a4.py
+freeze_manifest_a14b.json: allowed src/fedq/fl.py
+freeze_manifest_a14b.json: allowed src/fedq/validated.py
+freeze_manifest_a14b.json: allowed src/fedq/hybrid.py
+freeze_manifest_a14b.json: allowed src/fedq/data.py
+freeze_manifest_a14b.json: 20 files, 7 changed
+freeze_manifest_a15.json: appended to docs/preregistration_extension.md (hashed text = first 51302 bytes)
+freeze_manifest_a15.json: allowed scripts/run_grid.py
+freeze_manifest_a15.json: allowed scripts/run_a4.py
+freeze_manifest_a15.json: allowed src/fedq/fl.py
+freeze_manifest_a15.json: allowed src/fedq/validated.py
+freeze_manifest_a15.json: allowed src/fedq/hybrid.py
+freeze_manifest_a15.json: allowed src/fedq/data.py
+freeze_manifest_a15.json: 23 files, 7 changed
+freeze_manifest_a16.json: appended to docs/preregistration_extension.md (hashed text = first 53571 bytes)
+freeze_manifest_a16.json: allowed scripts/run_grid.py
+freeze_manifest_a16.json: allowed src/fedq/fl.py
+freeze_manifest_a16.json: allowed src/fedq/validated.py
+freeze_manifest_a16.json: 11 files, 4 changed
+freeze_manifest_a17.json: appended to docs/preregistration_extension.md (hashed text = first 56836 bytes)
+freeze_manifest_a17.json: appended to docs/disclosures.md (hashed text = first 36088 bytes)
+freeze_manifest_a17.json: allowed scripts/run_grid.py
+freeze_manifest_a17.json: allowed scripts/run_a4.py
+freeze_manifest_a17.json: allowed src/fedq/fl.py
+freeze_manifest_a17.json: allowed src/fedq/validated.py
+freeze_manifest_a17.json: allowed src/fedq/projected.py
+freeze_manifest_a17.json: allowed src/fedq/hybrid.py
+freeze_manifest_a17.json: allowed src/fedq/data.py
+freeze_manifest_a17.json: 26 files, 9 changed
+freeze_manifest_a18.json: appended to docs/preregistration_extension.md (hashed text = first 59196 bytes)
+freeze_manifest_a18.json: appended to docs/disclosures.md (hashed text = first 38065 bytes)
+freeze_manifest_a18.json: allowed scripts/run_grid.py
+freeze_manifest_a18.json: allowed scripts/run_a4.py
+freeze_manifest_a18.json: allowed src/fedq/fl.py
+freeze_manifest_a18.json: allowed src/fedq/validated.py
+freeze_manifest_a18.json: allowed src/fedq/projected.py
+freeze_manifest_a18.json: allowed src/fedq/hybrid.py
+freeze_manifest_a18.json: allowed src/fedq/data.py
+freeze_manifest_a18.json: 29 files, 9 changed
+freeze_manifest_a19.json: 66 files, 0 changed
+freeze_manifest_a4.json: appended to docs/preregistration_extension.md (hashed text = first 16887 bytes)
+freeze_manifest_a4.json: allowed src/fedq/fl.py
+freeze_manifest_a4.json: allowed src/fedq/defenses.py
+freeze_manifest_a4.json: allowed src/fedq/data.py
+freeze_manifest_a4.json: allowed scripts/run_grid.py
+freeze_manifest_a4.json: allowed scripts/run_a4.py
+freeze_manifest_a4.json: allowed scripts/prepare_medbiot.py
+freeze_manifest_a4.json: rebuilt, bytes differ data/processed/medbiot.npz (docs/disclosures.md 2026-10-27)
+freeze_manifest_a4.json: NOT REBUILT data/processed/medbiot_iid.npz (absent from this environment, docs/disclosures.md 2026-10-27)
+freeze_manifest_a4.json: NOT REBUILT data/processed/medbiot_mix5.npz (absent from this environment, docs/disclosures.md 2026-10-27)
+freeze_manifest_a4.json: NOT REBUILT data/processed/medbiot_mix10.npz (absent from this environment, docs/disclosures.md 2026-10-27)
+freeze_manifest_a4.json: NOT REBUILT data/processed/medbiot_mix25.npz (absent from this environment, docs/disclosures.md 2026-10-27)
+freeze_manifest_a4.json: NOT REBUILT data/processed/medbiot_mix50.npz (absent from this environment, docs/disclosures.md 2026-10-27)
+freeze_manifest_a4.json: rebuilt, bytes differ data/processed/medbiot_acs20.npz (docs/disclosures.md 2026-10-27)
+freeze_manifest_a4.json: NOT REBUILT data/processed/nbaiot_acs20.npz (absent from this environment, docs/disclosures.md 2026-10-27)
+freeze_manifest_a4.json: NOT REBUILT data/processed/ciciot_acs20.npz (absent from this environment, docs/disclosures.md 2026-10-27)
+freeze_manifest_a4.json: NOT REBUILT data/processed/ciciot_cov1.npz (absent from this environment, docs/disclosures.md 2026-10-27)
+freeze_manifest_a4.json: NOT REBUILT data/processed/ciciot_cov3.npz (absent from this environment, docs/disclosures.md 2026-10-27)
+freeze_manifest_a4.json: NOT REBUILT data/processed/ciciot_cov4.npz (absent from this environment, docs/disclosures.md 2026-10-27)
+freeze_manifest_a4.json: 32 files, 19 changed
+freeze_manifest_a5.json: appended to docs/preregistration_extension.md (hashed text = first 18716 bytes)
+freeze_manifest_a5.json: NOT REBUILT data/processed/iot23_red.npz (absent from this environment, docs/disclosures.md 2026-10-27)
+freeze_manifest_a5.json: NOT REBUILT data/processed/iot23_red_acsin20.npz (absent from this environment, docs/disclosures.md 2026-10-27)
+freeze_manifest_a5.json: NOT REBUILT data/processed/iot23_red_acsood20.npz (absent from this environment, docs/disclosures.md 2026-10-27)
+freeze_manifest_a5.json: NOT REBUILT data/processed/medbiot_red.npz (absent from this environment, docs/disclosures.md 2026-10-27)
+freeze_manifest_a5.json: NOT REBUILT data/processed/medbiot_red_acsin20.npz (absent from this environment, docs/disclosures.md 2026-10-27)
+freeze_manifest_a5.json: NOT REBUILT data/processed/medbiot_red_acsood20.npz (absent from this environment, docs/disclosures.md 2026-10-27)
+freeze_manifest_a5.json: 11 files, 7 changed
+freeze_manifest_a6.json: appended to docs/preregistration_extension.md (hashed text = first 19565 bytes)
+freeze_manifest_a6.json: allowed src/fedq/fl.py
+freeze_manifest_a6.json: 3 files, 2 changed
+freeze_manifest_a7.json: appended to docs/disclosures.md (hashed text = first 2203 bytes)
+freeze_manifest_a7.json: 3 files, 1 changed
+freeze_manifest_a8.json: appended to docs/preregistration_extension.md (hashed text = first 22514 bytes)
+freeze_manifest_a8.json: allowed src/fedq/fl.py
+freeze_manifest_a8.json: 6 files, 2 changed
+freeze_manifest_a9.json: appended to docs/preregistration_extension.md (hashed text = first 24047 bytes)
+freeze_manifest_a9.json: allowed src/fedq/fl.py
+freeze_manifest_a9.json: 5 files, 2 changed

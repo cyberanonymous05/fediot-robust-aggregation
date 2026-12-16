@@ -1,0 +1,320 @@
+176.28.50.165 raw {'flood': 1305, 'web': 8010} kept {'flood': 1135, 'web': 2957}
+18.184.104.180 raw {'flood': 16, 'web': 2883} kept {'flood': 16, 'web': 2882}
+18.194.169.124 raw {'web': 3443} kept {'web': 611}
+192.168.1.1 raw {'normal': 453, 'scanning': 576, 'flood': 6748, 'web': 2846} kept {'normal': 445, 'scanning': 493, 'flood': 3000, 'web': 2344}
+192.168.1.133 raw {'scanning': 3642} kept {'scanning': 630}
+192.168.1.152 raw {'normal': 8585, 'scanning': 670, 'flood': 3987, 'web': 9459} kept {'normal': 1814, 'scanning': 644, 'flood': 2062, 'web': 3000}
+192.168.1.184 raw {'normal': 1641, 'flood': 9454, 'web': 1433} kept {'normal': 1632, 'flood': 3000, 'web': 304}
+192.168.1.190 raw {'normal': 22645, 'scanning': 359, 'flood': 10135, 'web': 14656} kept {'normal': 3000, 'scanning': 351, 'flood': 3000, 'web': 3000}
+192.168.1.193 raw {'normal': 1653, 'flood': 3510, 'web': 1733, 'malware': 16894} kept {'normal': 1637, 'flood': 1321, 'web': 431, 'malware': 293}
+192.168.1.194 raw {'normal': 1641, 'flood': 3613, 'web': 219} kept {'normal': 1632, 'flood': 1585, 'web': 219}
+192.168.1.195 raw {'normal': 1995, 'scanning': 816, 'flood': 897, 'web': 9816} kept {'normal': 1962, 'scanning': 793, 'flood': 894, 'web': 3000}
+192.168.1.250 raw {'scanning': 2304} kept {'scanning': 1116}
+192.168.1.33 raw {'malware': 12041} kept {'malware': 1407}
+192.168.1.37 raw {'malware': 11020} kept {'malware': 1310}
+192.168.1.49 raw {'scanning': 5595} kept {'scanning': 114}
+224.0.0.251 raw {'normal': 2706} kept {'normal': 1747}
+52.28.231.150 raw {'web': 3644} kept {'web': 609}
+52.59.177.21 raw {'flood': 21, 'web': 2329} kept {'flood': 21, 'web': 2328}
+misc raw {'normal': 8681, 'scanning': 3130, 'flood': 314, 'web': 571, 'malware': 45} kept {'normal': 3000, 'scanning': 395, 'flood': 313, 'web': 567, 'malware': 21}
+{
+  "n_clients": 52,
+  "train_rows": 37759,
+  "val_rows": 11767,
+  "test_rows": 11766,
+  "dropped_seen_in_train": {
+    "val": 586,
+    "test": 603
+  },
+  "sha256": "02cc88f0dc52ad9a1e4b19dca33040ef93fadb0072933147ec201bf941cf357c"
+}
+176.28.50.165 raw {'flood': 1305, 'web': 8010} kept {'flood': 1135, 'web': 2957}
+18.184.104.180 raw {'flood': 16, 'web': 2883} kept {'flood': 16, 'web': 2882}
+18.194.169.124 raw {'web': 3443} kept {'web': 611}
+192.168.1.1 raw {'normal': 453, 'scanning': 576, 'flood': 6748, 'web': 2846} kept {'normal': 445, 'scanning': 493, 'flood': 3000, 'web': 2344}
+192.168.1.133 raw {'scanning': 3642} kept {'scanning': 630}
+192.168.1.152 raw {'normal': 8585, 'scanning': 670, 'flood': 3987, 'web': 9459} kept {'normal': 1814, 'scanning': 644, 'flood': 2062, 'web': 3000}
+192.168.1.184 raw {'normal': 1641, 'flood': 9454, 'web': 1433} kept {'normal': 1632, 'flood': 3000, 'web': 304}
+192.168.1.190 raw {'normal': 22645, 'scanning': 359, 'flood': 10135, 'web': 14656} kept {'normal': 3000, 'scanning': 351, 'flood': 3000, 'web': 3000}
+192.168.1.193 raw {'normal': 1653, 'flood': 3510, 'web': 1733, 'malware': 16894} kept {'normal': 1637, 'flood': 1321, 'web': 431, 'malware': 293}
+192.168.1.194 raw {'normal': 1641, 'flood': 3613, 'web': 219} kept {'normal': 1632, 'flood': 1585, 'web': 219}
+192.168.1.195 raw {'normal': 1995, 'scanning': 816, 'flood': 897, 'web': 9816} kept {'normal': 1962, 'scanning': 793, 'flood': 894, 'web': 3000}
+192.168.1.250 raw {'scanning': 2304} kept {'scanning': 1116}
+192.168.1.33 raw {'malware': 12041} kept {'malware': 1407}
+192.168.1.37 raw {'malware': 11020} kept {'malware': 1310}
+192.168.1.49 raw {'scanning': 5595} kept {'scanning': 114}
+224.0.0.251 raw {'normal': 2706} kept {'normal': 1747}
+52.28.231.150 raw {'web': 3644} kept {'web': 609}
+52.59.177.21 raw {'flood': 21, 'web': 2329} kept {'flood': 21, 'web': 2328}
+misc raw {'normal': 8681, 'scanning': 3130, 'flood': 314, 'web': 571, 'malware': 45} kept {'normal': 3000, 'scanning': 395, 'flood': 313, 'web': 567, 'malware': 21}
+{
+  "n_clients": 50,
+  "train_rows": 37646,
+  "val_rows": 11361,
+  "test_rows": 11362,
+  "dropped_seen_in_train": {
+    "val": 560,
+    "test": 577
+  },
+  "sha256": "456b91c620c120d688923b229549fde1915466d6bb8eff115c9f89adab89e326"
+}
+toniot {'r1_train': 37807, 'r1_eval': 24039, 'r2_train': 37807, 'r2_eval': 24091, 'r2_eval_unused_in_r1': 0.19999999999999996, 'r2_eval_in_r1_train': 0.48467336683417084, 'r2_train_unused_in_r1': 0.19590293269492354, 'r2_test_rows': 11362, 'r2_test_fresh': 2369, 'r2_test_fresh_share': 0.20850202429149797, 'stored_rows_not_matched_to_own_raw': 0}
+bashlite_leg_fan raw 10500 kept 3000
+bashlite_leg_light raw 10343 kept 3000
+bashlite_leg_lock raw 10141 kept 3000
+bashlite_leg_switch raw 10491 kept 3000
+bashlite_mal_CC_fan raw 10118 kept 3000
+bashlite_mal_CC_light raw 10127 kept 3000
+bashlite_mal_CC_lock raw 10115 kept 3000
+bashlite_mal_CC_switch raw 10195 kept 3000
+bashlite_mal_spread_fan raw 14307 kept 3000
+bashlite_mal_spread_light raw 14002 kept 3000
+bashlite_mal_spread_lock raw 14184 kept 3000
+bashlite_mal_spread_switch raw 13863 kept 3000
+mirai_leg_fan raw 11471 kept 3000
+mirai_leg_light raw 11448 kept 3000
+mirai_leg_lock raw 11447 kept 3000
+mirai_leg_switch raw 11525 kept 3000
+mirai_mal_CC_fan raw 9749 kept 3000
+mirai_mal_CC_light raw 9665 kept 3000
+mirai_mal_CC_lock raw 9659 kept 3000
+mirai_mal_CC_switch raw 9694 kept 3000
+mirai_mal_spread_fan raw 10301 kept 3000
+mirai_mal_spread_light raw 10039 kept 3000
+mirai_mal_spread_lock raw 10006 kept 3000
+mirai_mal_spread_switch raw 9899 kept 3000
+torii_leg_fan raw 11636 kept 3000
+torii_leg_light raw 12591 kept 3000
+torii_leg_lock raw 10904 kept 3000
+torii_leg_raspberry1 raw 10531 kept 3000
+torii_leg_raspberry2 raw 4713 kept 3000
+torii_leg_switch raw 12190 kept 3000
+torii_mal_fan raw 9917 kept 3000
+torii_mal_light raw 350 kept 350
+torii_mal_lock raw 157 kept 157
+torii_mal_raspberry1 raw 10052 kept 3000
+torii_mal_raspberry2 raw 2638 kept 2638
+torii_mal_switch raw 9927 kept 3000
+{
+  "n_clients": 42,
+  "train_rows": 60242,
+  "val_rows": 19385,
+  "test_rows": 20430,
+  "class_rows_train": {
+    "benign": 24780,
+    "bashlite": 14160,
+    "mirai": 14160,
+    "torii": 7142
+  },
+  "dropped_seen_in_train": {
+    "val": 0,
+    "test": 0
+  },
+  "sha256": "f577dbfb975935b6396336f36e3ee3a7d85cd86070adf4228cc7743df1333780"
+}
+bashlite_leg_fan raw 10500 kept 3000
+bashlite_leg_light raw 10343 kept 3000
+bashlite_leg_lock raw 10141 kept 3000
+bashlite_leg_switch raw 10491 kept 3000
+bashlite_mal_CC_fan raw 10118 kept 3000
+bashlite_mal_CC_light raw 10127 kept 3000
+bashlite_mal_CC_lock raw 10115 kept 3000
+bashlite_mal_CC_switch raw 10195 kept 3000
+bashlite_mal_spread_fan raw 14307 kept 3000
+bashlite_mal_spread_light raw 14002 kept 3000
+bashlite_mal_spread_lock raw 14184 kept 3000
+bashlite_mal_spread_switch raw 13863 kept 3000
+mirai_leg_fan raw 11471 kept 3000
+mirai_leg_light raw 11448 kept 3000
+mirai_leg_lock raw 11447 kept 3000
+mirai_leg_switch raw 11525 kept 3000
+mirai_mal_CC_fan raw 9749 kept 3000
+mirai_mal_CC_light raw 9665 kept 3000
+mirai_mal_CC_lock raw 9659 kept 3000
+mirai_mal_CC_switch raw 9694 kept 3000
+mirai_mal_spread_fan raw 10301 kept 3000
+mirai_mal_spread_light raw 10039 kept 3000
+mirai_mal_spread_lock raw 10006 kept 3000
+mirai_mal_spread_switch raw 9899 kept 3000
+torii_leg_fan raw 11636 kept 3000
+torii_leg_light raw 12591 kept 3000
+torii_leg_lock raw 10904 kept 3000
+torii_leg_raspberry1 raw 10531 kept 3000
+torii_leg_raspberry2 raw 4713 kept 3000
+torii_leg_switch raw 12190 kept 3000
+torii_mal_fan raw 9917 kept 3000
+torii_mal_light raw 350 kept 350
+torii_mal_lock raw 157 kept 157
+torii_mal_raspberry1 raw 10052 kept 3000
+torii_mal_raspberry2 raw 2638 kept 2638
+torii_mal_switch raw 9927 kept 3000
+{
+  "n_clients": 42,
+  "train_rows": 60242,
+  "val_rows": 19385,
+  "test_rows": 20430,
+  "class_rows_train": {
+    "benign": 24780,
+    "bashlite": 14160,
+    "mirai": 14160,
+    "torii": 7142
+  },
+  "dropped_seen_in_train": {
+    "val": 0,
+    "test": 0
+  },
+  "sha256": "4f7c7d725977735285cb059b88ec0c5ae7fa86836186baff670497f3ccdb4605"
+}
+medbiot {'r1_train': 60242, 'r1_eval': 39815, 'r2_train': 60242, 'r2_eval': 39815, 'r2_eval_unused_in_r1': 0.691874921511993, 'r2_eval_in_r1_train': 0.0, 'r2_train_unused_in_r1': 0.5051556679084619, 'r2_test_rows': 20430, 'r2_test_fresh': 18076, 'r2_test_fresh_share': 0.8847772883015174, 'stored_rows_not_matched_to_own_raw': 0}
+Backdoor_Malware raw 3218 kept 3000
+Benign_Final raw 1098126 kept 20000
+BrowserHijacking raw 5859 kept 3000
+CommandInjection raw 5409 kept 3000
+DDoS-ACK_Fragmentation raw 285045 kept 3000
+DDoS-HTTP_Flood raw 28790 kept 3000
+DDoS-ICMP_Flood raw 268007 kept 3000
+DDoS-ICMP_Fragmentation raw 202017 kept 3000
+DDoS-PSHACK_FLOOD raw 267806 kept 3000
+DDoS-RSTFINFLOOD raw 266933 kept 3000
+DDoS-SYN_Flood raw 266019 kept 3000
+DDoS-SlowLoris raw 23425 kept 3000
+DDoS-SynonymousIP_Flood raw 268623 kept 3000
+DDoS-TCP_Flood raw 265767 kept 3000
+DDoS-UDP_Flood raw 266601 kept 3000
+DDoS-UDP_Fragmentation raw 286895 kept 3000
+DNS_Spoofing raw 178893 kept 3000
+DictionaryBruteForce raw 13064 kept 3000
+DoS-HTTP_Flood raw 71857 kept 3000
+DoS-SYN_Flood raw 262682 kept 3000
+DoS-TCP_Flood raw 260119 kept 3000
+DoS-UDP_Flood raw 308682 kept 3000
+MITM-ArpSpoofing raw 307542 kept 3000
+Mirai-greeth_flood raw 205437 kept 3000
+Mirai-greip_flood raw 211088 kept 3000
+Mirai-udpplain raw 218458 kept 3000
+Recon-HostDiscovery raw 134377 kept 3000
+Recon-OSScan raw 98255 kept 3000
+Recon-PingSweep raw 2262 kept 2262
+Recon-PortScan raw 82283 kept 3000
+SqlInjection raw 5244 kept 3000
+Uploading_Attack raw 1252 kept 1252
+VulnerabilityScan raw 373344 kept 3000
+XSS raw 3846 kept 3000
+{
+  "n_clients": 40,
+  "train_rows": 68888,
+  "val_rows": 22276,
+  "test_rows": 23295,
+  "dropped_seen_in_train": {
+    "val": 6,
+    "test": 9
+  },
+  "sha256": "d437b7be2a0e3dce37b6d2ae1ccd41aec1a20651157a0177a115b2a4cdb0c0de"
+}
+Backdoor_Malware raw 3218 kept 3000
+Benign_Final raw 1098126 kept 20000
+BrowserHijacking raw 5859 kept 3000
+CommandInjection raw 5409 kept 3000
+DDoS-ACK_Fragmentation raw 285045 kept 3000
+DDoS-HTTP_Flood raw 28790 kept 3000
+DDoS-ICMP_Flood raw 268007 kept 3000
+DDoS-ICMP_Fragmentation raw 202017 kept 3000
+DDoS-PSHACK_FLOOD raw 267806 kept 3000
+DDoS-RSTFINFLOOD raw 266933 kept 3000
+DDoS-SYN_Flood raw 266019 kept 3000
+DDoS-SlowLoris raw 23425 kept 3000
+DDoS-SynonymousIP_Flood raw 268623 kept 3000
+DDoS-TCP_Flood raw 265767 kept 3000
+DDoS-UDP_Flood raw 266601 kept 3000
+DDoS-UDP_Fragmentation raw 286895 kept 3000
+DNS_Spoofing raw 178893 kept 3000
+DictionaryBruteForce raw 13064 kept 3000
+DoS-HTTP_Flood raw 71857 kept 3000
+DoS-SYN_Flood raw 262682 kept 3000
+DoS-TCP_Flood raw 260119 kept 3000
+DoS-UDP_Flood raw 308682 kept 3000
+MITM-ArpSpoofing raw 307542 kept 3000
+Mirai-greeth_flood raw 205437 kept 3000
+Mirai-greip_flood raw 211088 kept 3000
+Mirai-udpplain raw 218458 kept 3000
+Recon-HostDiscovery raw 134377 kept 3000
+Recon-OSScan raw 98255 kept 3000
+Recon-PingSweep raw 2262 kept 2262
+Recon-PortScan raw 82283 kept 3000
+SqlInjection raw 5244 kept 3000
+Uploading_Attack raw 1252 kept 1252
+VulnerabilityScan raw 373344 kept 3000
+XSS raw 3846 kept 3000
+{
+  "n_clients": 40,
+  "train_rows": 68888,
+  "val_rows": 22280,
+  "test_rows": 23295,
+  "dropped_seen_in_train": {
+    "val": 2,
+    "test": 9
+  },
+  "sha256": "bfcc11a3e91138322a2eb4d879309c947166d55843b7e29ed07c73192470e5a5"
+}
+ciciot {'r1_train': 68888, 'r1_eval': 45571, 'r2_train': 68888, 'r2_eval': 45575, 'r2_eval_unused_in_r1': 0.8588449554570589, 'r2_eval_in_r1_train': 0.00024136569096414623, 'r2_train_unused_in_r1': 0.8104449866387824, 'r2_test_rows': 23295, 'r2_test_fresh': 20263, 'r2_test_fresh_share': 0.8698433140158832, 'stored_rows_not_matched_to_own_raw': 0}
+CTU-Honeypot-Capture-4-1 raw {'benign': 452} kept {'benign': 357}
+CTU-Honeypot-Capture-5-1 raw {'benign': 1374} kept {'benign': 1115}
+CTU-IoT-Malware-Capture-1-1 raw {'benign': 469275, 'scan': 539465, 'c2': 8} kept {'benign': 3000, 'scan': 3000, 'c2': 1}
+CTU-IoT-Malware-Capture-20-1 raw {'benign': 3193, 'c2': 16} kept {'benign': 1222, 'c2': 9}
+CTU-IoT-Malware-Capture-21-1 raw {'benign': 3272, 'c2': 14} kept {'benign': 946, 'c2': 9}
+CTU-IoT-Malware-Capture-3-1 raw {'benign': 4536, 'scan': 145597, 'c2': 8, 'attack': 5962} kept {'benign': 3000, 'scan': 3000, 'c2': 8, 'attack': 3000}
+CTU-IoT-Malware-Capture-34-1 raw {'benign': 1923, 'scan': 122, 'ddos': 14394, 'c2': 6706} kept {'benign': 43, 'scan': 11, 'ddos': 14, 'c2': 107}
+CTU-IoT-Malware-Capture-35-1 raw {'benign': 8262389, 'ddos': 2185302, 'c2': 93, 'attack': 3} kept {'benign': 3000, 'ddos': 3000, 'c2': 35, 'attack': 3}
+CTU-IoT-Malware-Capture-42-1 raw {'benign': 4420, 'c2': 6} kept {'benign': 2095, 'c2': 6}
+CTU-IoT-Malware-Capture-44-1 raw {'benign': 211, 'ddos': 1, 'c2': 25} kept {'benign': 124, 'ddos': 1, 'c2': 17}
+CTU-IoT-Malware-Capture-48-1 raw {'benign': 3734, 'scan': 3386119, 'c2': 1733, 'attack': 2752} kept {'benign': 536, 'scan': 3000, 'c2': 1081, 'attack': 2720}
+CTU-IoT-Malware-Capture-49-1 raw {'benign': 3665, 'scan': 5404959, 'c2': 1937} kept {'benign': 1969, 'scan': 3000, 'c2': 1461}
+CTU-IoT-Malware-Capture-60-1 raw {'benign': 2476, 'ddos': 3578457, 'c2': 95} kept {'benign': 194, 'ddos': 28, 'c2': 81}
+CTU-IoT-Malware-Capture-8-1 raw {'benign': 2181, 'c2': 8222} kept {'benign': 317, 'c2': 1741}
+CTU-IoT-Malware-Capture-9-1 raw {'benign': 22548, 'scan': 6355745} kept {'benign': 3000, 'scan': 241}
+{
+  "n_clients": 46,
+  "train_rows": 26946,
+  "val_rows": 8295,
+  "test_rows": 8852,
+  "dropped_seen_in_train": {
+    "val": 153,
+    "test": 246
+  },
+  "skipped": {
+    "CTU-Honeypot-Capture-7-1": "file 196 bytes (download returned an error page or is empty)",
+    "CTU-IoT-Malware-Capture-43-1": "file 196 bytes (download returned an error page or is empty)"
+  },
+  "sha256": "70730cbe334a9f85f6e56c3ef489dd2ff5b59953f54a2f1478ef1b47e797fb60"
+}
+CTU-Honeypot-Capture-4-1 raw {'benign': 452} kept {'benign': 357}
+CTU-Honeypot-Capture-5-1 raw {'benign': 1374} kept {'benign': 1115}
+CTU-IoT-Malware-Capture-1-1 raw {'benign': 469275, 'scan': 539465, 'c2': 8} kept {'benign': 3000, 'scan': 3000, 'c2': 1}
+CTU-IoT-Malware-Capture-20-1 raw {'benign': 3193, 'c2': 16} kept {'benign': 1222, 'c2': 9}
+CTU-IoT-Malware-Capture-21-1 raw {'benign': 3272, 'c2': 14} kept {'benign': 946, 'c2': 9}
+CTU-IoT-Malware-Capture-3-1 raw {'benign': 4536, 'scan': 145597, 'c2': 8, 'attack': 5962} kept {'benign': 3000, 'scan': 3000, 'c2': 8, 'attack': 3000}
+CTU-IoT-Malware-Capture-34-1 raw {'benign': 1923, 'scan': 122, 'ddos': 14394, 'c2': 6706} kept {'benign': 43, 'scan': 11, 'ddos': 14, 'c2': 107}
+CTU-IoT-Malware-Capture-35-1 raw {'benign': 8262389, 'ddos': 2185302, 'c2': 93, 'attack': 3} kept {'benign': 3000, 'ddos': 3000, 'c2': 35, 'attack': 3}
+CTU-IoT-Malware-Capture-42-1 raw {'benign': 4420, 'c2': 6} kept {'benign': 2095, 'c2': 6}
+CTU-IoT-Malware-Capture-44-1 raw {'benign': 211, 'ddos': 1, 'c2': 25} kept {'benign': 124, 'ddos': 1, 'c2': 17}
+CTU-IoT-Malware-Capture-48-1 raw {'benign': 3734, 'scan': 3386119, 'c2': 1733, 'attack': 2752} kept {'benign': 536, 'scan': 3000, 'c2': 1081, 'attack': 2720}
+CTU-IoT-Malware-Capture-49-1 raw {'benign': 3665, 'scan': 5404959, 'c2': 1937} kept {'benign': 1969, 'scan': 3000, 'c2': 1461}
+CTU-IoT-Malware-Capture-60-1 raw {'benign': 2476, 'ddos': 3578457, 'c2': 95} kept {'benign': 194, 'ddos': 28, 'c2': 81}
+CTU-IoT-Malware-Capture-8-1 raw {'benign': 2181, 'c2': 8222} kept {'benign': 317, 'c2': 1741}
+CTU-IoT-Malware-Capture-9-1 raw {'benign': 22548, 'scan': 6355745} kept {'benign': 3000, 'scan': 241}
+{
+  "n_clients": 44,
+  "train_rows": 26865,
+  "val_rows": 8234,
+  "test_rows": 8781,
+  "dropped_seen_in_train": {
+    "val": 152,
+    "test": 246
+  },
+  "skipped": {
+    "CTU-Honeypot-Capture-7-1": "file 196 bytes (download returned an error page or is empty)",
+    "CTU-IoT-Malware-Capture-43-1": "file 196 bytes (download returned an error page or is empty)"
+  },
+  "sha256": "4bf52c656e9e453710fcebe92d87811f372464b1c0da1d6e723835c85ee20091"
+}
+iot23 {'r1_train': 27209, 'r1_eval': 17539, 'r2_train': 27209, 'r2_eval': 17540, 'r2_eval_unused_in_r1': 0.07826634604374216, 'r2_eval_in_r1_train': 0.0006870491240123669, 'r2_train_unused_in_r1': 0.05574469677129712, 'r2_test_rows': 8781, 'r2_test_fresh': 927, 'r2_test_fresh_share': 0.10556884181756064, 'stored_rows_not_matched_to_own_raw': 0}

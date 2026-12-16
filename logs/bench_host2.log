@@ -1,0 +1,3 @@
+6597 {'fedavg': 0.036, 'median': 1.216, 'trimmed_mean': 0.696, 'multikrum': 0.151, 'bulyan': 1.556, 'cclip': 1.532, 'rfa': 2.121, 'fltrust': 0.168, 'flame': 0.473, 'bk_cclip': 0.785, 'bk_rfa': 1.116}
+9603 {'fedavg': 0.075, 'median': 1.779, 'trimmed_mean': 1.043, 'multikrum': 0.199, 'bulyan': 2.323, 'cclip': 2.388, 'rfa': 4.171, 'fltrust': 0.21, 'flame': 0.577, 'bk_cclip': 1.127, 'bk_rfa': 1.907}
+100000 {'fedavg': 0.596, 'median': 18.795, 'trimmed_mean': 10.661, 'multikrum': 2.072, 'bulyan': 24.792, 'cclip': 25.986, 'rfa': 52.325, 'fltrust': 4.095, 'flame': 6.84, 'bk_cclip': 16.39, 'bk_rfa': 32.72}

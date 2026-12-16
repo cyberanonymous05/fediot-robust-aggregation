@@ -1,0 +1,6 @@
+S1 FAIL {"n_cells": 2}
+S2 FAIL {"n_cells": 3}
+S3 FAIL {"detail": {"iot23": {"fedavg": 0.9334771689584855, "cvap:lam=0,tail=0.5,z=0,ew=1": 0.8931617081775596, "server_only": 0.8806043974477564}, "medbiot": {"fedavg": 0.9009377082473318, "cvap:lam=0,tail=0.5,z=0,ew=1": 0.8854178717463927, "server_only": 0.8336833357182414}, "toniot": {"fedavg": 0.9309783243137542, "cvap:lam=0,tail=0.5,z=0,ew=1": 0.9129209420924271, "server_only": 0.9076194214596743}, "ciciot": {"fedavg": 0.8048671490226035, "cvap:lam=0,tail=0.5,z=0,ew=1": 0.7526271807646934, "server_only": 0.6403664004302959}}, "n_ok": 2}
+S4 FAIL {"n_cells": 2}
+Holm rejects: ['S1 medbiot@0.5 CVA-P<server only', 'S1 medbiot@0.6 CVA-P<server only', 'S2 ciciot@0.5 FedGreed<server only', 'S2 ciciot@0.6 FedGreed<server only']
+check: {'iot23': {490: 0.0}, 'medbiot': {490: 0.0}, 'toniot': {490: 0.0}, 'ciciot': {490: 0.0}} {'iot23': 10, 'medbiot': 10, 'toniot': 10, 'ciciot': 10}

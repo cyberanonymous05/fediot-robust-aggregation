@@ -1,0 +1,21 @@
+final_main 7c2b5a496138.json multikrum dba 113 fields compared, exact
+final_main f4c15d83dc57.json nat2 backdoor_mr 113 fields compared, exact
+final_evade b9a9762da5fa.json rfa evade_adaptive 113 fields compared, exact
+final_evade 10e26fa301f6.json multikrum evade_adaptive 113 fields compared, exact
+final_ctrl 6f7e35f59b1d.json rfa noise_cover 113 fields compared, exact
+final_ctrl d8e970b12a04.json fltrust noise_cover 113 fields compared, exact
+final_root a2ced429b110.json fltrust none 113 fields compared, exact
+final_root 8910d55f32a5.json fltrust none 113 fields compared, exact
+final_iid fcb2b38766d5.json bulyan none 113 fields compared, exact
+final_iid d547dbcc3f70.json nat2 none 113 fields compared, exact
+ext_share 61fe4648cb8a.json fedavg ipm 113 fields compared, exact
+ext_share 9c2f7cba671f.json trimmed_mean backdoor_mr 113 fields compared, exact
+ext_arch 908a0e152267.json multikrum evade_adaptive 111 fields compared, exact
+ext_arch f062092545ad.json rfa evade_adaptive 113 fields compared, exact
+ext_dose 410f6dd27839.json fltrust none 113 fields compared, exact
+ext_dose 91664b21e15e.json rfa none 113 fields compared, exact
+ext_ciciot_main 2f535fa41263.json flame dba 113 fields compared, exact
+ext_ciciot_main 5ecb0a246609.json bk_rfa none 113 fields compared, exact
+a4_medbiot 340b788a6e5f.json nat2 dba 119 fields compared, exact
+a4_medbiot 233ce26d185d.json bk_rfa evade_adaptive 119 fields compared, exact
+all exact (20 runs)

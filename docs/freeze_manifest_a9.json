@@ -1,0 +1,11 @@
+{
+ "written": "2026-10-26 15:50:26 IST",
+ "note": "Addendum-9 freeze (confirmation of FLTrust with the attack-class pool), before any a9_confirm run; eval_a9.py exercised only on seen seeds 410-419",
+ "files": {
+  "docs/preregistration_extension.md": "2cadd893121d1faf23fa5fc93a037555bc226002bd06f4d7622dcd84e34cd2a6",
+  "scripts/eval_a9.py": "dde327e08b588c292adafa0ae652b4f540f3f0a69697a9ba6f5101edad79a607",
+  "scripts/run_a9.py": "1c310caef4d21ae954fb6ca52e307908033505a3d46bcc24e74c16d0ba90ca4b",
+  "src/fedq/fl.py": "e2c86c3931fcb2f1b592763ccd9723e247806e086ebe898ca6c07e556917c260",
+  "src/fedq/defenses.py": "9f03448900544786a1b12f044cbe8b46493ef3e1f6a04e470b58ad6b366f7651"
+ }
+}

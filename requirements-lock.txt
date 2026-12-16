@@ -1,0 +1,11 @@
+# Exact versions of the environment that produced the Addendum-10 results (Linux x86-64, CPython 3.11.13).
+# Bitwise reproduction is only claimed inside this environment (see docs/disclosures.md, 2026-10-27).
+numpy==2.2.6
+scipy==1.17.1
+pandas==3.1.0
+scikit-learn==1.9.1
+torch==2.7.1
+PyYAML==6.0.2
+pytest==9.1.1
+threadpoolctl==3.7.0
+joblib==1.6.0

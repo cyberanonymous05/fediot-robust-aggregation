@@ -1,0 +1,17 @@
+2026-12-05 13:23:50 start r1_t8
+2026-12-05 15:26:05 paused r1_t8 (SIGSTOP) for r1_dev3; wall_s of runs in progress at this time includes the pause
+2026-12-05 18:30:04 resumed r1_t8 (SIGCONT)
+2026-12-05 18:37:35 paused r1_t8 (SIGSTOP) for r1_dev4; wall_s of runs in progress at this time includes the pause
+2026-12-05 20:20:13 resumed r1_t8 (SIGCONT)
+2026-12-06 05:08:06 done r1_t8; errors now: 0
+2026-12-06 05:08:07 start r1_t9
+2026-12-06 17:08:23 done r1_t9; errors now: 0
+2026-12-06 17:08:23 start r1_t10
+2026-12-08 11:01:39 done r1_t10; errors now: 0
+2026-12-08 11:01:40 start r1_t11
+2026-12-08 14:16:42 done r1_t11; errors now: 0
+2026-12-08 14:16:42 start r1_s3
+2026-12-08 15:04:51 done r1_s3; errors now: 0
+2026-12-08 15:04:51 start r1_s2
+2026-12-09 00:47:52 done r1_s2; errors now: 0
+MAC_TESTS_DONE

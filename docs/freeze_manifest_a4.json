@@ -1,0 +1,43 @@
+{
+ "written": "2026-10-24 10:02:53 IST",
+ "note": "Addendum-4 freeze: hashes taken before any Addendum-4 test-split grid",
+ "files": {
+  "docs/preregistration_extension.md": "8ff5bc6c3353cbc6b48e02003b814d40bc0b7829247a2affaeeb256e5fc505a6",
+  "src/fedq/fl.py": "53f5aa818521c1114be61a383e20eb18983cbe28c5a1c7b8f065c56d499dc899",
+  "src/fedq/defenses.py": "cf7bb7e7eb217d4bef4f8f9f356600c64e6d3e39daa18b55886c4fa6b9d28810",
+  "src/fedq/attacks.py": "6c15959764dc0539356f50588ca234157f4ca4593910306cccca8a523ad6fbe6",
+  "src/fedq/data.py": "ace5bf690472706c762fe31cab914149b654861fbcea753647749788d0d956ef",
+  "src/fedq/quant.py": "286665e5c17e90dffd9efabccf2021dceaf1ec7e8cbcbb0b6d61a943938861fe",
+  "src/fedq/trust.py": "0fbff306da6a2ce6efba48d00989f42fa676d04fa9e31ce554a2196cc980fc90",
+  "scripts/run_grid.py": "1afa1f83b9623daabbf82a711e2e6d1f49cc5032357df65a210e01b67a3d63bc",
+  "scripts/run_a4.py": "b66ca53c5efc14e9fa18a9f308be56df5911da0f9440f315a87ddf5399b43b8c",
+  "scripts/make_acs.py": "a7162786e816fe5f57b841f2dba184e797721a02937ff111d85945534547facf",
+  "scripts/make_coverage.py": "877df785e16b5e8bed514109b5938aae7af417c9d4d44c4817eda11bb98de9ec",
+  "scripts/make_mix.py": "163ade61d176dd24850061a6186316f9776e8c73bc7f2a7c2e3475fc95f18475",
+  "scripts/make_iid.py": "bb550b155470d58256942f1a0fcca8bea20d8af37191d2bdaecd9c9c1beb6a7e",
+  "scripts/prepare_medbiot.py": "3ff575dbf2286417ac6831ca6b791d7bc722e35d661637e1cda29dbc3ec279e8",
+  "scripts/download_medbiot.py": "135c4abf9b7f07f5ffded2b2380dba7261ee95e9a2ee11b8893089fb078e0d82",
+  "scripts/heterogeneity.py": "d9f2d23ffc9d78c5c444cb3047b5ff994434c0524f5196660d909a074f0c9b40",
+  "tests/test_ext.py": "77347d09935e8bde8606fa2431f77bb1229c10d7b68c2de29b32cab669fdc92a",
+  "data/processed/medbiot.npz": "f577dbfb975935b6396336f36e3ee3a7d85cd86070adf4228cc7743df1333780",
+  "data/processed/medbiot_iid.npz": "859078a8456630370eaf9149cec94ff9d242e9833f7b182721c706e28295fb86",
+  "data/processed/medbiot_mix5.npz": "d8bfa776324d52e1242d3a5f4bbe7f5d6a01da9fb118df00667a75e952cd796d",
+  "data/processed/medbiot_mix10.npz": "9669d0a5adf65a87bffcc0e300880f8caa3fc69e3a5bc3d3251a4b4af8df61aa",
+  "data/processed/medbiot_mix25.npz": "9456b3bf98f479ee44b6ad71a1f5bab4edea602a1d5dacb55bddd36d895f6800",
+  "data/processed/medbiot_mix50.npz": "dad037bbbd307ef1fe74eee687b80c369a40128ab5aa788fdd05a3733d96e103",
+  "data/processed/iot23_acs20.npz": "adef9e72301b43154c57aa9b6bc60a49257cd4d794a36b4aa1a3a224a988eb18",
+  "data/processed/medbiot_acs20.npz": "29f1c409ba44de1511d839a6c23f9c8aa43f028501ed14eddceb23a0c22386a8",
+  "data/processed/nbaiot_acs20.npz": "ae118e8d98de5c2b84349d53f63292c49d34b0d13dc4703911b4bb383e041302",
+  "data/processed/ciciot_acs20.npz": "9d0f9230e81a281aec5c73504d3e42b8d61db8a290d613e7d517adbaa477f750",
+  "data/processed/ciciot_cov1.npz": "a387f00904eb5dca1baae4dbf0767c5a7196f2d977ce807b5fd18d6eba2d711d",
+  "data/processed/ciciot_cov3.npz": "75dba6dbb935e92ecaf8649797707a47fd00e48a2ea41661ca5576da19043d72",
+  "data/processed/ciciot_cov4.npz": "ef2153f4c1bd73bda25df9ce64b655192a842767aa414653785514ee7eb6ac7c",
+  "results/heterogeneity/coverage.json": "4eb5739f1d8b0ad112f079a6a295c83271d541524fc3526aa78e2ba578beda6e",
+  "scripts/eval_a4.py": "af3da913655dd5c09eb8f4cb6c46c9040de561b9b88b3cf4d4d14b7fda14f90d"
+ },
+ "eval_script_added": "eval_a4.py hashed after launch of the chain and before any Addendum-4 result was opened",
+ "amendments": [
+  "2026-10-24 ~10:45 IST, before any Addendum-4 result was opened: eval_a4.py S8 restricted to the nine main-grid attacks (the pre-registered 'MedBIoT main grid'); the evasion runs of a4_medbiot would otherwise have been pooled across attacker shares and caps.",
+  "2026-10-24 ~11:00 IST: src/fedq/fl.py gained the additive root_source='attack_only' branch (Addendum 6) after the A4 hash and before any A4 result was opened; no A4 grid sets root_source, and 4 finished a4_medbiot runs re-executed with the new code gave bitwise identical metrics."
+ ]
+}

@@ -1,0 +1,9 @@
+final_evade f676cc1c2ead.json fltrust evade_adaptive 113 fields compared, exact
+final_evade 6b28a79c449d.json bk_rfa evade_adaptive 113 fields compared, exact
+final_evade db0466abc21f.json flame evade_adaptive 113 fields compared, exact
+final_evade 75cd9a1e7cea.json fltrust evade_adaptive 113 fields compared, exact
+final_main 1026df00c457.json flame min_max 113 fields compared, exact
+final_main 65247dcb8d84.json multikrum dba 113 fields compared, exact
+final_main c59e1b9a0788.json rfa noise_cover 113 fields compared, exact
+final_main bbe5ad5b67fa.json bk_rfa min_max 113 fields compared, exact
+all exact (8 runs)

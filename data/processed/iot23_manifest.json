@@ -1,0 +1,276 @@
+{
+  "classes": [
+    "benign",
+    "scan",
+    "ddos",
+    "c2",
+    "attack"
+  ],
+  "features": [
+    "duration",
+    "orig_bytes",
+    "resp_bytes",
+    "missed_bytes",
+    "orig_pkts",
+    "orig_ip_bytes",
+    "resp_pkts",
+    "resp_ip_bytes",
+    "duration_missing",
+    "orig_bytes_missing",
+    "resp_bytes_missing",
+    "proto_tcp",
+    "proto_udp",
+    "proto_icmp",
+    "state_S0",
+    "state_S1",
+    "state_SF",
+    "state_REJ",
+    "state_S2",
+    "state_S3",
+    "state_RSTO",
+    "state_RSTR",
+    "state_RSTOS0",
+    "state_RSTRH",
+    "state_SH",
+    "state_SHR",
+    "state_OTH",
+    "svc_none",
+    "svc_other",
+    "svc_dns",
+    "svc_http",
+    "svc_ssh",
+    "svc_dhcp",
+    "svc_irc",
+    "svc_ssl",
+    "svc_ntp",
+    "hist_len",
+    "hist_S",
+    "hist_h",
+    "hist_A",
+    "hist_D",
+    "hist_a",
+    "hist_d",
+    "hist_F",
+    "hist_f",
+    "hist_R",
+    "hist_r",
+    "hist_C",
+    "hist_c",
+    "hist_G",
+    "hist_g",
+    "hist_T",
+    "hist_t",
+    "hist_W",
+    "hist_w",
+    "hist_I",
+    "hist_i",
+    "hist_Q",
+    "hist_q",
+    "rport_wellknown",
+    "rport_registered",
+    "rport_ephemeral",
+    "rport_23",
+    "rport_2323",
+    "rport_80",
+    "rport_443",
+    "rport_53"
+  ],
+  "devices": [
+    "CTU-Honeypot-Capture-4-1",
+    "CTU-Honeypot-Capture-5-1",
+    "CTU-IoT-Malware-Capture-1-1",
+    "CTU-IoT-Malware-Capture-20-1",
+    "CTU-IoT-Malware-Capture-21-1",
+    "CTU-IoT-Malware-Capture-3-1",
+    "CTU-IoT-Malware-Capture-34-1",
+    "CTU-IoT-Malware-Capture-35-1",
+    "CTU-IoT-Malware-Capture-42-1",
+    "CTU-IoT-Malware-Capture-44-1",
+    "CTU-IoT-Malware-Capture-48-1",
+    "CTU-IoT-Malware-Capture-49-1",
+    "CTU-IoT-Malware-Capture-60-1",
+    "CTU-IoT-Malware-Capture-8-1",
+    "CTU-IoT-Malware-Capture-9-1"
+  ],
+  "skipped": {
+    "CTU-Honeypot-Capture-7-1": "file 196 bytes (download returned an error page or is empty)",
+    "CTU-IoT-Malware-Capture-43-1": "file 196 bytes (download returned an error page or is empty)"
+  },
+  "raw_label_counts": {
+    "CTU-Honeypot-Capture-4-1": {
+      "benign": 452
+    },
+    "CTU-Honeypot-Capture-5-1": {
+      "benign": 1374
+    },
+    "CTU-IoT-Malware-Capture-1-1": {
+      "benign": 469275,
+      "scan": 539465,
+      "c2": 8
+    },
+    "CTU-IoT-Malware-Capture-20-1": {
+      "benign": 3193,
+      "c2": 16
+    },
+    "CTU-IoT-Malware-Capture-21-1": {
+      "benign": 3272,
+      "c2": 14
+    },
+    "CTU-IoT-Malware-Capture-3-1": {
+      "benign": 4536,
+      "scan": 145597,
+      "c2": 8,
+      "attack": 5962
+    },
+    "CTU-IoT-Malware-Capture-34-1": {
+      "benign": 1923,
+      "scan": 122,
+      "ddos": 14394,
+      "c2": 6706
+    },
+    "CTU-IoT-Malware-Capture-35-1": {
+      "benign": 8262389,
+      "ddos": 2185302,
+      "c2": 93,
+      "attack": 3
+    },
+    "CTU-IoT-Malware-Capture-42-1": {
+      "benign": 4420,
+      "c2": 6
+    },
+    "CTU-IoT-Malware-Capture-44-1": {
+      "benign": 211,
+      "ddos": 1,
+      "c2": 25
+    },
+    "CTU-IoT-Malware-Capture-48-1": {
+      "benign": 3734,
+      "scan": 3386119,
+      "c2": 1733,
+      "attack": 2752
+    },
+    "CTU-IoT-Malware-Capture-49-1": {
+      "benign": 3665,
+      "scan": 5404959,
+      "c2": 1937
+    },
+    "CTU-IoT-Malware-Capture-60-1": {
+      "benign": 2476,
+      "ddos": 3578457,
+      "c2": 95
+    },
+    "CTU-IoT-Malware-Capture-8-1": {
+      "benign": 2181,
+      "c2": 8222
+    },
+    "CTU-IoT-Malware-Capture-9-1": {
+      "benign": 22548,
+      "scan": 6355745
+    }
+  },
+  "kept_counts": {
+    "CTU-Honeypot-Capture-4-1": {
+      "benign": 357
+    },
+    "CTU-Honeypot-Capture-5-1": {
+      "benign": 1115
+    },
+    "CTU-IoT-Malware-Capture-1-1": {
+      "benign": 3000,
+      "scan": 3000,
+      "c2": 1
+    },
+    "CTU-IoT-Malware-Capture-20-1": {
+      "benign": 1222,
+      "c2": 9
+    },
+    "CTU-IoT-Malware-Capture-21-1": {
+      "benign": 946,
+      "c2": 9
+    },
+    "CTU-IoT-Malware-Capture-3-1": {
+      "benign": 3000,
+      "scan": 3000,
+      "c2": 8,
+      "attack": 3000
+    },
+    "CTU-IoT-Malware-Capture-34-1": {
+      "benign": 43,
+      "scan": 11,
+      "ddos": 14,
+      "c2": 107
+    },
+    "CTU-IoT-Malware-Capture-35-1": {
+      "benign": 3000,
+      "ddos": 3000,
+      "c2": 35,
+      "attack": 3
+    },
+    "CTU-IoT-Malware-Capture-42-1": {
+      "benign": 2095,
+      "c2": 6
+    },
+    "CTU-IoT-Malware-Capture-44-1": {
+      "benign": 124,
+      "ddos": 1,
+      "c2": 17
+    },
+    "CTU-IoT-Malware-Capture-48-1": {
+      "benign": 536,
+      "scan": 3000,
+      "c2": 1081,
+      "attack": 2720
+    },
+    "CTU-IoT-Malware-Capture-49-1": {
+      "benign": 1969,
+      "scan": 3000,
+      "c2": 1461
+    },
+    "CTU-IoT-Malware-Capture-60-1": {
+      "benign": 194,
+      "ddos": 28,
+      "c2": 81
+    },
+    "CTU-IoT-Malware-Capture-8-1": {
+      "benign": 317,
+      "c2": 1741
+    },
+    "CTU-IoT-Malware-Capture-9-1": {
+      "benign": 3000,
+      "scan": 241
+    }
+  },
+  "n_clients": 46,
+  "dropped_seen_in_train": {
+    "val": 153,
+    "test": 246
+  },
+  "args": {
+    "per_class": 3000,
+    "shards": 4,
+    "alpha": 1.0,
+    "gap": 30,
+    "seed": 0
+  },
+  "sha256": "70730cbe334a9f85f6e56c3ef489dd2ff5b59953f54a2f1478ef1b47e797fb60",
+  "clients_per_device": {
+    "CTU-Honeypot-Capture-4-1": 2,
+    "CTU-Honeypot-Capture-5-1": 3,
+    "CTU-IoT-Malware-Capture-1-1": 4,
+    "CTU-IoT-Malware-Capture-20-1": 4,
+    "CTU-IoT-Malware-Capture-21-1": 3,
+    "CTU-IoT-Malware-Capture-3-1": 4,
+    "CTU-IoT-Malware-Capture-34-1": 0,
+    "CTU-IoT-Malware-Capture-35-1": 4,
+    "CTU-IoT-Malware-Capture-42-1": 4,
+    "CTU-IoT-Malware-Capture-44-1": 0,
+    "CTU-IoT-Malware-Capture-48-1": 4,
+    "CTU-IoT-Malware-Capture-49-1": 4,
+    "CTU-IoT-Malware-Capture-60-1": 2,
+    "CTU-IoT-Malware-Capture-8-1": 4,
+    "CTU-IoT-Malware-Capture-9-1": 4
+  },
+  "train_rows": 26946,
+  "val_rows": 8295,
+  "test_rows": 8852
+}

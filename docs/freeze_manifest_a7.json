@@ -1,0 +1,9 @@
+{
+ "written": "2026-10-24 13:36:45 IST",
+ "note": "Addendum-7 analysis plan (descriptive), before any a4_acs, a4_coverage or a5_ood result was opened; first hashed 13:36:36, re-hashed after correcting hand-typed times in the two documents",
+ "files": {
+  "docs/analysis_plan_a7.md": "08f4d76ad7cb8201c168b174c7dd4e02cc529cabbcf47c800059cd2f1e3c4d5c",
+  "scripts/coverage_analysis.py": "b54b8f8bb9711d2002e2cee3d855004c6ce44224f7a1c3cd65e984b9035f9028",
+  "docs/disclosures.md": "2ff7b20ded6d1fed6bc58eff493ae82d78167ede8f8f47f53aff40d6c75ab590"
+ }
+}

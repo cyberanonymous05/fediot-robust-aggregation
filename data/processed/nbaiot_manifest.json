@@ -1,0 +1,163 @@
+{
+  "classes": [
+    "benign",
+    "gafgyt_combo",
+    "gafgyt_junk",
+    "gafgyt_scan",
+    "gafgyt_tcp",
+    "gafgyt_udp",
+    "mirai_ack",
+    "mirai_scan",
+    "mirai_syn",
+    "mirai_udp",
+    "mirai_udpplain"
+  ],
+  "devices": [
+    "Danmini_Doorbell",
+    "Ecobee_Thermostat",
+    "Ennio_Doorbell",
+    "Philips_B120N10_Baby_Monitor",
+    "Provision_PT_737E_Security_Camera",
+    "Provision_PT_838_Security_Camera",
+    "Samsung_SNH_1011_N_Webcam",
+    "SimpleHome_XCS7_1002_WHT_Security_Camera",
+    "SimpleHome_XCS7_1003_WHT_Security_Camera"
+  ],
+  "skipped": {},
+  "counts": {
+    "Danmini_Doorbell": {
+      "benign": 4000,
+      "gafgyt_combo": 3000,
+      "gafgyt_junk": 3000,
+      "gafgyt_scan": 3000,
+      "gafgyt_tcp": 94,
+      "gafgyt_udp": 110,
+      "mirai_ack": 3000,
+      "mirai_scan": 3000,
+      "mirai_syn": 3000,
+      "mirai_udp": 3000,
+      "mirai_udpplain": 3000
+    },
+    "Ecobee_Thermostat": {
+      "benign": 4000,
+      "gafgyt_combo": 3000,
+      "gafgyt_junk": 3000,
+      "gafgyt_scan": 3000,
+      "gafgyt_tcp": 96,
+      "gafgyt_udp": 110,
+      "mirai_ack": 3000,
+      "mirai_scan": 3000,
+      "mirai_syn": 3000,
+      "mirai_udp": 3000,
+      "mirai_udpplain": 3000
+    },
+    "Ennio_Doorbell": {
+      "benign": 4000,
+      "gafgyt_combo": 3000,
+      "gafgyt_junk": 3000,
+      "gafgyt_scan": 3000,
+      "gafgyt_tcp": 100,
+      "gafgyt_udp": 110
+    },
+    "Philips_B120N10_Baby_Monitor": {
+      "benign": 4000,
+      "gafgyt_combo": 3000,
+      "gafgyt_junk": 3000,
+      "gafgyt_scan": 3000,
+      "gafgyt_tcp": 95,
+      "gafgyt_udp": 110,
+      "mirai_ack": 3000,
+      "mirai_scan": 3000,
+      "mirai_syn": 3000,
+      "mirai_udp": 3000,
+      "mirai_udpplain": 3000
+    },
+    "Provision_PT_737E_Security_Camera": {
+      "benign": 4000,
+      "gafgyt_combo": 3000,
+      "gafgyt_junk": 3000,
+      "gafgyt_scan": 3000,
+      "gafgyt_tcp": 102,
+      "gafgyt_udp": 110,
+      "mirai_ack": 3000,
+      "mirai_scan": 3000,
+      "mirai_syn": 3000,
+      "mirai_udp": 3000,
+      "mirai_udpplain": 3000
+    },
+    "Provision_PT_838_Security_Camera": {
+      "benign": 4000,
+      "gafgyt_combo": 3000,
+      "gafgyt_junk": 3000,
+      "gafgyt_scan": 3000,
+      "gafgyt_tcp": 92,
+      "gafgyt_udp": 109,
+      "mirai_ack": 3000,
+      "mirai_scan": 3000,
+      "mirai_syn": 3000,
+      "mirai_udp": 3000,
+      "mirai_udpplain": 3000
+    },
+    "Samsung_SNH_1011_N_Webcam": {
+      "benign": 4000,
+      "gafgyt_combo": 3000,
+      "gafgyt_junk": 3000,
+      "gafgyt_scan": 3000,
+      "gafgyt_tcp": 97,
+      "gafgyt_udp": 113
+    },
+    "SimpleHome_XCS7_1002_WHT_Security_Camera": {
+      "benign": 4000,
+      "gafgyt_combo": 3000,
+      "gafgyt_junk": 3000,
+      "gafgyt_scan": 3000,
+      "gafgyt_tcp": 92,
+      "gafgyt_udp": 109,
+      "mirai_ack": 3000,
+      "mirai_scan": 3000,
+      "mirai_syn": 3000,
+      "mirai_udp": 3000,
+      "mirai_udpplain": 3000
+    },
+    "SimpleHome_XCS7_1003_WHT_Security_Camera": {
+      "benign": 4000,
+      "gafgyt_combo": 3000,
+      "gafgyt_junk": 3000,
+      "gafgyt_scan": 3000,
+      "gafgyt_tcp": 98,
+      "gafgyt_udp": 108,
+      "mirai_ack": 3000,
+      "mirai_scan": 3000,
+      "mirai_syn": 3000,
+      "mirai_udp": 3000,
+      "mirai_udpplain": 3000
+    }
+  },
+  "n_clients": 54,
+  "dropped_seen_in_train": {
+    "val": 470,
+    "test": 0
+  },
+  "args": {
+    "per_class": 3000,
+    "shards": 6,
+    "alpha": 1.0,
+    "gap": 30,
+    "seed": 0
+  },
+  "sha256": "eee8e358ca486dbf778bf3fb7f1a1e7c74699ce7d92334df3bce710624c305db",
+  "clients_per_device": {
+    "Danmini_Doorbell": 6,
+    "Ecobee_Thermostat": 6,
+    "Ennio_Doorbell": 6,
+    "Philips_B120N10_Baby_Monitor": 6,
+    "Provision_PT_737E_Security_Camera": 6,
+    "Provision_PT_838_Security_Camera": 6,
+    "Samsung_SNH_1011_N_Webcam": 6,
+    "SimpleHome_XCS7_1002_WHT_Security_Camera": 6,
+    "SimpleHome_XCS7_1003_WHT_Security_Camera": 6
+  },
+  "train_rows": 132095,
+  "val_rows": 42088,
+  "test_rows": 44776
+}

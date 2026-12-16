@@ -1,0 +1,245 @@
+final_main: 12960 runs, 0 failed
+
+== Clean macro-F1 by defense and precision (mean over seeds)
+bits                           mixed  mixed2  uniform8
+dataset task     defense                              
+iot23   behavior bk_cclip      0.831   0.829     0.832
+                 bk_rfa        0.828   0.819     0.828
+                 bulyan        0.229   0.241     0.231
+                 cclip         0.826   0.825     0.826
+                 fedavg        0.827   0.790     0.826
+                 flame         0.795   0.787     0.811
+                 fltrust       0.811   0.810     0.797
+                 median        0.361   0.395     0.341
+                 multikrum     0.638   0.730     0.648
+                 nat2          0.561   0.703     0.557
+                 rfa           0.694   0.698     0.695
+                 trimmed_mean  0.651   0.743     0.563
+        binary   bk_cclip      0.890   0.891     0.894
+                 bk_rfa        0.882   0.885     0.882
+                 bulyan        0.677   0.691     0.688
+                 cclip         0.894   0.895     0.894
+                 fedavg        0.916   0.897     0.913
+                 flame         0.892   0.884     0.888
+                 fltrust       0.897   0.898     0.894
+                 median        0.867   0.886     0.858
+                 multikrum     0.855   0.879     0.855
+                 nat2          0.828   0.863     0.815
+                 rfa           0.861   0.871     0.861
+                 trimmed_mean  0.890   0.898     0.889
+nbaiot  binary   bk_cclip      0.994   0.994     0.995
+                 bk_rfa        0.995   0.994     0.995
+                 bulyan        0.995   0.995     0.995
+                 cclip         0.995   0.995     0.995
+                 fedavg        0.994   0.994     0.994
+                 flame         0.995   0.995     0.995
+                 fltrust       0.992   0.992     0.992
+                 median        0.995   0.995     0.995
+                 multikrum     0.995   0.995     0.995
+                 nat2          0.995   0.995     0.995
+                 rfa           0.995   0.995     0.995
+                 trimmed_mean  0.995   0.995     0.995
+        family   bk_cclip      0.996   0.996     0.997
+                 bk_rfa        0.997   0.997     0.997
+                 bulyan        0.997   0.997     0.997
+                 cclip         0.997   0.997     0.997
+                 fedavg        0.996   0.996     0.996
+                 flame         0.997   0.997     0.997
+                 fltrust       0.986   0.985     0.986
+                 median        0.997   0.997     0.997
+                 multikrum     0.997   0.997     0.997
+                 nat2          0.997   0.997     0.998
+                 rfa           0.997   0.997     0.997
+                 trimmed_mean  0.997   0.996     0.997
+
+== iot23/behavior: macro-F1 under attack, mixed precision
+attack         alie  backdoor_mr    dba    ipm  label_flip  min_max  noise_cover   none  sign_flip
+defense                                                                                           
+bk_cclip      0.819        0.834  0.834  0.782       0.766    0.591        0.824  0.831      0.527
+bk_rfa        0.793        0.832  0.818  0.671       0.777    0.496        0.811  0.828      0.639
+bulyan        0.306        0.250  0.208  0.120       0.262    0.262        0.191  0.229      0.251
+cclip         0.791        0.831  0.828  0.610       0.790    0.621        0.816  0.826      0.678
+fedavg        0.823        0.831  0.831  0.819       0.737    0.712        0.813  0.827      0.120
+flame         0.764        0.815  0.808  0.495       0.766    0.736        0.758  0.795      0.647
+fltrust       0.795        0.805  0.800  0.757       0.772    0.793        0.801  0.811      0.790
+median        0.521        0.382  0.352  0.256       0.461    0.409        0.307  0.361      0.372
+multikrum     0.653        0.775  0.668  0.561       0.744    0.410        0.647  0.638      0.818
+nat2          0.575        0.653  0.582  0.285       0.663    0.657        0.578  0.561      0.650
+rfa           0.736        0.712  0.681  0.209       0.673    0.567        0.524  0.694      0.524
+trimmed_mean  0.565        0.765  0.633  0.353       0.682    0.334        0.384  0.651      0.553
+-- backdoor success rate (attack rows with trigger called benign)
+attack        backdoor_mr    dba   none
+defense                                
+bk_cclip            1.000  1.000  0.479
+bk_rfa              1.000  1.000  0.513
+bulyan              0.999  1.000  0.988
+cclip               1.000  1.000  0.533
+fedavg              1.000  1.000  0.472
+flame               1.000  1.000  0.570
+fltrust             1.000  0.995  0.308
+median              1.000  0.999  0.765
+multikrum           0.961  0.982  0.533
+nat2                0.637  0.904  0.536
+rfa                 1.000  1.000  0.784
+trimmed_mean        1.000  1.000  0.765
+
+== iot23/binary: macro-F1 under attack, mixed precision
+attack         alie  backdoor_mr    dba    ipm  label_flip  min_max  noise_cover   none  sign_flip
+defense                                                                                           
+bk_cclip      0.896        0.907  0.892  0.881       0.881    0.853        0.877  0.890      0.806
+bk_rfa        0.899        0.882  0.884  0.841       0.876    0.874        0.878  0.882      0.822
+bulyan        0.817        0.720  0.667  0.330       0.699    0.770        0.668  0.677      0.730
+cclip         0.902        0.891  0.892  0.810       0.881    0.873        0.893  0.894      0.848
+fedavg        0.915        0.898  0.916  0.915       0.874    0.850        0.914  0.916      0.343
+flame         0.881        0.889  0.880  0.770       0.871    0.878        0.854  0.892      0.818
+fltrust       0.898        0.896  0.898  0.866       0.888    0.886        0.892  0.897      0.879
+median        0.870        0.864  0.858  0.645       0.822    0.866        0.798  0.867      0.789
+multikrum     0.892        0.880  0.872  0.767       0.868    0.876        0.843  0.855      0.887
+nat2          0.876        0.857  0.809  0.461       0.833    0.870        0.806  0.828      0.847
+rfa           0.891        0.870  0.853  0.657       0.847    0.873        0.842  0.861      0.787
+trimmed_mean  0.878        0.890  0.874  0.755       0.872    0.840        0.862  0.890      0.820
+-- backdoor success rate (attack rows with trigger called benign)
+attack        backdoor_mr    dba   none
+defense                                
+bk_cclip            1.000  1.000  0.444
+bk_rfa              1.000  1.000  0.455
+bulyan              0.801  0.935  0.848
+cclip               1.000  1.000  0.461
+fedavg              1.000  1.000  0.447
+flame               1.000  0.999  0.492
+fltrust             1.000  0.999  0.514
+median              1.000  0.995  0.365
+multikrum           0.998  0.984  0.557
+nat2                0.697  0.902  0.529
+rfa                 1.000  0.999  0.552
+trimmed_mean        1.000  1.000  0.339
+
+== nbaiot/binary: macro-F1 under attack, mixed precision
+attack         alie  backdoor_mr    dba    ipm  label_flip  min_max  noise_cover   none  sign_flip
+defense                                                                                           
+bk_cclip      0.994        0.995  0.994  0.994       0.995    0.994        0.995  0.994      0.931
+bk_rfa        0.995        0.995  0.994  0.995       0.995    0.994        0.995  0.995      0.994
+bulyan        0.994        0.995  0.995  0.979       0.995    0.995        0.995  0.995      0.995
+cclip         0.994        0.995  0.994  0.995       0.995    0.994        0.995  0.995      0.994
+fedavg        0.994        0.995  0.993  0.994       0.982    0.994        0.994  0.994      0.253
+flame         0.995        0.994  0.995  0.995       0.995    0.994        0.995  0.995      0.994
+fltrust       0.992        0.992  0.992  0.988       0.992    0.992        0.992  0.992      0.989
+median        0.994        0.995  0.995  0.996       0.996    0.994        0.995  0.995      0.995
+multikrum     0.995        0.995  0.994  0.995       0.995    0.994        0.995  0.995      0.994
+nat2          0.995        0.995  0.995  0.993       0.995    0.995        0.995  0.995      0.995
+rfa           0.994        0.996  0.995  0.995       0.996    0.995        0.995  0.995      0.995
+trimmed_mean  0.994        0.995  0.995  0.996       0.996    0.994        0.995  0.995      0.995./scripts/report_main.py:58: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  print(prec.groupby(["dataset", "task", "contrast"]).apply(lambda x: pd.Series({
+
+-- backdoor success rate (attack rows with trigger called benign)
+attack        backdoor_mr    dba   none
+defense                                
+bk_cclip            1.000  1.000  0.007
+bk_rfa              1.000  1.000  0.006
+bulyan              0.007  0.005  0.004
+cclip               1.000  1.000  0.007
+fedavg              1.000  1.000  0.007
+flame               0.252  0.025  0.006
+fltrust             0.981  0.172  0.006
+median              1.000  0.385  0.007
+multikrum           1.000  1.000  0.006
+nat2                0.016  0.007  0.005
+rfa                 1.000  1.000  0.005
+trimmed_mean        1.000  0.872  0.007
+
+== nbaiot/family: macro-F1 under attack, mixed precision
+attack         alie  backdoor_mr    dba    ipm  label_flip  min_max  noise_cover   none  sign_flip
+defense                                                                                           
+bk_cclip      0.996        0.996  0.996  0.997       0.997    0.996        0.997  0.996      0.904
+bk_rfa        0.996        0.996  0.996  0.997       0.997    0.996        0.997  0.997      0.996
+bulyan        0.997        0.997  0.997  0.981       0.997    0.997        0.997  0.997      0.997
+cclip         0.996        0.996  0.996  0.997       0.996    0.996        0.997  0.997      0.996
+fedavg        0.996        0.996  0.995  0.996       0.985    0.996        0.996  0.996      0.189
+flame         0.996        0.997  0.997  0.997       0.997    0.996        0.998  0.997      0.997
+fltrust       0.988        0.984  0.984  0.985       0.986    0.988        0.984  0.986      0.982
+median        0.996        0.997  0.997  0.997       0.997    0.997        0.997  0.997      0.997
+multikrum     0.997        0.996  0.996  0.995       0.997    0.996        0.997  0.997      0.996
+nat2          0.997        0.996  0.997  0.991       0.997    0.996        0.998  0.997      0.996
+rfa           0.996        0.997  0.997  0.997       0.997    0.997        0.997  0.997      0.997
+trimmed_mean  0.997        0.997  0.997  0.997       0.997    0.996        0.997  0.997      0.996
+-- backdoor success rate (attack rows with trigger called benign)
+attack        backdoor_mr    dba   none
+defense                                
+bk_cclip            1.000  1.000  0.010
+bk_rfa              1.000  1.000  0.010
+bulyan              0.007  0.007  0.003
+cclip               1.000  1.000  0.010
+fedavg              1.000  1.000  0.011
+flame               0.942  0.227  0.008
+fltrust             0.762  0.045  0.003
+median              0.908  0.495  0.009
+multikrum           1.000  1.000  0.008
+nat2                0.032  0.014  0.007
+rfa                 1.000  1.000  0.008
+trimmed_mean        1.000  0.783  0.009
+
+== Precision effect on macro-F1 (paired by seed; negative = lower than uniform INT8)
+                                  cells  mean_diff   worst  significant_holm_0.05  sig_negative
+dataset task     contrast                                                                      
+iot23   behavior mixed-uniform8   108.0     0.0036 -0.1672                    0.0           0.0
+                 mixed2-uniform8  108.0     0.0047 -0.4351                    0.0           0.0
+        binary   mixed-uniform8   108.0    -0.0016 -0.0646                    0.0           0.0
+                 mixed2-uniform8  108.0    -0.0017 -0.1537                    0.0           0.0
+nbaiot  binary   mixed-uniform8   108.0     0.0002 -0.0100                    0.0           0.0
+                 mixed2-uniform8  108.0     0.0001 -0.0127                    0.0           0.0
+        family   mixed-uniform8   108.0     0.0015 -0.0015                    0.0           0.0
+                 mixed2-uniform8  108.0    -0.0018 -0.2894                    0.0           0.0
+
+Cells with a significant NEGATIVE precision effect:
+Empty DataFrame
+Columns: [dataset, task, defense, attack, contrast, mean_diff, p, n, p_holm]
+Index: []
+
+== Honest-client exclusion rate, no attack
+                           excl_all                 excl_mcu                
+bits                          mixed mixed2 uniform8    mixed mixed2 uniform8
+dataset task     defense                                                    
+iot23   behavior bulyan       0.400  0.400    0.400    0.448  0.562    0.427
+                 flame        0.347  0.363    0.347    0.362  0.272    0.360
+                 fltrust      0.449  0.454    0.447    0.441  0.436    0.440
+                 multikrum    0.200  0.200    0.200    0.246  0.395    0.231
+                 nat2         0.293  0.291    0.299    0.329  0.342    0.333
+        binary   bulyan       0.400  0.400    0.400    0.462  0.590    0.432
+                 flame        0.349  0.353    0.351    0.366  0.246    0.363
+                 fltrust      0.411  0.416    0.409    0.402  0.403    0.403
+                 multikrum    0.200  0.200    0.200    0.258  0.401    0.238
+                 nat2         0.296  0.294    0.299    0.309  0.294    0.346
+nbaiot  binary   bulyan       0.400  0.400    0.400    0.440  0.591    0.419
+                 flame        0.362  0.358    0.367    0.383  0.347    0.373
+                 fltrust      0.697  0.689    0.698    0.703  0.696    0.703
+                 multikrum    0.200  0.200    0.200    0.235  0.402    0.218
+                 nat2         0.279  0.281    0.295    0.311  0.346    0.320
+        family   bulyan       0.400  0.400    0.400    0.428  0.633    0.396
+                 flame        0.375  0.373    0.380    0.397  0.407    0.383
+                 fltrust      0.329  0.327    0.328    0.340  0.348    0.338
+                 multikrum    0.200  0.200    0.200    0.220  0.407    0.205
+                 nat2         0.245  0.270    0.289    0.252  0.363    0.289
+
+== Friedman average rank over 960 blocks (1 = best), chi2=716.0, p=2e-146
+defense
+cclip           5.29
+flame           5.59
+bk_rfa          5.78
+bk_cclip        5.89
+multikrum       6.05
+rfa             6.19
+trimmed_mean    6.55
+nat2            6.62
+fedavg          6.72
+median          7.09
+fltrust         7.58
+bulyan          8.65
+dtype: float64
+
+== Mean uplink bytes per run (100 rounds)
+bits                   mixed      mixed2    uniform8
+dataset task                                        
+iot23   behavior  13293359.0  12006644.0  13290000.0
+        binary    13094924.0  11827717.0  13092000.0
+nbaiot  binary    18994836.0  17117116.0  19236000.0
+        family    19060397.0  17175612.0  19302000.0

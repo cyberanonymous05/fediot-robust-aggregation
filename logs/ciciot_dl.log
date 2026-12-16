@@ -1,0 +1,9 @@
+10 87 CSV/CSV/DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation10.pcap.csv ok
+20 87 CSV/CSV/DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation9.pcap.csv ok
+30 87 CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation15.pcap.csv ok
+40 87 CSV/CSV/DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation1.pcap.csv ok
+50 87 CSV/CSV/DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation8.pcap.csv ok
+60 87 CSV/CSV/MITM-ArpSpoofing/MITM-ArpSpoofing.pcap.csv ok
+70 87 CSV/CSV/Mirai-greip_flood/Mirai-greip_flood10.pcap.csv ok
+80 87 CSV/CSV/Recon-HostDiscovery/Recon-HostDiscovery.pcap.csv ok
+CIC_DL_DONE

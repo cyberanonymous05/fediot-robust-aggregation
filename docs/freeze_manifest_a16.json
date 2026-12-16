@@ -1,0 +1,17 @@
+{
+ "written": "2026-11-01T20:53:20+00:00",
+ "note": "Addendum 16 freeze; descriptive; device_federation runs before this manifest: 0",
+ "files": {
+  "docs/preregistration_extension.md": "67a859905b6000f9f91b3c28b92400f4f31abaac281853b7053f13e6d5ef7752",
+  "scripts/phone_client.py": "aa9956d344e979c0ae4293aaf2369b095292c6bdd3bc5b78f04715b06ecb3ada",
+  "scripts/phone_federation.py": "2225258646f62546bb5fcc0f72ef48806d54d30772b0193f244e2e7417e8c270",
+  "tests/test_phone_client.py": "bdb6782aac3716b714c4197ae5d2a83d4b242dfe0dd7faabb3eca912297d3d7b",
+  "scripts/deploy_fl.py": "1ec24daa4f6d4f38a63116a749d803d077c822a4f539b58784d6db3ac1386836",
+  "scripts/run_grid.py": "1afa1f83b9623daabbf82a711e2e6d1f49cc5032357df65a210e01b67a3d63bc",
+  "src/fedq/fl.py": "92f1164a0f0fb636f0340de3bde4f526b7d30c869e4c2e01b140b7d73e671262",
+  "src/fedq/validated.py": "b3f243ddd011dd9a5be61a99cb4a319471991f9743b0bea7006c981bd00ca80f",
+  "src/fedq/defenses.py": "9f03448900544786a1b12f044cbe8b46493ef3e1f6a04e470b58ad6b366f7651",
+  "data/processed/iot23.npz": "70730cbe334a9f85f6e56c3ef489dd2ff5b59953f54a2f1478ef1b47e797fb60",
+  "data/processed/medbiot.npz": "bbe152ca378c11ed6f0a40c0f56b14b8c776c3c85a2d8db77196bb1190583001"
+ }
+}

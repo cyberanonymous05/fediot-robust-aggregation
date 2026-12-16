@@ -1,0 +1,7 @@
+a4_medbiot eb74f48de519.json flame noise_cover 119 fields compared, exact
+a4_medbiot 69bc47f39eda.json nat2 none 119 fields compared, exact
+a4_medbiot d2c6d8424ba8.json trimmed_mean evade_adaptive 119 fields compared, exact
+a4_medbiot f7cff74f55ec.json multikrum evade_adaptive 119 fields compared, exact
+a4_medbiot 752b61f93f7e.json bulyan evade_adaptive 119 fields compared, exact
+a4_medbiot 0b2c41236bfa.json nat2 backdoor_mr 119 fields compared, exact
+all exact (6 runs)

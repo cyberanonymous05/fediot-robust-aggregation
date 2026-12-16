@@ -1,0 +1,6 @@
+{'grid': 'a17_test', 'dataset': 'iot23', 'defense': 'fltrust', 'attack': 'none', 'frac': 0.0, 'seed': 490, 'differences': []}
+{'grid': 'a17_test', 'dataset': 'iot23', 'defense': 'cvap:lam=0,tail=0.5,z=0,ew=1', 'attack': 'none', 'frac': 0.0, 'seed': 490, 'differences': []}
+{'grid': 'a17_test', 'dataset': 'iot23', 'defense': 'cva:mode=abs,z=-0.5,anchor=2,max_peel=0.8', 'attack': 'evade_tailored', 'frac': 0.6, 'seed': 490, 'differences': []}
+{'grid': 'a17_test', 'dataset': 'toniot', 'defense': 'fedgreed', 'attack': 'evade_gate', 'frac': 0.6, 'seed': 490, 'differences': []}
+{'grid': 'a17_test', 'dataset': 'medbiot', 'defense': 'cvap:lam=0,tail=0.5,z=0,ew=1', 'attack': 'evade_adaptive', 'frac': 0.3, 'seed': 490, 'differences': []}
+{'grid': 'a18_test', 'dataset': 'ciciot', 'defense': 'server_only', 'attack': 'none', 'frac': 0.0, 'seed': 490, 'differences': []}

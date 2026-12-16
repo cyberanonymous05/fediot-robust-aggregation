@@ -1,0 +1,45 @@
+Backdoor_Malware raw 3218 kept 3000
+Benign_Final raw 1098126 kept 20000
+BrowserHijacking raw 5859 kept 3000
+CommandInjection raw 5409 kept 3000
+DDoS-ACK_Fragmentation raw 285045 kept 3000
+DDoS-HTTP_Flood raw 28790 kept 3000
+DDoS-ICMP_Flood raw 268007 kept 3000
+DDoS-ICMP_Fragmentation raw 202017 kept 3000
+DDoS-PSHACK_FLOOD raw 267806 kept 3000
+DDoS-RSTFINFLOOD raw 266933 kept 3000
+DDoS-SYN_Flood raw 266019 kept 3000
+DDoS-SlowLoris raw 23425 kept 3000
+DDoS-SynonymousIP_Flood raw 268623 kept 3000
+DDoS-TCP_Flood raw 265767 kept 3000
+DDoS-UDP_Flood raw 266601 kept 3000
+DDoS-UDP_Fragmentation raw 286895 kept 3000
+DNS_Spoofing raw 178893 kept 3000
+DictionaryBruteForce raw 13064 kept 3000
+DoS-HTTP_Flood raw 71857 kept 3000
+DoS-SYN_Flood raw 262682 kept 3000
+DoS-TCP_Flood raw 260119 kept 3000
+DoS-UDP_Flood raw 308682 kept 3000
+MITM-ArpSpoofing raw 307542 kept 3000
+Mirai-greeth_flood raw 205437 kept 3000
+Mirai-greip_flood raw 211088 kept 3000
+Mirai-udpplain raw 218458 kept 3000
+Recon-HostDiscovery raw 134377 kept 3000
+Recon-OSScan raw 98255 kept 3000
+Recon-PingSweep raw 2262 kept 2262
+Recon-PortScan raw 82283 kept 3000
+SqlInjection raw 5244 kept 3000
+Uploading_Attack raw 1252 kept 1252
+VulnerabilityScan raw 373344 kept 3000
+XSS raw 3846 kept 3000
+{
+  "n_clients": 40,
+  "train_rows": 68888,
+  "val_rows": 22276,
+  "test_rows": 23295,
+  "dropped_seen_in_train": {
+    "val": 6,
+    "test": 9
+  },
+  "sha256": "d437b7be2a0e3dce37b6d2ae1ccd41aec1a20651157a0177a115b2a4cdb0c0de"
+}

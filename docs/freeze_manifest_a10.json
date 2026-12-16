@@ -1,0 +1,33 @@
+{
+ "written": "2026-10-27 19:29:22 UTC",
+ "note": "Addendum-10 freeze (CVA, TON_IoT, majority attackers, stress tests), before any a10_* run. eval_a10.py exercised only on synthetic records. Development seeds 100-104 (validation split); test seeds 430-439.",
+ "files": {
+  "docs/preregistration_extension.md": "f16a358238a6dc670bfffa1e013c6df686f5c0db6a9e843b62337a233d084f92",
+  "docs/toniot_predictions.md": "e3e1ea7e7190e5f46d4fa9762f27aa76cb8d6b4d80c7be425edcace2e6b079d6",
+  "docs/disclosures.md": "a2c66d6c553ad80320acfe8b2ec14b03d675a023beaa715408f0d7b45c881dfd",
+  "scripts/eval_a10.py": "5ed79ba28a0e375f1658d68c372266ee8b348e3235d0f818c0b54552ec607122",
+  "scripts/run_a10.py": "305f8bb13800e06a2ed5828eaf7842adb44ce51b6e2085a9d8f6ac4ee17e88c0",
+  "scripts/run_grid.py": "1afa1f83b9623daabbf82a711e2e6d1f49cc5032357df65a210e01b67a3d63bc",
+  "scripts/run_a4.py": "b66ca53c5efc14e9fa18a9f308be56df5911da0f9440f315a87ddf5399b43b8c",
+  "src/fedq/fl.py": "379c6ca089f439db0441b5c4e8e3844a6316b97dbf12f8148a7c3aa0393d2faf",
+  "src/fedq/validated.py": "535bc65239c4f85f9bb6ce839ac29e40febebbbb304b338496d0747827757335",
+  "src/fedq/defenses.py": "9f03448900544786a1b12f044cbe8b46493ef3e1f6a04e470b58ad6b366f7651",
+  "src/fedq/attacks.py": "6c15959764dc0539356f50588ca234157f4ca4593910306cccca8a523ad6fbe6",
+  "src/fedq/data.py": "3f4b200f8520d1e20164c773a33636d89f4f876edc9917109712cdefa4a4fe30",
+  "src/fedq/quant.py": "286665e5c17e90dffd9efabccf2021dceaf1ec7e8cbcbb0b6d61a943938861fe",
+  "tests/test_cva.py": "949089917acab2cfebabc03bd8d19ad431b68cfc745ecd4dd47c818636e7758a",
+  "tests/test_eval_a10.py": "ec148b1b7a370bacd52d52d1b855072b7993925c53dfde6601ebe06199465d5b",
+  "requirements-lock.txt": "17813cb1353249050fa8fdb1fd1c847d947206f0d97b567729671233c2356c00",
+  "results/heterogeneity/coverage_toniot.json": "fed04292001c0942d149a34437c1f27a0f00beed716b4d4e585d60003f5743a6",
+  "data/processed/iot23.npz": "70730cbe334a9f85f6e56c3ef489dd2ff5b59953f54a2f1478ef1b47e797fb60",
+  "data/processed/medbiot.npz": "bbe152ca378c11ed6f0a40c0f56b14b8c776c3c85a2d8db77196bb1190583001",
+  "data/processed/nbaiot.npz": "eee8e358ca486dbf778bf3fb7f1a1e7c74699ce7d92334df3bce710624c305db",
+  "data/processed/toniot.npz": "02cc88f0dc52ad9a1e4b19dca33040ef93fadb0072933147ec201bf941cf357c",
+  "data/processed/iot23_acs20.npz": "adef9e72301b43154c57aa9b6bc60a49257cd4d794a36b4aa1a3a224a988eb18",
+  "data/processed/medbiot_acs20.npz": "ced676c51e53ca966eca008bea9179ecd198f0468cd19e930626d6ae664f3b6c",
+  "data/processed/toniot_manifest.json": "f4b584fff4d2017e00fddaa35d16d0ffd7ba8ceeaa80453d34cebbe19cd46bc3",
+  "data/processed/iot23_manifest.json": "b2bb384a8a44c50d6110d8aaad8bb0aad511caa6167e90f771cc4c0b38354f88",
+  "data/processed/medbiot_manifest.json": "ed04fbff85bfada9ad44bf3a32ef5a7f04f80baa9f33c1b5efd70faeb0e59713",
+  "data/processed/nbaiot_manifest.json": "8573516080b10f8c6036b2c8e04dc1a7a134568107afd1e5bf4febdf20502218"
+ }
+}

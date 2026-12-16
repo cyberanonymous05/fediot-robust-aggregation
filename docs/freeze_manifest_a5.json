@@ -1,0 +1,18 @@
+{
+ "written": "2026-10-24 10:14:15 IST",
+ "note": "Addendum-5 freeze, before any Addendum-4/5 result was opened",
+ "files": {
+  "docs/preregistration_extension.md": "c9d901ca6b162b94da02cc619113a83c1968de2d86f6f44fa8700d17eff31725",
+  "scripts/run_a5.py": "6a85e7bed67df0decd434cb970bb2c0267e33b8701e4b6b13419c0f9f9d7ec4a",
+  "scripts/make_ood.py": "3d5783035540446ecc37979f8036582c3ea9659d2bb3cdc236ef91cdfd4673d0",
+  "results/heterogeneity/coverage_a5.json": "a3a3033a22bce0bfdb7cecc23108dfc159f585dd0f5ad52f7a887dc9a58f9652",
+  "data/processed/iot23_red.npz": "5c42443fefa39ced0ab40c6aeefb8f4492833b92c045b8695b8cd4c7444cf0be",
+  "data/processed/iot23_red_acsin20.npz": "7c3862e3ff8d9716d3d40da164c3a962f5d6ba53f052ab2318574af195c98f0a",
+  "data/processed/iot23_red_acsood20.npz": "0bcf0f459dd2003c187bfbe93dd28b212b77adbc2abb3ef27f2ab16ddd3106f0",
+  "data/processed/medbiot_red.npz": "ab0165b0e2e50ca4325007cb6097892844970520c8ab86f1656b126b2578ed47",
+  "data/processed/medbiot_red_acsin20.npz": "809d5da6910f5cc1ebbae887ee0082cfd93d679f8973a9c3920b4cef30b90236",
+  "data/processed/medbiot_red_acsood20.npz": "047bce04189e959cb0d06521d863a57a63a60c36fec2bc3a72cb6ecc04c8d92c",
+  "scripts/eval_a5.py": "0b79df46e906fc69b5b00539620cceb87198e70f641ce623e6ed5d05c927823f"
+ },
+ "a4_prefix_check": "docs/preregistration_extension.md up to the Addendum-5 header hashes to the value in freeze_manifest_a4.json: True"
+}

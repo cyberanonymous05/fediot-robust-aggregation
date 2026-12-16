@@ -1,0 +1,9 @@
+{
+ "written": "2026-10-24 10:29:16 IST",
+ "note": "Addendum-6 freeze (descriptive grid), before any Addendum-4/5/6 result was opened; fl.py changed only by the additive root_source='attack_only' branch",
+ "files": {
+  "docs/preregistration_extension.md": "5eb92699199aca8577a65dd693d372023fc5cbc2e07b50cb5a50e6301b8ec539",
+  "scripts/run_a6.py": "7a3227992413b25e74209e5d92ebfc01ae437dee2ebc39ce892425b88d8f864c",
+  "src/fedq/fl.py": "0c5c4b84ccb09991ef445675e8004d8746829ef8fa38a36f9571c4003c8cc476"
+ }
+}

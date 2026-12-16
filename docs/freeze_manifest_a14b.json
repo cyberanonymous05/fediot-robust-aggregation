@@ -1,0 +1,26 @@
+{
+ "written": "2026-10-28T10:02:08+00:00",
+ "note": "Addendum 14 amendment 1 freeze; amended-grid a14_test runs before this manifest: 0",
+ "files": {
+  "docs/preregistration_extension.md": "6ea26c6edf37ba530a8e8e8663483cb16d5cc194467d3fa95c47a840467c073a",
+  "scripts/run_a14.py": "868152758c9f7e03305c251ffad2ac83b1d5379f7049ecd7f685699848239942",
+  "scripts/eval_a14.py": "28af92717cd22295903900e12b188894c2a65dcf00e4a101a1f08b468e96cb10",
+  "scripts/eval_a10.py": "5ed79ba28a0e375f1658d68c372266ee8b348e3235d0f818c0b54552ec607122",
+  "scripts/run_a11.py": "b7d8d6a31ab3dfa38c8343d3358928c86de3850c2c05e5e5bf6feca34d0b40ef",
+  "scripts/run_grid.py": "1afa1f83b9623daabbf82a711e2e6d1f49cc5032357df65a210e01b67a3d63bc",
+  "scripts/run_a4.py": "b66ca53c5efc14e9fa18a9f308be56df5911da0f9440f315a87ddf5399b43b8c",
+  "src/fedq/fl.py": "92f1164a0f0fb636f0340de3bde4f526b7d30c869e4c2e01b140b7d73e671262",
+  "src/fedq/validated.py": "b3f243ddd011dd9a5be61a99cb4a319471991f9743b0bea7006c981bd00ca80f",
+  "src/fedq/hybrid.py": "0caa8f09c35e512d7c938289422917565fb0ca5551fcbf20d5827600445d69b2",
+  "src/fedq/defenses.py": "9f03448900544786a1b12f044cbe8b46493ef3e1f6a04e470b58ad6b366f7651",
+  "src/fedq/attacks.py": "6c15959764dc0539356f50588ca234157f4ca4593910306cccca8a523ad6fbe6",
+  "src/fedq/data.py": "3f4b200f8520d1e20164c773a33636d89f4f876edc9917109712cdefa4a4fe30",
+  "src/fedq/quant.py": "286665e5c17e90dffd9efabccf2021dceaf1ec7e8cbcbb0b6d61a943938861fe",
+  "tests/test_eval_a14.py": "779106e602a1bf868c9001871e6d5399f66ed0c23e99db2f0fb9ba1932b02b15",
+  "requirements-lock.txt": "17813cb1353249050fa8fdb1fd1c847d947206f0d97b567729671233c2356c00",
+  "data/processed/iot23.npz": "70730cbe334a9f85f6e56c3ef489dd2ff5b59953f54a2f1478ef1b47e797fb60",
+  "data/processed/medbiot.npz": "bbe152ca378c11ed6f0a40c0f56b14b8c776c3c85a2d8db77196bb1190583001",
+  "data/processed/iot23_manifest.json": "b2bb384a8a44c50d6110d8aaad8bb0aad511caa6167e90f771cc4c0b38354f88",
+  "data/processed/medbiot_manifest.json": "ed04fbff85bfada9ad44bf3a32ef5a7f04f80baa9f33c1b5efd70faeb0e59713"
+ }
+}

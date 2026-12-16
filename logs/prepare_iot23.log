@@ -1,0 +1,30 @@
+CTU-Honeypot-Capture-4-1 raw {'benign': 452} kept {'benign': 357}
+CTU-Honeypot-Capture-5-1 raw {'benign': 1374} kept {'benign': 1115}
+CTU-IoT-Malware-Capture-1-1 raw {'benign': 469275, 'scan': 539465, 'c2': 8} kept {'benign': 3000, 'scan': 3000, 'c2': 1}
+CTU-IoT-Malware-Capture-20-1 raw {'benign': 3193, 'c2': 16} kept {'benign': 1222, 'c2': 9}
+CTU-IoT-Malware-Capture-21-1 raw {'benign': 3272, 'c2': 14} kept {'benign': 946, 'c2': 9}
+CTU-IoT-Malware-Capture-3-1 raw {'benign': 4536, 'scan': 145597, 'c2': 8, 'attack': 5962} kept {'benign': 3000, 'scan': 3000, 'c2': 8, 'attack': 3000}
+CTU-IoT-Malware-Capture-34-1 raw {'benign': 1923, 'scan': 122, 'ddos': 14394, 'c2': 6706} kept {'benign': 43, 'scan': 11, 'ddos': 14, 'c2': 107}
+CTU-IoT-Malware-Capture-35-1 raw {'benign': 8262389, 'ddos': 2185302, 'c2': 93, 'attack': 3} kept {'benign': 3000, 'ddos': 3000, 'c2': 35, 'attack': 3}
+CTU-IoT-Malware-Capture-42-1 raw {'benign': 4420, 'c2': 6} kept {'benign': 2095, 'c2': 6}
+CTU-IoT-Malware-Capture-44-1 raw {'benign': 211, 'ddos': 1, 'c2': 25} kept {'benign': 124, 'ddos': 1, 'c2': 17}
+CTU-IoT-Malware-Capture-48-1 raw {'benign': 3734, 'scan': 3386119, 'c2': 1733, 'attack': 2752} kept {'benign': 536, 'scan': 3000, 'c2': 1081, 'attack': 2720}
+CTU-IoT-Malware-Capture-49-1 raw {'benign': 3665, 'scan': 5404959, 'c2': 1937} kept {'benign': 1969, 'scan': 3000, 'c2': 1461}
+CTU-IoT-Malware-Capture-60-1 raw {'benign': 2476, 'ddos': 3578457, 'c2': 95} kept {'benign': 194, 'ddos': 28, 'c2': 81}
+CTU-IoT-Malware-Capture-8-1 raw {'benign': 2181, 'c2': 8222} kept {'benign': 317, 'c2': 1741}
+CTU-IoT-Malware-Capture-9-1 raw {'benign': 22548, 'scan': 6355745} kept {'benign': 3000, 'scan': 241}
+{
+  "n_clients": 46,
+  "train_rows": 26946,
+  "val_rows": 8295,
+  "test_rows": 8852,
+  "dropped_seen_in_train": {
+    "val": 153,
+    "test": 246
+  },
+  "skipped": {
+    "CTU-Honeypot-Capture-7-1": "file 196 bytes (download returned an error page or is empty)",
+    "CTU-IoT-Malware-Capture-43-1": "file 196 bytes (download returned an error page or is empty)"
+  },
+  "sha256": "70730cbe334a9f85f6e56c3ef489dd2ff5b59953f54a2f1478ef1b47e797fb60"
+}

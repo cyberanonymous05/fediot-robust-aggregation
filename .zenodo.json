@@ -1,14 +1,36 @@
 {
-  "title": "Robust aggregation for federated IoT malware detection: pre-registration (Addendum 19) and code",
-  "upload_type": "software",
-  "description": "Pre-registration of the confirmatory tests 8-13 for the revision of a manuscript on robust aggregation for federated IoT malware detection with mixed-precision clients and adaptive attackers. Contains the pre-registered hypotheses and decision rules, the SHA-256 freeze manifest of all code, analysis scripts and data selections, the federated learning simulator and the frozen analysis script. Released before any result of the confirmatory tests was read.",
-  "creators": [
-    {"name": "Prakash, Adesh Kanna", "affiliation": "Vellore Institute of Technology, Chennai"},
-    {"name": "M., Sambath", "affiliation": "Vellore Institute of Technology, Chennai"},
-    {"name": "Sethupathy, Dhanisha", "affiliation": "Vellore Institute of Technology, Chennai"},
-    {"name": "Singh, Veer Pratap", "affiliation": "Vellore Institute of Technology, Chennai"}
-  ],
-  "keywords": ["federated learning", "Internet of Things", "malware detection", "Byzantine robustness", "poisoning attacks", "quantization", "pre-registration"],
-  "license": "MIT",
-  "access_right": "open"
+ "title": "Robust aggregation for federated IoT malware detection: code, pre-registration, logs and results",
+ "upload_type": "software",
+ "description": "Code and records for a manuscript on robust aggregation for federated IoT malware detection with mixed-precision clients and adaptive attackers. Version 1.0.0 fixed the pre-registration (Addendum 19) of the confirmatory tests 8-13 before any of their results was read. Version 2.0.0 adds the complete simulator and analysis scripts, the per-run result files of every study (112,152 runs), the run logs, the dated deviation log after the freeze, the processed-data manifests, and the kits and results of the phone and Raspberry Pi measurements. Processed data derived from the third-party datasets are not redistributed.",
+ "creators": [
+  {
+   "name": "Prakash, Adesh Kanna",
+   "affiliation": "Vellore Institute of Technology, Chennai"
+  },
+  {
+   "name": "M., Sambath",
+   "affiliation": "Vellore Institute of Technology, Chennai"
+  },
+  {
+   "name": "Sethupathy, Dhanisha",
+   "affiliation": "Vellore Institute of Technology, Chennai"
+  },
+  {
+   "name": "Singh, Veer Pratap",
+   "affiliation": "Vellore Institute of Technology, Chennai"
+  }
+ ],
+ "keywords": [
+  "federated learning",
+  "Internet of Things",
+  "malware detection",
+  "Byzantine robustness",
+  "poisoning attacks",
+  "quantization",
+  "pre-registration",
+  "reproducibility",
+  "Raspberry Pi"
+ ],
+ "license": "MIT",
+ "access_right": "open"
 }

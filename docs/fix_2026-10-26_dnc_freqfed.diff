@@ -1,0 +1,56 @@
+--- docs/defenses_a4_as_hashed.py.txt	2026-10-26 10:31:30
++++ src/fedq/defenses.py	2026-10-26 10:30:47
+@@ -238,8 +238,11 @@
+     coefficient vectors, HDBSCAN, unweighted mean of the largest cluster. The paper does not give HDBSCAN parameters;
+     library defaults return no cluster when a majority faces a small outlier group (every point becomes noise and
+     nothing would be filtered), so we use the setting of the same group's FLAME (min_cluster_size n/2+1, min_samples 1,
+-    single cluster allowed)."""
++    single cluster allowed). A diverged update (inf/NaN) is dropped as in flame (added 2026-10-26 after runs crashed on
++    such updates, docs/disclosures.md; with finite updates the result is unchanged)."""
+     from scipy.fft import dct, dctn
++    finite = np.isfinite(u).all(1)
++    u = np.where(finite[:, None], u, 0.0)
+     feats = []
+     for row in info["glob"][None, :] + u:
+         parts, i = [], 0
+@@ -254,24 +257,38 @@
+         feats.append(np.concatenate(parts))
+     n = len(u)
+     kept = _largest_cluster(_cos_dist(np.stack(feats)), min_cluster_size=n // 2 + 1, min_samples=1, allow_single_cluster=True)
++    kept &= finite
++    if not kept.any():
++        kept = finite.copy() if finite.any() else np.ones(n, bool)
+     return u[kept].mean(0), kept
+ 
+ 
+ def dnc(u, w, info=None, state=None, b=10000, niters=1, c=1.0):
+     """Divide-and-Conquer (Shejwalkar and Houmansadr, NDSS 2021, Alg. 2) with the paper's niters=1, c=1, b=10,000:
+     centre the (sub-sampled) updates, project them on their top right singular vector and drop the c*m largest
+-    squared projections; m = floor(f_frac * n) as for Multi-Krum."""
++    squared projections; m = floor(f_frac * n) as for Multi-Krum. A diverged update (inf/NaN) is dropped as in flame,
++    and if LAPACK's divide-and-conquer SVD does not converge the QR-iteration driver is used (both added 2026-10-26
++    after runs crashed, docs/disclosures.md; with finite updates and a converging SVD the result is unchanged)."""
+     n, d = u.shape
++    finite = np.isfinite(u).all(1)
++    u = np.where(finite[:, None], u, 0.0)
+     m = max(1, int((info or {}).get("f_frac", 0.2) * n))
+     rng = state.setdefault("dnc_rng", np.random.default_rng(0)) if state is not None else np.random.default_rng(0)
+     good = np.ones(n, bool)
+     for _ in range(niters):
+         x = u[:, np.sort(rng.choice(d, size=min(b, d), replace=False))]
+         xc = x - x.mean(0)
+-        v = np.linalg.svd(xc, full_matrices=False)[2][0]
++        try:
++            v = np.linalg.svd(xc, full_matrices=False)[2][0]
++        except np.linalg.LinAlgError:
++            from scipy.linalg import svd
++            v = svd(xc, full_matrices=False, lapack_driver="gesvd")[2][0]
+         keep = np.zeros(n, bool)
+         keep[np.argsort((xc @ v) ** 2)[: n - int(c * m)]] = True
+         good &= keep
++    good &= finite
++    if not good.any():
++        good = finite.copy() if finite.any() else np.ones(n, bool)
+     return u[good].mean(0), good
+ 
+ 
